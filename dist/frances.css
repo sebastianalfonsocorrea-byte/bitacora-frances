@@ -140,3 +140,57 @@
 }
 @media(prefers-reduced-motion:reduce){.fr-input{transition:none}}
 @media(forced-colors:active){.fr-bar-ok,.fr-mastery>span{background:Highlight}}
+
+/* ---- Escritorio: correcciones de alineación sobre la maqueta heredada ---- */
+@media(min-width:1024px){
+  /* cualquier bloque con margen propio sigue centrado en la columna */
+  main>:not(.back-link){margin-left:auto;margin-right:auto}
+  /* la práctica es una sola columna centrada (la rejilla de 2 columnas era para las explicaciones de Ciber) */
+  main.fr-narrow>*{max-width:720px}
+  main.fr-narrow>.back-link{margin-left:max(0px,calc((100% - 720px)/2))}
+  .practice-panel.fr-card{display:block}
+  .fr-home{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:start}
+  .fr-home .topic-list{grid-template-columns:1fr}
+}
+
+/* ---- Guías: qué vas a hacer en cada sección ---- */
+.fr-guide{margin:0 0 22px;border:1px solid var(--color-border);border-radius:var(--radius-panel);background:var(--color-background)}
+.fr-guide>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px;font-size:12px;color:var(--color-primary)}
+.fr-guide>summary::-webkit-details-marker{display:none}
+.fr-guide>summary::after{content:'Ocultar';font-size:10px;font-weight:600;color:var(--color-secondary)}
+.fr-guide:not([open])>summary::after{content:'Ver'}
+.fr-guide-body{padding:0 18px 16px}
+.fr-guide-body>p{font-size:12px;line-height:1.8;color:var(--color-text);margin-bottom:12px}
+.fr-steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:step}
+.fr-steps li{counter-increment:step;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;font-size:12px;line-height:1.7}
+.fr-steps li::before{content:counter(step);display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--color-primary);color:var(--color-surface);font-weight:700;font-size:12px}
+.fr-steps b{display:block;font-size:12.5px;color:var(--color-primary)}
+@media(min-width:1024px){.fr-steps{grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:18px}}
+
+/* Ruta al B1 */
+.fr-route{margin:0 0 26px}
+.fr-route h2{font-size:14px;margin-bottom:10px}
+.fr-route ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.fr-level{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:14px;border:1px solid var(--color-border);border-radius:var(--radius-panel)}
+.fr-level>span{display:flex;align-items:center;justify-content:center;height:44px;border-radius:var(--radius-control);background:var(--color-tint);color:var(--color-primary);font:700 18px var(--font-display)}
+.fr-level.is-current{border-color:var(--color-secondary);box-shadow:0 0 0 2px var(--color-tint)}
+.fr-level b{display:block;font-size:13px}
+.fr-level p{font-size:11px;color:var(--color-muted);line-height:1.7;margin-top:2px}
+.fr-level .fr-level-links{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px;font-size:11px}
+.fr-level progress{width:100%;height:4px;margin-top:8px;accent-color:var(--color-secondary)}
+@media(min-width:1024px){.fr-route ol{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Lista de lecciones con descripción */
+.fr-lesson-list{display:grid;gap:10px}
+.fr-lesson{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:14px;align-items:start;padding:16px;border:1px solid var(--color-border);border-radius:var(--radius-panel);text-decoration:none;color:var(--color-text)}
+.fr-lesson:hover{border-color:var(--color-secondary);background:var(--color-background)}
+.fr-lesson-n{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:var(--radius-control);background:var(--color-tint);font:700 18px var(--font-display);color:var(--color-primary)}
+.fr-lesson.is-done .fr-lesson-n{background:var(--color-success);color:var(--color-surface)}
+.fr-lesson h3{font:700 20px/1.2 var(--font-display);color:var(--color-primary)}
+.fr-lesson p{font-size:12px;line-height:1.7;margin-top:4px}
+.fr-lesson ul{margin:6px 0 0;padding-left:16px;font-size:11px;color:var(--color-muted);line-height:1.7}
+.fr-lesson small{display:block;font-size:10px;color:var(--color-muted);margin-top:6px}
+.fr-level-head{margin:26px 0 10px}
+.fr-level-head h2{font-size:15px;color:var(--color-primary)}
+.fr-level-head p{font-size:11px;color:var(--color-muted);margin-top:2px}
+@media(min-width:1024px){.fr-lesson-list{grid-template-columns:repeat(2,minmax(0,1fr))}}

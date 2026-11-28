@@ -68,7 +68,7 @@ if (!onlyCheck) {
   await rm(path.join(out, 'lecciones'), { recursive: true, force: true });
   await mkdir(path.join(out, 'lecciones'), { recursive: true });
   for (const l of lecciones) await writeFile(path.join(out, 'lecciones', l.id + '.json'), JSON.stringify(l));
-  const index = lecciones.map(l => ({ id: l.id, title: l.title, unit: l.unit, level: l.level, tiempo: l.tiempo, minutes: l.minutes, sections: l.sections.length, quiz: l.sections.reduce((n, s) => n + (s.quiz?.length || 0), 0) }));
+  const index = lecciones.map((l, i) => ({ id: l.id, n: i, title: l.title, unit: l.unit, level: l.level, tiempo: l.tiempo, minutes: l.minutes, why: l.intro.why, goals: (l.intro.goals || []).slice(0, 3), sections: l.sections.length, quiz: l.sections.reduce((n, s) => n + (s.quiz?.length || 0), 0) }));
   await writeFile(path.join(out, 'lecciones', 'index.json'), JSON.stringify({ lecciones: index }));
   await writeFile(path.join(out, 'uso.json'), JSON.stringify({ ejercicios: usoSrc.ejercicios }));
   // fuera las frases sin contexto suficiente («Nous ___.»): menos de tres palabras además del hueco

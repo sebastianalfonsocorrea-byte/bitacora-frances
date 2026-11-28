@@ -3,7 +3,7 @@
 // (bloques y esquemas) y el diseño. El contenido y las secciones son propios del francés.
 import { ICONS, validateLeccion } from './core.js?v=2';
 import { TIEMPO } from './conjugador.js?v=1';
-import { setupVerbos, loadVerbos, isVerbosPath, verbosRoute, afterRender, onAction, onInput, onChange, onKeydown, dueCount, tenseStats, startReview, verbCount } from './verbos.js?v=1';
+import { setupVerbos, loadVerbos, isVerbosPath, verbosRoute, afterRender, onAction, onInput, onChange, onKeydown, dueCount, tenseStats, startReview, verbCount } from './verbos.js?v=2';
 
 const $ = s => document.querySelector(s);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -113,19 +113,37 @@ function leccionPage(id) {
   const l = entry.data, prog = leccionProgress(id), ids = l.sections.map(s => s.id), doneN = ids.filter(s => prog.studied[s]).length, lastIdx = ids.indexOf(prog.last);
   const t = l.tiempo && TIEMPO[l.tiempo];
   const pos = leccionIndex.findIndex(x => x.id === id), next = leccionIndex[pos + 1];
-  return `${back}<header class="tema-hero"><div class="tema-hero-main"><p class="tema-kicker">${esc(l.unit)} · ${esc(l.level)}</p><h1 lang="fr">${esc(l.title)}</h1><ul class="tema-facts"><li><b>${l.sections.length}</b> apartados</li>${l.minutes ? `<li><b>${l.minutes}</b> min</li>` : ''}<li><b>${meta.quiz}</b> preguntas</li></ul><p class="tema-why">${rich(l.intro.why)}</p>
+  return `${back}<header class="tema-hero"><div class="tema-hero-main"><p class="tema-kicker">Lección ${meta.n ?? ''} · ${esc(l.unit)} · ${esc(l.level)}</p><h1 lang="fr">${esc(l.title)}</h1><ul class="tema-facts"><li><b>${l.sections.length}</b> apartados</li>${l.minutes ? `<li><b>${l.minutes}</b> min</li>` : ''}<li><b>${meta.quiz}</b> preguntas</li></ul><p class="tema-why">${rich(l.intro.why)}</p>
 <div class="tema-progress"><p class="tema-progress-text"><b>${doneN}</b> de ${ids.length} apartados estudiados</p><progress max="${ids.length}" value="${doneN}" aria-label="Apartados estudiados"></progress>${lastIdx >= 0 ? `<a class="btn secondary tema-resume" href="${sectionHref(id, prog.last)}" data-resume="${esc(prog.last)}">Continuar donde lo dejaste · apartado ${lastIdx + 1}</a>` : ''}</div></div>
 ${l.intro.before || l.intro.goals ? `<div class="tema-intro">${l.intro.before ? `<section class="tema-before"><h2>Antes de empezar</h2><ul>${l.intro.before.map(i => `<li>${rich(i)}</li>`).join('')}</ul></section>` : ''}${l.intro.goals ? `<section class="tema-goals"><h2>Al terminar sabrás</h2><ul>${l.intro.goals.map(i => `<li>${rich(i)}</li>`).join('')}</ul></section>` : ''}</div>` : ''}</header>
-<div class="tema-layout"><nav class="tema-index" aria-label="Apartados de la lección"><details open><summary>Apartados</summary><ol>${l.sections.map((s, i) => `<li data-section-li="${esc(s.id)}"${prog.studied[s.id] ? ' class="is-studied"' : ''}><a href="${sectionHref(id, s.id)}" data-section="${esc(s.id)}"><span class="tema-index-number">${i + 1}</span><span>${esc(s.title)}</span>${s.quiz?.length ? `<small>${s.quiz.length} preg.</small>` : ''}<span class="tema-index-done" aria-hidden="true">✓</span></a></li>`).join('')}${l.summary ? `<li><a href="${sectionHref(id, 'resumen')}" data-section="resumen"><span class="tema-index-number">✓</span><span>Resumen</span></a></li>` : ''}</ol></details>${t ? `<a class="btn secondary full" href="#/practicar?tiempos=${esc(t.id)}">Practicar el ${esc(t.label)} →</a>` : ''}</nav>
+${guide('leccion', 'Cómo estudiar esta lección', '', [['Lee los apartados en orden', 'El índice de la izquierda te dice dónde estás. Fíjate en las tablas (la terminación va en negrita) y en los recuadros «Ojo: error típico».'], ['Comprueba cada apartado', 'Responde el mini test del final: si fallas, la explicación te dice por qué. Después marca «He estudiado este apartado» y tu avance se guarda.'], [t ? 'Practica el ' + t.label : 'Pasa a la práctica', t ? 'Al terminar, practica solo este tiempo. Las formas que escribas entran en tu repaso diario hasta que las domines.' : 'Al terminar, empieza por practicar el présent desde la sección Practicar.']])}<div class="tema-layout"><nav class="tema-index" aria-label="Apartados de la lección"><details open><summary>Apartados</summary><ol>${l.sections.map((s, i) => `<li data-section-li="${esc(s.id)}"${prog.studied[s.id] ? ' class="is-studied"' : ''}><a href="${sectionHref(id, s.id)}" data-section="${esc(s.id)}"><span class="tema-index-number">${i + 1}</span><span>${esc(s.title)}</span>${s.quiz?.length ? `<small>${s.quiz.length} preg.</small>` : ''}<span class="tema-index-done" aria-hidden="true">✓</span></a></li>`).join('')}${l.summary ? `<li><a href="${sectionHref(id, 'resumen')}" data-section="resumen"><span class="tema-index-number">✓</span><span>Resumen</span></a></li>` : ''}</ol></details>${t ? `<a class="btn secondary full" href="#/practicar?tiempos=${esc(t.id)}">Practicar el ${esc(t.label)} →</a>` : ''}</nav>
 <article class="tema-body">${l.sections.map((s, i) => `<section class="tema-section" id="apartado-${esc(s.id)}" aria-labelledby="titulo-${esc(s.id)}"><div class="tema-section-content"><header class="tema-section-head"><span class="tema-section-number" aria-hidden="true">${i + 1}</span><div><h2 id="titulo-${esc(s.id)}"><span class="sr-only">Apartado ${i + 1}. </span>${esc(s.title)}</h2></div></header>${s.blocks.map(temaBlock).join('')}<div class="studied-row"><button type="button" class="studied-toggle" data-action="leccion-studied" data-id="${esc(id)}" data-section="${esc(s.id)}" aria-pressed="${prog.studied[s.id] ? 'true' : 'false'}"><span class="studied-box" aria-hidden="true"></span>He estudiado este apartado</button></div></div>${s.quiz?.length ? `<aside class="tema-section-questions" aria-label="Comprueba el apartado ${i + 1}"><h3>Comprueba lo que has aprendido</h3>${s.quiz.map((q, k) => quizItem(id, s.id, q, k)).join('')}</aside>` : ''}</section>`).join('')}
 ${l.summary ? `<section class="tema-section tema-summary" id="apartado-resumen"><div class="tema-section-content"><h2>Resumen: lo que tienes que saber</h2><ul>${l.summary.map(i => `<li>${rich(i)}</li>`).join('')}</ul>${t ? `<a class="btn" href="#/practicar?tiempos=${esc(t.id)}">Practicar el ${esc(t.label)} →</a>` : ''}${next ? ` <a class="btn secondary" href="#/leccion/${esc(next.id)}">Siguiente lección: ${esc(next.title)} →</a>` : ''}</div></section>` : ''}
 <p class="local-note">Explicación propia escrita para hispanohablantes. Consulta los créditos para ver las fuentes abiertas utilizadas.</p></article></div>`;
 }
+// Guía plegable al principio de cada sección: qué vas a hacer y cómo sacarle partido. Se recuerda si la ocultas.
+function guide(id, title, intro, steps) {
+  const closed = read('guide:' + id, false) === true;
+  return '<details class="fr-guide" data-guide="' + esc(id) + '"' + (closed ? '' : ' open') + '><summary><b>' + esc(title) + '</b></summary><div class="fr-guide-body">' + (intro ? '<p>' + rich(intro) + '</p>' : '') + '<ol class="fr-steps" style="--n:' + steps.length + '">' + steps.map(([t, d]) => '<li><span><b>' + esc(t) + '</b>' + rich(d) + '</span></li>').join('') + '</ol></div></details>';
+}
+const NIVEL_INFO = {
+  A1: { title: 'A1 · Primeros pasos', text: 'Presentarte, hablar de tu día a día en presente y contar lo que acabas de hacer o vas a hacer.' },
+  A2: { title: 'A2 · Contar y planear', text: 'Contar lo que pasó y cómo era, hablar del futuro, dar instrucciones y pedir las cosas con cortesía.' },
+  B1: { title: 'B1 · Matizar y opinar', text: 'Expresar deseos, dudas e hipótesis, encadenar varios tiempos en un relato y defender tu opinión.' }
+};
+const lessonDone = l => Object.keys(leccionProgress(l.id).studied).length >= l.sections;
 function leccionesPage() {
-  if (!leccionIndex.length) return `${heading('Lecciones', 'Todavía no hay lecciones publicadas.')}`;
-  const units = [...new Set(leccionIndex.map(l => l.unit))];
-  return `${heading('Lecciones', 'Cada tiempo verbal explicado desde el español: cómo se forma, cuándo se usa y los errores típicos. Al final de cada apartado hay un mini test.')}
-${units.map(u => `<h2 class="fr-unit">${esc(u)}</h2><section class="topic-list">${leccionIndex.filter(l => l.unit === u).map(l => { const p = leccionProgress(l.id); const done = Object.keys(p.studied).length; return `<a class="topic-card" href="#/leccion/${esc(l.id)}"><span class="unit-number">${esc(l.level)}</span><div><h2 lang="fr">${esc(l.title)}</h2><p>${l.sections} apartados · ${l.quiz} preguntas${l.minutes ? ` · ${l.minutes} min` : ''}${done ? ` · ${Math.min(done, l.sections)}/${l.sections} estudiados` : ''}</p></div><span class="row-arrow" aria-hidden="true">›</span></a>`; }).join('')}</section>`).join('')}`;
+  if (!leccionIndex.length) return heading('Lecciones', 'Todavía no hay lecciones publicadas.');
+  const levels = [...new Set(leccionIndex.map(l => l.level))];
+  return heading('Lecciones', 'La teoría de cada tiempo verbal, explicada desde el español.') +
+    guide('lecciones', 'Cómo funcionan las lecciones', 'Hay una lección por tiempo verbal, en el orden en que conviene aprenderlos. Cada una responde a tres preguntas: **cómo se forma**, **cuándo se usa** y **en qué se diferencia del español**.', [
+      ['Lee un apartado', 'Son cortos, con tablas y ejemplos traducidos. Los recuadros «Ojo» avisan de los errores típicos de hispanohablantes.'],
+      ['Haz el mini test', 'Al final de cada apartado hay preguntas que se corrigen al momento y explican por qué.'],
+      ['Practica el tiempo', 'Cuando termines, el botón «Practicar» te lleva a ejercicios solo de ese tiempo, que luego entran en tu repaso diario.']
+    ]) +
+    levels.map(lv => '<header class="fr-level-head"><h2>' + esc(NIVEL_INFO[lv]?.title || lv) + '</h2><p>' + esc(NIVEL_INFO[lv]?.text || '') + '</p></header><section class="fr-lesson-list">' +
+      leccionIndex.filter(l => l.level === lv).map(l => { const p = leccionProgress(l.id); const done = Math.min(Object.keys(p.studied).length, l.sections);
+        return '<a class="fr-lesson' + (done >= l.sections ? ' is-done' : '') + '" href="#/leccion/' + esc(l.id) + '"><span class="fr-lesson-n" aria-hidden="true">' + (done >= l.sections ? '✓' : (l.n ?? 0)) + '</span><div><h3 lang="fr">' + esc(l.title) + '</h3>' + (l.goals?.length ? '<ul>' + l.goals.map(g => '<li>' + rich(g.replace(/^Al terminar sabrás\s*/i, '')) + '</li>').join('') + '</ul>' : '') + '<small>' + l.sections + ' apartados · ' + l.quiz + ' preguntas' + (l.minutes ? ' · ' + l.minutes + ' min' : '') + (done ? ' · ' + done + '/' + l.sections + ' estudiados' : '') + '</small></div><span class="row-arrow" aria-hidden="true">›</span></a>'; }).join('') + '</section>').join('');
 }
 
 // ---------- inicio ----------
@@ -133,13 +151,25 @@ function home() {
   const due = dueCount();
   const stats = tenseStats();
   const started = stats.filter(t => t.seen);
-  const nextL = leccionIndex.find(l => { const p = leccionProgress(l.id); return Object.keys(p.studied).length < l.sections; });
-  return `${heading('Bonjour !', 'Tu objetivo: el B1. Hoy, un poco de repaso y un paso más con los verbos.')}
-<section class="fr-today">${due ? `<div class="fr-today-main"><p class="eyebrow">Repaso de hoy</p><h2><b>${due}</b> ${due === 1 ? 'forma te toca' : 'formas te tocan'} repasar</h2><button type="button" class="btn full" data-action="review-today">Empezar el repaso →</button></div>` : `<div class="fr-today-main"><p class="eyebrow">Repaso de hoy</p><h2>${started.length ? 'Nada pendiente. ¡Bien hecho!' : 'Empieza tu primera práctica'}</h2><a class="btn full" href="${started.length ? '#/practicar' : '#/practicar?tiempos=present'}">${started.length ? 'Practicar formas nuevas' : 'Practicar el présent'} →</a></div>`}
-${nextL ? `<a class="fr-next" href="#/leccion/${esc(nextL.id)}"><span class="eyebrow">Siguiente lección</span><b lang="fr">${esc(nextL.title)}</b><small>${esc(nextL.unit)} · ${esc(nextL.level)}</small></a>` : ''}</section>
-<section class="fr-progress" aria-labelledby="fr-progress-title"><h2 id="fr-progress-title">Tu dominio por tiempo verbal</h2><ul>${stats.map(t => { const pct = t.total ? Math.round(100 * t.mastered / t.total) : 0, seen = t.total ? Math.round(100 * t.seen / t.total) : 0; return `<li><a href="#/practicar?tiempos=${t.id}"><span class="fr-progress-name"><b lang="fr">${esc(t.label)}</b><small>${t.nivel} · ${t.mastered}/${t.total} dominadas${t.due ? ` · ${t.due} para hoy` : ''}</small></span><span class="fr-bar" aria-hidden="true"><span class="fr-bar-seen" style="width:${seen}%"></span><span class="fr-bar-ok" style="width:${pct}%"></span></span><span class="sr-only">${pct}% dominado</span></a></li>`; }).join('')}</ul><p class="small fr-muted">Barra clara: formas que ya has practicado. Barra oscura: formas dominadas (acertadas varias veces seguidas en días distintos).</p></section>
-<section class="topic-list" aria-label="Secciones"><a class="topic-card" href="#/verbos"><span class="unit-number">${verbCount()}</span><div><h2>Verbos</h2><p>Todas las conjugaciones, con audio</p></div><span class="row-arrow" aria-hidden="true">›</span></a><a class="topic-card" href="#/lecciones"><span class="unit-number">${leccionIndex.length}</span><div><h2>Lecciones</h2><p>Cómo se forma y cuándo se usa cada tiempo</p></div><span class="row-arrow" aria-hidden="true">›</span></a></section>
-<p class="local-note">Tu progreso se guarda solo en este navegador.</p>`;
+  const nextL = leccionIndex.find(l => !lessonDone(l));
+  const current = nextL?.level || 'B1';
+  const route = ['A1', 'A2', 'B1'].map(lv => { const ls = leccionIndex.filter(l => l.level === lv); const done = ls.filter(lessonDone).length;
+    return '<li class="fr-level' + (lv === current ? ' is-current' : '') + '"><span>' + lv + '</span><div><b>' + esc(NIVEL_INFO[lv].title.split(' · ')[1]) + '</b><p>' + esc(NIVEL_INFO[lv].text) + '</p><div class="fr-level-links">' + ls.map(l => '<a href="#/leccion/' + esc(l.id) + '" lang="fr">' + (lessonDone(l) ? '✓ ' : '') + esc(l.title) + '</a>').join('') + '</div>' + (ls.length ? '<progress max="' + ls.length + '" value="' + done + '" aria-label="Lecciones de ' + lv + ' terminadas"></progress>' : '') + '</div></li>'; }).join('');
+  const today = due
+    ? '<div class="fr-today-main"><p class="eyebrow">Repaso de hoy</p><h2><b>' + due + '</b> ' + (due === 1 ? 'forma te toca' : 'formas te tocan') + ' repasar</h2><button type="button" class="btn full" data-action="review-today">Empezar el repaso →</button></div>'
+    : '<div class="fr-today-main"><p class="eyebrow">Repaso de hoy</p><h2>' + (started.length ? 'Nada pendiente. ¡Bien hecho!' : 'Empieza tu primera práctica') + '</h2><a class="btn full" href="' + (started.length ? '#/practicar' : '#/practicar?tiempos=present') + '">' + (started.length ? 'Practicar formas nuevas' : 'Practicar el présent') + ' →</a></div>';
+  return heading('Bonjour !', 'Tu objetivo: el B1. Esta app se centra en lo que más cuesta: conjugar los verbos y saber qué tiempo usar.') +
+    guide('inicio', 'Cómo usar la app: 15 minutos al día', 'La idea es simple: entender un tiempo verbal, practicarlo hasta que salga solo y repasarlo justo antes de olvidarlo.', [
+      ['Aprende', 'En **Lecciones**, un tiempo verbal cada vez: cómo se forma, cuándo se usa y en qué se diferencia del español.'],
+      ['Practica', 'En **Practicar**, escribe formas, completa frases reales y elige el tiempo correcto. Los acentos tienen botones.'],
+      ['Repasa', 'Cada día, el **Repaso de hoy** te trae solo las formas que te tocan. Lo que fallas vuelve pronto; lo que dominas, cada vez más tarde.'],
+      ['Consulta', 'En **Verbos** tienes las tablas completas de 143 verbos, con audio, para mirar cualquier duda.']
+    ]) +
+    '<section class="fr-today">' + today + (nextL ? '<a class="fr-next" href="#/leccion/' + esc(nextL.id) + '"><span class="eyebrow">Siguiente lección</span><b lang="fr">' + esc(nextL.title) + '</b><small>' + esc(nextL.goals?.[0]?.replace(/^Al terminar sabrás\s*/i, '') || nextL.unit) + '</small></a>' : '') + '</section>' +
+    '<section class="fr-route" aria-labelledby="fr-route-title"><h2 id="fr-route-title">Tu ruta hasta el B1</h2><ol>' + route + '</ol></section>' +
+    '<div class="fr-home"><section class="fr-progress" aria-labelledby="fr-progress-title"><h2 id="fr-progress-title">Tu dominio por tiempo verbal</h2><ul>' + stats.map(t => { const pct = t.total ? Math.round(100 * t.mastered / t.total) : 0, seen = t.total ? Math.round(100 * t.seen / t.total) : 0; return '<li><a href="#/practicar?tiempos=' + t.id + '"><span class="fr-progress-name"><b lang="fr">' + esc(t.label) + '</b><small>' + t.nivel + ' · ' + t.mastered + '/' + t.total + ' dominadas' + (t.due ? ' · ' + t.due + ' para hoy' : '') + '</small></span><span class="fr-bar" aria-hidden="true"><span class="fr-bar-seen" style="width:' + seen + '%"></span><span class="fr-bar-ok" style="width:' + pct + '%"></span></span><span class="sr-only">' + pct + '% dominado</span></a></li>'; }).join('') + '</ul><p class="small fr-muted">Barra clara: formas que ya has practicado. Barra oscura: formas dominadas (acertadas varias veces seguidas en días distintos). Toca un tiempo para practicarlo.</p></section>' +
+    '<section class="topic-list" aria-label="Secciones"><a class="topic-card" href="#/verbos"><span class="unit-number">' + verbCount() + '</span><div><h2>Verbos</h2><p>Tablas completas con audio para consultar</p></div><span class="row-arrow" aria-hidden="true">›</span></a><a class="topic-card" href="#/lecciones"><span class="unit-number">' + leccionIndex.length + '</span><div><h2>Lecciones</h2><p>La teoría de cada tiempo, desde el español</p></div><span class="row-arrow" aria-hidden="true">›</span></a><a class="topic-card" href="#/practicar"><span class="unit-number">✎</span><div><h2>Practicar</h2><p>Elige tiempos y verbos y a escribir</p></div><span class="row-arrow" aria-hidden="true">›</span></a></section></div>' +
+    '<p class="local-note">Tu progreso se guarda solo en este navegador.</p>';
 }
 
 function creditosPage() {
@@ -159,7 +189,7 @@ function render(focus = true) {
   const nav = path === '/inicio' || path === '/' ? 'inicio' : path === '/verbos' || path.startsWith('/verbo/') ? 'verbos' : path.startsWith('/practicar') ? 'practicar' : path.startsWith('/leccion') ? 'lecciones' : '';
   document.querySelectorAll('[data-nav]').forEach(a => { if (a.dataset.nav === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const wide = /^\/leccion\/[a-z0-9-]+$/.test(path) || path.startsWith('/verbo/');
-  main.className = wide ? 'wide-main' : '';
+  main.className = wide ? 'wide-main' : path.startsWith('/practicar/') ? 'fr-narrow' : '';
   document.body.classList.toggle('route-wide', wide);
   if (path === '/inicio' || path === '/') main.innerHTML = home();
   else if (path === '/lecciones') main.innerHTML = leccionesPage();
@@ -206,6 +236,7 @@ $('#dialog').addEventListener('close', () => { if (dialogTrigger?.isConnected) d
 
 // ---------- eventos ----------
 document.addEventListener('input', e => { onInput(e); });
+document.addEventListener('toggle', e => { const g = e.target?.dataset?.guide; if (g) write('guide:' + g, !e.target.open); }, true);
 document.addEventListener('change', e => { onChange(e); });
 document.addEventListener('keydown', e => { if (!e.altKey && !e.ctrlKey && !e.metaKey) onKeydown(e); });
 document.addEventListener('click', e => {
@@ -239,7 +270,7 @@ document.addEventListener('click', e => {
 });
 window.addEventListener('hashchange', () => render());
 
-setupVerbos({ read, write, esc, rich, heading, notFound, render, ask, currentRoute, storageFailed: () => storageFailed });
+setupVerbos({ read, write, esc, rich, heading, guide, notFound, render, ask, currentRoute, storageFailed: () => storageFailed });
 async function init() {
   try {
     const get = url => fetch(url, { signal: AbortSignal.timeout(15000) }).then(r => { if (!r.ok) throw Error('HTTP ' + r.status); return r.json(); });

@@ -86,9 +86,8 @@ function verbRows() {
 }
 function verbosPage() {
   const seg = ['', ...NIVELES].map(n => `<button type="button" class="${listFilter.nivel === n ? 'active' : ''}" data-action="verb-level" data-level="${n}" aria-pressed="${listFilter.nivel === n}">${n || 'Todos'}</button>`).join('');
-  return `${ctx.heading('Verbos', `Los ${verbos.length} verbos más útiles, ordenados por frecuencia. Toca uno para ver todas sus formas y escucharlas.`)}
+  return `${ctx.heading('Verbos', `Los ${verbos.length} verbos más útiles del francés, ordenados de más a menos frecuente.`)}${ctx.guide('verbos', 'Para qué sirve esta sección', 'Es tu **libro de conjugación**: aquí se consulta, la práctica está en «Practicar». Los primeros verbos de la lista son los que más vas a oír y usar, así que conviene dominarlos antes.', [['Busca', 'En francés o en español («tener», «avoir»), o filtra por nivel.'], ['Abre la ficha', 'Verás los 11 tiempos hasta el B1, el participio, el auxiliar y el modelo que sigue el verbo, con audio en cada tiempo.'], ['Practica ese verbo', 'Desde la ficha puedes practicar solo ese verbo. La barra verde de la lista indica cuánto lo dominas.']])}
 <div class="fr-toolbar"><label class="sr-only" for="verb-search">Buscar verbo</label><input id="verb-search" type="search" placeholder="Buscar en francés o en español…" value="${esc(listFilter.q)}" autocomplete="off" spellcheck="false"><div class="segmented" role="group" aria-label="Filtrar por nivel">${seg}</div></div>
-<a class="btn full" href="#/practicar">Practicar verbos →</a>
 <section class="fr-verb-list" id="verb-list" aria-label="Lista de verbos">${verbRows()}</section>
 <p class="local-note">La barra de cada verbo indica qué parte de sus formas tienes dominada en el repaso.</p>`;
 }
@@ -111,7 +110,7 @@ function verboPage(id) {
   const pos = verbos.indexOf(v);
   const prev = verbos[pos - 1], next = verbos[pos + 1];
   return `<a class="back-link" href="#/verbos">← Verbos</a>
-<header class="fr-verb-hero"><p class="eyebrow">Verbo n.º ${v.rank} · ${esc(v.nivel)}</p><h1 lang="fr">${esc(v.inf)} ${speakBtn(v.inf, 'Escuchar el infinitivo')}</h1><p class="lead">${esc(v.es)}</p><p class="fr-chips">${verbChips(v)}</p>
+<header class="fr-verb-hero"><p class="small fr-muted fr-verb-help">Aquí tienes todas las formas de este verbo. Cada tiempo tiene un botón para escucharlo; las formas grises son alternativas igual de válidas.</p><p class="eyebrow">Verbo n.º ${v.rank} · ${esc(v.nivel)}</p><h1 lang="fr">${esc(v.inf)} ${speakBtn(v.inf, 'Escuchar el infinitivo')}</h1><p class="lead">${esc(v.es)}</p><p class="fr-chips">${verbChips(v)}</p>
 <dl class="fr-facts"><div><dt>Participio pasado</dt><dd lang="fr">${esc(pp)}</dd></div><div><dt>Participio presente</dt><dd lang="fr">${esc(ppres || '—')}</dd></div><div><dt>Auxiliar</dt><dd>${esc(auxLabel(v))}</dd></div></dl>
 <p class="fr-model"><b>Modelo:</b> ${esc(model.nota)}.${agree}${ambos}</p>
 <div class="fr-actions"><a class="btn" href="#/practicar?verbo=${esc(v.id)}">Practicar este verbo →</a></div></header>
@@ -158,7 +157,7 @@ function practicarPage(params) {
   const v = o.verbo ? byId.get(o.verbo) : null;
   const tChecks = TIEMPOS.map(t => `<label class="fr-check"><input type="checkbox" name="drill-tiempo" value="${t.id}" ${o.tiempos.includes(t.id) ? 'checked' : ''}><span><b>${esc(t.label)}</b><small>${esc(t.es)} · ${t.nivel}</small></span></label>`).join('');
   const types = Object.entries(TYPE_LABEL).map(([k, l]) => `<label class="fr-check"><input type="checkbox" name="drill-type" value="${k}" ${o.types.includes(k) ? 'checked' : ''}><span><b>${esc(l)}</b><small>${k === 'conj' ? 'Escribes la forma; entra en tu repaso diario' : k === 'frase' ? `${frases.length} frases de Tatoeba con el verbo en contexto` : k === 'aux' ? 'Elige el auxiliar del passé composé' : `${uso.length} frases para elegir el tiempo correcto`}</small></span></label>`).join('');
-  return `${ctx.heading('Practicar', 'Elige qué tiempos y qué verbos quieres trabajar. Primero salen los que te tocan repasar y después formas nuevas.')}
+  return `${ctx.heading('Practicar', 'Aquí es donde los verbos se quedan: escribiendo, no solo leyendo.')}${ctx.guide('practicar', 'Cómo funciona la práctica', 'Cada sesión mezcla los ejercicios que elijas. **Primero salen las formas que te toca repasar** y después formas nuevas. Si fallas una forma, vuelve pronto; si la aciertas varias veces seguidas, se espacia (1, 2, 4, 8… días) hasta que se considera dominada.', [['Elige los verbos', 'Empieza por «Verbos A1» o «Los 20 más frecuentes». Ya irás ampliando.'], ['Elige los tiempos', 'Mejor pocos y bien: los que hayas visto en las lecciones. Los botones rápidos marcan los de cada nivel.'], ['Elige los ejercicios', '**Conjugar**: escribes la forma suelta. **Frases reales**: el verbo en contexto. **Avoir o être**: el auxiliar del passé composé. **¿Qué tiempo va aquí?**: eliges el tiempo correcto en una frase.']])}
 ${active ? `<a class="resume-link" href="#/practicar/sesion"><span><b>Práctica en curso</b><small>${active.index} de ${active.cards.length} hechas</small></span><span aria-hidden="true">→</span></a>` : ''}
 <form class="fr-setup" id="drill-setup" novalidate>
 ${v ? `<div class="fr-only-verb"><p>Solo el verbo <b lang="fr">${esc(v.inf)}</b> (${esc(v.es)}).</p><a href="#/practicar" class="btn text">Elegir otros verbos</a></div>` : `<label class="field-label" for="drill-set">Verbos</label><select id="drill-set" name="set">${Object.entries(SET_LABEL).map(([k, l]) => `<option value="${k}" ${o.set === k ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>`}
