@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Bitácora Français">
+  <link rel="icon" href="assets/notebook.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#103f4f">
+  <meta name="description" content="Aprende francés hasta el B1: conjugación de verbos con repetición espaciada, lecciones de los tiempos verbales y ejercicios.">
+  <title>Bitácora Français · Verbos y tiempos hasta el B1</title>
+  <link rel="preload" href="assets/font-5.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css?v=34">
+  <link rel="stylesheet" href="frances.css?v=1">
+  <link rel="stylesheet" href="asistente.css?v=5">
+  <script type="module" src="app.js?v=1"></script>
+  <script type="module" src="pomodoro-boot.js?v=1"></script>
+  <script type="module" src="asistente-boot.js?v=7"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="topbar"><div class="topbar-inner">
+    <a class="brand" href="#/inicio" aria-label="Bitácora Français, inicio"><img src="assets/notebook.svg" width="30" height="30" alt=""><span>Bitácora <b>FRANÇAIS</b></span></a>
+    <span class="local-label"><span class="status-dot"></span> Progreso en este navegador</span>
+  </div></header>
+  <div id="notice" class="global-notice" role="status" hidden></div>
+  <main id="main" tabindex="-1"><div class="loading"><span class="spinner" aria-hidden="true"></span><p>Cargando tu cuaderno de francés…</p></div></main>
+<nav class="bottom-nav" aria-label="Navegación principal"><a href="#/inicio" data-nav="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Inicio</span></a><a href="#/verbos" data-nav="verbos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg><span>Verbos</span></a><a href="#/practicar" data-nav="practicar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/></svg><span>Practicar</span></a><a href="#/lecciones" data-nav="lecciones"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7zM7 8h1m8 0h1"/></svg><span>Lecciones</span></a></nav>
+  <footer><span>BITÁCORA FRANÇAIS <span aria-hidden="true">/</span> Objetivo B1</span><span>Práctica personal <a href="#/creditos">Créditos y fuentes ↗</a></span></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><div class="dialog-body"><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="actions"><button type="button" class="btn secondary" id="dialog-cancel">Cancelar</button><button type="button" class="btn" id="dialog-confirm">Aceptar</button></div></div></dialog>
+  <noscript>Activa JavaScript para usar la app.</noscript>
+</body>
+</html>

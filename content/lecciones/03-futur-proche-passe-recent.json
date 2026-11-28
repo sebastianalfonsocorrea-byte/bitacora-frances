@@ -1,0 +1,244 @@
+{
+  "id": "futur-proche-passe-recent",
+  "title": "Le futur proche et le passé récent",
+  "unit": "Los tiempos verbales",
+  "level": "A1",
+  "tiempo": "futur_proche",
+  "minutes": 15,
+  "intro": {
+    "why": "Con solo dos verbos que ya conoces, aller y venir, puedes hablar de lo que vas a hacer y de lo que acabas de hacer. Son las dos formas más rápidas y naturales de moverte por el tiempo en una conversación, y se parecen mucho al español.",
+    "before": [
+      "Aller y venir en présent",
+      "Los verbos pronominales en présent (je me lève)",
+      "La negación ne…pas"
+    ],
+    "goals": [
+      "Al terminar sabrás formar el futur proche (je vais partir) y el passé récent (je viens de partir)",
+      "Colocarás bien los pronombres y la negación (je vais me lever, je ne vais pas le faire)",
+      "Evitarás los calcos de «ir a» y «acabar de»",
+      "Sabrás cuándo usar estas formas frente al présent y al passé composé"
+    ]
+  },
+  "sections": [
+    {
+      "id": "dos-piezas",
+      "title": "Las dos piezas: aller y venir",
+      "blocks": [
+        { "type": "p", "text": "Ambas construcciones usan un verbo conjugado en présent seguido de un **infinitivo**. Lo único que tienes que conjugar es aller o venir, así que conviene tenerlos frescos." },
+        {
+          "type": "table",
+          "title": "Aller y venir en présent",
+          "head": ["Persona", "aller", "venir"],
+          "rows": [
+            ["je", "je **vais**", "je **viens**"],
+            ["tu", "tu **vas**", "tu **viens**"],
+            ["il / elle / on", "il **va**", "il **vient**"],
+            ["nous", "nous **allons**", "nous **venons**"],
+            ["vous", "vous **allez**", "vous **venez**"],
+            ["ils / elles", "ils **vont**", "ils **viennent**"]
+          ]
+        },
+        { "type": "key", "text": "**Futur proche** = aller + infinitivo → «ir a + infinitivo». **Passé récent** = venir **de** + infinitivo → «acabar de + infinitivo»." }
+      ],
+      "quiz": [
+        {
+          "text": "Vous ___ à la réunion de demain ? (aller)",
+          "options": ["allons", "allez", "vont"],
+          "correct": 1,
+          "why": "Con vous, aller hace allez. Allons es la forma de nous y vont la de ils/elles."
+        },
+        {
+          "text": "Mes parents ___ de Lyon ce soir. (venir)",
+          "options": ["viennent", "venent", "vienent"],
+          "correct": 0,
+          "why": "Venir cambia de raíz y dobla la n en ils/elles: ils viennent. Las otras dos formas no existen."
+        }
+      ]
+    },
+    {
+      "id": "futur-proche",
+      "title": "El futur proche: aller + infinitivo",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Partir en futur proche",
+          "head": ["Persona", "Forma", "Traducción"],
+          "rows": [
+            ["je", "je **vais** partir", "voy a irme"],
+            ["tu", "tu **vas** partir", "vas a irte"],
+            ["il / elle / on", "il **va** partir", "va a irse"],
+            ["nous", "nous **allons** partir", "vamos a irnos"],
+            ["vous", "vous **allez** partir", "vais a iros / va a irse usted"],
+            ["ils / elles", "ils **vont** partir", "van a irse"]
+          ]
+        },
+        { "type": "list", "title": "Para qué se usa", "items": [
+          "Planes e intenciones: **Ce week-end, je vais voir mes parents.** (Este fin de semana voy a ver a mis padres.)",
+          "Algo inminente o que se ve venir: **Regarde ces nuages, il va pleuvoir.** (Mira esas nubes, va a llover.)",
+          "Advertencias: **Attention, tu vas tomber !** (¡Cuidado, que te vas a caer!)",
+          "En la conversación, para casi cualquier futuro: es más frecuente al hablar que el futur simple."
+        ] },
+        { "type": "exam", "text": "Calcar la preposición de «ir a»: «Je vais à manger» ✗. En francés no hay preposición entre aller y el infinitivo: **Je vais manger** (Voy a comer). La **à** solo aparece ante un lugar: **Je vais à Paris** (Voy a París)." },
+        { "type": "p", "text": "Y si quieres decir «voy a ir», se repite aller sin problema, igual que en español: **Je vais aller à Paris en mai** (Voy a ir a París en mayo)." }
+      ],
+      "quiz": [
+        {
+          "text": "«Voy a comer con Julien» se dice:",
+          "options": ["Je vais à manger avec Julien.", "Je vais de manger avec Julien.", "Je vais manger avec Julien."],
+          "correct": 2,
+          "why": "Aller va seguido directamente del infinitivo, sin preposición: je vais manger."
+        },
+        {
+          "text": "«Mira esas nubes: va a llover.» Regarde ces nuages : il ___ pleuvoir.",
+          "options": ["va", "vient de", "est"],
+          "correct": 0,
+          "why": "Algo inminente que ya se ve venir se expresa con el futur proche: il va pleuvoir. «Vient de pleuvoir» significaría que acaba de llover."
+        },
+        {
+          "text": "«Vamos a ir a la playa el domingo»:",
+          "options": ["Nous allons aller à la plage dimanche.", "Nous allons à aller à la plage dimanche.", "Nous allons en aller à la plage dimanche."],
+          "correct": 0,
+          "why": "El futur proche de aller es simplemente aller + aller: nous allons aller. No hay preposición entre los dos verbos; la à va delante del lugar."
+        }
+      ]
+    },
+    {
+      "id": "passe-recent",
+      "title": "El passé récent: venir de + infinitivo",
+      "blocks": [
+        { "type": "p", "text": "Para decir que algo **acaba de pasar**, el francés usa **venir de** + infinitivo. Ante vocal o h muda, **de** se convierte en **d'**." },
+        {
+          "type": "table",
+          "title": "Arriver en passé récent",
+          "head": ["Persona", "Forma", "Traducción"],
+          "rows": [
+            ["je", "je **viens d'**arriver", "acabo de llegar"],
+            ["tu", "tu **viens d'**arriver", "acabas de llegar"],
+            ["il / elle / on", "il **vient d'**arriver", "acaba de llegar"],
+            ["nous", "nous **venons d'**arriver", "acabamos de llegar"],
+            ["vous", "vous **venez d'**arriver", "acabáis de llegar / acaba de llegar usted"],
+            ["ils / elles", "ils **viennent d'**arriver", "acaban de llegar"]
+          ]
+        },
+        { "type": "list", "title": "Ejemplos", "items": [
+          "**Le train vient de partir.** (El tren acaba de salir.)",
+          "**Nous venons de finir** le projet. (Acabamos de terminar el proyecto.)",
+          "**Elle vient d'avoir** un bébé. (Acaba de tener un bebé.)"
+        ] },
+        { "type": "exam", "text": "Olvidar el **de**. «Je viens manger» ✗ si quieres decir «acabo de comer», porque **je viens manger** existe y significa otra cosa: **vengo a comer**. Compara: **Il vient dîner ce soir** (Viene a cenar esta noche) / **Il vient de dîner** (Acaba de cenar)." },
+        { "type": "p", "text": "Para contar algo en pasado, venir de también funciona en imparfait, igual que «acababa de» en español: **Je venais de sortir quand il a appelé** (Acababa de salir cuando llamó). Lo verás con más detalle en la lección del imparfait." }
+      ],
+      "quiz": [
+        {
+          "text": "«Acabo de llegar a la estación» se dice:",
+          "options": ["Je viens arriver à la gare.", "Je viens d'arriver à la gare.", "Je viens de arriver à la gare."],
+          "correct": 1,
+          "why": "Hace falta de, y ante la vocal de arriver se hace elisión: d'arriver. Sin de, la frase significaría «vengo a llegar», que no tiene sentido."
+        },
+        {
+          "text": "¿Qué significa «Sophie vient déjeuner demain»?",
+          "options": ["Sophie viene a comer mañana.", "Sophie acaba de comer.", "Sophie va a comer sola mañana."],
+          "correct": 0,
+          "why": "Sin de, venir + infinitivo expresa movimiento con un propósito: «viene a comer». El passé récent necesitaría de (vient de déjeuner), y además «demain» indica futuro."
+        },
+        {
+          "text": "El informe está recién terminado: Nous ___ finir le rapport.",
+          "options": ["allons", "venons de", "venons"],
+          "correct": 1,
+          "why": "Algo que acaba de ocurrir se expresa con venir de + infinitivo: nous venons de finir. Allons sería futuro, y venons sin de significaría «venimos a terminar»."
+        }
+      ]
+    },
+    {
+      "id": "pronombres-negacion",
+      "title": "Dónde van los pronombres y la negación",
+      "blocks": [
+        { "type": "p", "text": "Aquí está la gran diferencia con el español. En español puedes decir «me voy a levantar» o «voy a levantarme». En francés solo hay una posibilidad: el pronombre va **pegado al infinitivo**, porque es el verbo al que pertenece." },
+        {
+          "type": "table",
+          "title": "Se lever en futur proche y passé récent",
+          "head": ["Persona", "Futur proche", "Passé récent"],
+          "rows": [
+            ["je", "je vais **me** lever", "je viens de **me** lever"],
+            ["tu", "tu vas **te** lever", "tu viens de **te** lever"],
+            ["il / elle / on", "il va **se** lever", "il vient de **se** lever"],
+            ["nous", "nous allons **nous** lever", "nous venons de **nous** lever"],
+            ["vous", "vous allez **vous** lever", "vous venez de **vous** lever"],
+            ["ils / elles", "ils vont **se** lever", "ils viennent de **se** lever"]
+          ]
+        },
+        { "type": "p", "text": "Lo mismo pasa con los pronombres de complemento (le, la, lui, y, en…): **Je vais le faire** (Voy a hacerlo / Lo voy a hacer), **Je viens de lui parler** (Acabo de hablar con él / con ella)." },
+        { "type": "p", "text": "La negación rodea al verbo conjugado, es decir, a **aller**: **Je ne vais pas me lever** (No me voy a levantar), **Je ne vais pas le faire** (No voy a hacerlo). El passé récent casi nunca se niega; para decir «todavía no» se usa el passé composé: **Je n'ai pas encore mangé** (Todavía no he comido)." },
+        { "type": "exam", "text": "Colocar el pronombre delante de aller, como en «me voy a levantar»: «Je me vais lever» ✗, «Je le vais faire» ✗. Lo correcto: **Je vais me lever**, **Je vais le faire**." },
+        { "type": "exam", "text": "Dejar el pronombre en 3.ª persona: «Je vais se coucher» ✗. El pronombre cambia según quién hable: **je vais me coucher**, **tu vas te coucher**, **nous allons nous coucher**." }
+      ],
+      "quiz": [
+        {
+          "text": "«Me voy a acostar, estoy agotado» se dice:",
+          "options": ["Je me vais coucher, je suis épuisé.", "Je vais se coucher, je suis épuisé.", "Je vais me coucher, je suis épuisé."],
+          "correct": 2,
+          "why": "El pronombre va delante del infinitivo y concuerda con el sujeto: je vais me coucher. Ni puede ir delante de vais ni puede quedarse en «se»."
+        },
+        {
+          "text": "«No voy a hacerlo» se dice:",
+          "options": ["Je ne vais pas le faire.", "Je ne le vais pas faire.", "Je ne vais le pas faire."],
+          "correct": 0,
+          "why": "Ne…pas rodea al verbo conjugado (vais) y el pronombre le va pegado al infinitivo: je ne vais pas le faire."
+        },
+        {
+          "text": "Nous venons ___ réveiller.",
+          "options": ["de se", "de nous", "nous de"],
+          "correct": 1,
+          "why": "Detrás de venir va de, y luego el pronombre reflexivo de nous, que es nous: nous venons de nous réveiller."
+        }
+      ]
+    },
+    {
+      "id": "elegir-tiempo",
+      "title": "¿Qué tiempo elijo?",
+      "blocks": [
+        { "type": "p", "text": "Piensa en una línea del tiempo con el presente en el centro. El passé récent está pegado al presente por la izquierda; el futur proche, pegado por la derecha." },
+        {
+          "type": "table",
+          "title": "Del pasado al futuro",
+          "head": ["Tiempo", "Ejemplo", "Idea"],
+          "rows": [
+            ["Passé composé", "**J'ai mangé** à midi.", "Pasó, punto. (Comí a mediodía.)"],
+            ["Passé récent", "**Je viens de manger.**", "Pasó hace un momento. (Acabo de comer.)"],
+            ["Présent", "**Je mange.**", "Está pasando. (Como / Estoy comiendo.)"],
+            ["Futur proche", "**Je vais manger.**", "Va a pasar; ya está decidido o se ve venir. (Voy a comer.)"]
+          ]
+        },
+        { "type": "p", "text": "El futur proche y el futur simple (que verás más adelante) a menudo se pueden intercambiar. En general, el futur proche suena más cercano y conectado con el presente, y es el que más se oye en la conversación." },
+        { "type": "analogy", "text": "Si el passé récent es la taza de café todavía caliente encima de la mesa, el futur proche es la cafetera ya puesta al fuego." }
+      ],
+      "quiz": [
+        {
+          "text": "Son las 20:05 y tu tren salía a las 20:00. ¿Qué dices?",
+          "options": ["Le train va partir !", "Le train vient de partir !", "Le train part !"],
+          "correct": 1,
+          "why": "El tren salió hace un momento: es una acción terminada justo antes del presente, el terreno del passé récent."
+        },
+        {
+          "text": "Tienes las maletas en la puerta: «Nos vamos de vacaciones dentro de una hora».",
+          "options": ["Nous allons partir en vacances dans une heure.", "Nous venons de partir en vacances dans une heure.", "Nous sommes partis en vacances dans une heure."],
+          "correct": 0,
+          "why": "Es un plan inmediato y ya decidido: futur proche. Las otras dos opciones hablan de algo pasado y chocan con «dans une heure» (dentro de una hora)."
+        },
+        {
+          "text": "«Je viens de voir Paul» equivale aproximadamente a:",
+          "options": ["Je vais voir Paul tout à l'heure.", "Je vois Paul tous les jours.", "J'ai vu Paul il y a un instant."],
+          "correct": 2,
+          "why": "Venir de + infinitivo expresa un pasado muy reciente: «acabo de ver a Paul», es decir, lo he visto hace un instante."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Futur proche = aller en présent + infinitivo: je vais partir (voy a irme). Sin preposición.",
+    "Passé récent = venir en présent + de + infinitivo: je viens de partir (acabo de irme).",
+    "Sin de, venir + infinitivo significa «venir a hacer algo»: il vient dîner = viene a cenar.",
+    "Los pronombres van pegados al infinitivo: je vais me lever, je viens de lui parler.",
+    "La negación rodea a aller: je ne vais pas le faire."
+  ]
+}

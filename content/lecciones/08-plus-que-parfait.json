@@ -1,0 +1,413 @@
+{
+  "id": "plus-que-parfait",
+  "title": "Le plus-que-parfait",
+  "unit": "Los tiempos verbales",
+  "level": "B1",
+  "tiempo": "plus_que_parfait",
+  "minutes": 20,
+  "intro": {
+    "why": "El plus-que-parfait es el «pasado del pasado»: lo que ya había ocurrido antes de otro momento pasado. Equivale casi siempre al pluscuamperfecto español (había comido), así que la idea te resultará familiar; el reto está en usarlo siempre que el francés lo pide.",
+    "before": [
+      "Dominar el passé composé: elección de avoir o être y concordancia del participio.",
+      "Conjugar avoir y être en imparfait (j'avais, j'étais…)."
+    ],
+    "goals": [
+      "Formar el plus-que-parfait con avoir y con être, con la concordancia correcta.",
+      "Expresar que una acción pasada ocurrió antes que otra.",
+      "Expresar arrepentimiento con si + plus-que-parfait (si j'avais su…).",
+      "Contar en estilo indirecto lo que alguien dijo en el pasado."
+    ]
+  },
+  "sections": [
+    {
+      "id": "formacion",
+      "title": "Formación: avoir o être en imparfait + participio",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El plus-que-parfait se construye como el passé composé, pero con el auxiliar en **imparfait**: **avais / étais + participio pasado**."
+        },
+        {
+          "type": "table",
+          "title": "Plus-que-parfait",
+          "head": [
+            "Persona",
+            "parler (avoir)",
+            "aller (être)",
+            "se lever (être)"
+          ],
+          "rows": [
+            [
+              "je",
+              "j'**avais** parlé",
+              "j'**étais** allé(e)",
+              "je m'**étais** levé(e)"
+            ],
+            [
+              "tu",
+              "tu **avais** parlé",
+              "tu **étais** allé(e)",
+              "tu t'**étais** levé(e)"
+            ],
+            [
+              "il / elle / on",
+              "il **avait** parlé",
+              "il **était** allé / elle **était** allée",
+              "il s'**était** levé / elle s'**était** levée"
+            ],
+            [
+              "nous",
+              "nous **avions** parlé",
+              "nous **étions** allé(e)s",
+              "nous nous **étions** levé(e)s"
+            ],
+            [
+              "vous",
+              "vous **aviez** parlé",
+              "vous **étiez** allé(e)(s)",
+              "vous vous **étiez** levé(e)(s)"
+            ],
+            [
+              "ils / elles",
+              "ils **avaient** parlé",
+              "ils **étaient** allés / elles **étaient** allées",
+              "ils s'**étaient** levés / elles s'**étaient** levées"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Las reglas son las del passé composé",
+          "items": [
+            "Llevan **être** los verbos de movimiento y cambio de estado (aller, venir, partir, arriver, naître, mourir, rester, tomber…) y todos los **pronominales**.",
+            "Con **être**, el participio **concuerda con el sujeto**: elle était partie, ils étaient arrivés.",
+            "Con **avoir**, el participio concuerda solo con un **complemento directo colocado antes**: la lettre que j'avais écrit**e**, les clés qu'il avait perdu**es**."
+          ]
+        },
+        {
+          "type": "analogy",
+          "text": "El español hace lo mismo con un solo auxiliar: «había hablado», «había ido». El francés reparte entre avais y étais, exactamente como en el passé composé reparte entre ai y suis."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Quand je suis arrivé, ils ___ déjà. (partir)",
+          "options": [
+            "avaient partis",
+            "avaient parti",
+            "étaient partis"
+          ],
+          "correct": 2,
+          "why": "Partir lleva être, y con être el participio concuerda con el sujeto (ils → partis): «ils étaient déjà partis»."
+        },
+        {
+          "text": "Elle ___ tôt ce jour-là. (se lever)",
+          "options": [
+            "s'avait levée",
+            "s'était levée",
+            "s'était levé"
+          ],
+          "correct": 1,
+          "why": "Los pronominales llevan être y el participio concuerda con el sujeto femenino: «elle s'était levée»."
+        },
+        {
+          "text": "Il a retrouvé les photos qu'il ___. (perdre)",
+          "options": [
+            "avait perdues",
+            "avait perdu",
+            "était perdues"
+          ],
+          "correct": 0,
+          "why": "Con avoir, el participio concuerda con el complemento directo colocado antes («les photos», femenino plural): «qu'il avait perdues»."
+        }
+      ]
+    },
+    {
+      "id": "anterioridad",
+      "title": "El pasado del pasado",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El uso principal: cuando cuentas algo en pasado y necesitas mencionar una acción **anterior** a ese momento. Piensa en una línea del tiempo con dos puntos en el pasado: el plus-que-parfait marca el más antiguo."
+        },
+        {
+          "type": "example",
+          "text": "Quand je suis arrivé au cinéma, le film **avait** déjà **commencé**.\nCuando llegué al cine, la película ya había empezado.\n(Primero empieza la película; después llego yo.)\n\nJ'étais fatigué parce que j'**avais mal dormi**.\nEstaba cansado porque había dormido mal."
+        },
+        {
+          "type": "p",
+          "text": "Fíjate en la diferencia con el passé composé, que presenta las acciones **en el orden en que pasaron**:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Frase",
+            "Qué significa"
+          ],
+          "rows": [
+            [
+              "Quand il est arrivé, nous **avons dîné**.",
+              "Llegó y entonces cenamos (después)."
+            ],
+            [
+              "Quand il est arrivé, nous **avions dîné**.",
+              "Cuando llegó, ya habíamos cenado (antes)."
+            ]
+          ]
+        },
+        {
+          "type": "exam",
+          "text": "En el español hablado de muchas zonas se dice «cuando llegué, la película ya empezó». En francés eso no funciona: si la acción es anterior a otro momento pasado, usa el plus-que-parfait. **Le film avait déjà commencé.**"
+        },
+        {
+          "type": "key",
+          "text": "Palabras que suelen anunciarlo: **déjà** (ya), **la veille** (el día anterior), **avant** (antes), **parce que** cuando explica algo anterior, y verbos como **comprendre, apprendre, se rendre compte que** + algo que había pasado antes."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Je n'avais plus faim parce que j'___ un sandwich une heure avant. (manger)",
+          "options": [
+            "ai mangé",
+            "mangeais",
+            "avais mangé"
+          ],
+          "correct": 2,
+          "why": "Comer el sándwich es anterior a «no tener hambre» (también en pasado): plus-que-parfait «j'avais mangé»."
+        },
+        {
+          "text": "Quand la police est arrivée, le voleur ___. (s'enfuir)",
+          "options": [
+            "s'est enfui",
+            "s'était enfui",
+            "s'enfuyait"
+          ],
+          "correct": 1,
+          "why": "El ladrón huyó antes de que llegara la policía: «s'était enfui». Con el passé composé se entendería que huyó después."
+        },
+        {
+          "text": "Ce jour-là, j'ai compris que j'___ une erreur. (faire)",
+          "options": [
+            "avais fait",
+            "faisais",
+            "ferais"
+          ],
+          "correct": 0,
+          "why": "Comprendí (pasado) algo que había hecho antes: plus-que-parfait «j'avais fait»."
+        }
+      ]
+    },
+    {
+      "id": "si-arrepentimiento",
+      "title": "Si + plus-que-parfait: lo que pudo ser y no fue",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Para hablar de una condición **irreal en el pasado** (algo que no pasó) y de su consecuencia imaginaria, el francés usa:"
+        },
+        {
+          "type": "key",
+          "text": "**Si + plus-que-parfait**, **conditionnel passé**.\nSi j'**avais su**, je **serais venu**.\nSi lo hubiera sabido, habría venido."
+        },
+        {
+          "type": "p",
+          "text": "El **conditionnel passé** se forma con el auxiliar en condicional + participio: **j'aurais fait, tu aurais pu, elle serait partie, nous serions restés**."
+        },
+        {
+          "type": "table",
+          "title": "Español → francés",
+          "head": [
+            "Español",
+            "Francés"
+          ],
+          "rows": [
+            [
+              "Si **hubieras estudiado**, **habrías aprobado**.",
+              "Si tu **avais étudié**, tu **aurais réussi**."
+            ],
+            [
+              "Si **hubiéramos salido** antes, no **habríamos perdido** el tren.",
+              "Si nous **étions partis** plus tôt, nous n'**aurions** pas **raté** le train."
+            ],
+            [
+              "Si ella me **hubiera llamado**, la **habría ayudado**.",
+              "Si elle m'**avait appelé**, je l'**aurais aidée**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Como con si + imparfait, el español usa aquí subjuntivo (hubiera sabido) y el francés usa indicativo (avais su). Y para expresar un lamento suelto: **Si seulement j'avais écouté !** — ¡Ojalá hubiera escuchado! / ¡Si al menos hubiera escuchado!"
+        },
+        {
+          "type": "exam",
+          "text": "«Si j'aurais su, j'aurais pas venu» es una frase famosa precisamente por estar mal. La forma correcta es **si j'avais su, je ne serais pas venu**: plus-que-parfait tras si, y venir con être."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Si tu m'___, je serais venu t'aider. (appeler)",
+          "options": [
+            "avais appelé",
+            "aurais appelé",
+            "as appelé"
+          ],
+          "correct": 0,
+          "why": "Tras el si de una condición irreal en el pasado va el plus-que-parfait: «si tu m'avais appelé». Nunca condicional tras si."
+        },
+        {
+          "text": "Si elle avait pris le bus, elle ___ à l'heure. (arriver)",
+          "options": [
+            "était arrivée",
+            "serait arrivée",
+            "aurait arrivé"
+          ],
+          "correct": 1,
+          "why": "La consecuencia va en conditionnel passé, y arriver lleva être con concordancia: «elle serait arrivée»."
+        },
+        {
+          "text": "¿Cómo se dice «Si lo hubiéramos sabido, no habríamos venido»?",
+          "options": [
+            "Si nous l'aurions su, nous ne serions pas venus.",
+            "Si nous l'avions su, nous ne sommes pas venus.",
+            "Si nous l'avions su, nous ne serions pas venus."
+          ],
+          "correct": 2,
+          "why": "Si + plus-que-parfait (avions su) y consecuencia en conditionnel passé (serions venus)."
+        }
+      ]
+    },
+    {
+      "id": "estilo-indirecto",
+      "title": "Contar lo que alguien dijo: el estilo indirecto en pasado",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cuando cuentas en pasado lo que alguien dijo, pensó o preguntó (il a dit que, elle m'a expliqué que, je croyais que…), los tiempos de la frase original **retroceden un paso**. El passé composé se convierte en plus-que-parfait."
+        },
+        {
+          "type": "table",
+          "title": "La concordancia de tiempos",
+          "head": [
+            "Lo que dijo (directo)",
+            "Lo que cuento (indirecto)"
+          ],
+          "rows": [
+            [
+              "présent: « Je **suis** malade. »",
+              "imparfait: Il a dit qu'il **était** malade."
+            ],
+            [
+              "passé composé: « J'**ai fini**. »",
+              "plus-que-parfait: Il a dit qu'il **avait fini**."
+            ],
+            [
+              "futur: « Je **viendrai**. »",
+              "conditionnel: Il a dit qu'il **viendrait**."
+            ],
+            [
+              "imparfait: « J'**étais** fatigué. »",
+              "imparfait (no cambia): Il a dit qu'il **était** fatigué."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "text": "Marie : « J'ai perdu mon portable. »\n→ Marie m'a dit qu'elle **avait perdu** son portable.\nMarie me dijo que había perdido el móvil."
+        },
+        {
+          "type": "p",
+          "text": "El español hace exactamente lo mismo («me dijo que había perdido…»), así que puedes apoyarte en tu intuición. Solo vigila no quedarte en el passé composé por pereza."
+        },
+        {
+          "type": "key",
+          "text": "Si el verbo introductor está en **presente** (il dit que…), no hay ningún cambio: Il dit qu'il **a fini**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Paul : « J'ai vu ce film. » → Paul m'a dit qu'il ___ ce film.",
+          "options": [
+            "a vu",
+            "avait vu",
+            "voyait"
+          ],
+          "correct": 1,
+          "why": "En estilo indirecto con un verbo introductor en pasado, el passé composé pasa a plus-que-parfait: «il avait vu»."
+        },
+        {
+          "text": "Léa : « Je suis arrivée hier. » → Léa a expliqué qu'elle ___ la veille.",
+          "options": [
+            "était arrivée",
+            "est arrivée",
+            "arrivait"
+          ],
+          "correct": 0,
+          "why": "Passé composé → plus-que-parfait, con être y concordancia femenina: «elle était arrivée»."
+        },
+        {
+          "text": "Ils disent qu'ils ___ le travail. (finir) — verbo introductor en presente",
+          "options": [
+            "avaient fini",
+            "finiraient",
+            "ont fini"
+          ],
+          "correct": 2,
+          "why": "Si el verbo introductor está en presente (ils disent), los tiempos no cambian: «ils ont fini»."
+        }
+      ]
+    },
+    {
+      "id": "elegir",
+      "title": "¿Imparfait, passé composé o plus-que-parfait?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En un relato en pasado los tres tiempos trabajan juntos. Una forma sencilla de verlo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Passé composé**: los hechos que hacen avanzar la historia (¿qué pasó?).",
+            "**Imparfait**: el decorado, las descripciones y lo que estaba en curso (¿cómo era?, ¿qué pasaba?).",
+            "**Plus-que-parfait**: lo que ya había pasado antes (¿qué había ocurrido antes?)."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Un mini relato",
+          "text": "Il **faisait** froid. Je **suis rentré** chez moi et j'**ai vu** que quelqu'un **avait ouvert** la fenêtre.\nHacía frío. Volví a casa y vi que alguien había abierto la ventana."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Quand nous sommes arrivés, la fête ___ depuis une heure. (commencer)",
+          "options": [
+            "a commencé",
+            "avait commencé",
+            "commencera"
+          ],
+          "correct": 1,
+          "why": "La fiesta había empezado antes de nuestra llegada (y llevaba una hora): plus-que-parfait."
+        },
+        {
+          "text": "Il ___ beau et les enfants jouaient dehors. (faire)",
+          "options": [
+            "faisait",
+            "avait fait",
+            "a fait"
+          ],
+          "correct": 0,
+          "why": "Es una descripción del decorado, simultánea a «jouaient»: imparfait. No hay ninguna anterioridad."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Formación: avoir / être en imparfait + participio (j'avais parlé, elle était partie).",
+    "Mismas reglas que el passé composé: être con movimiento y pronominales, concordancia con el sujeto; con avoir, concordancia con el COD antepuesto.",
+    "Expresa lo anterior a otro momento pasado: le film avait déjà commencé.",
+    "Si + plus-que-parfait → conditionnel passé: si j'avais su, je serais venu (donde el español dice «si hubiera sabido»).",
+    "Estilo indirecto en pasado: passé composé → plus-que-parfait (il a dit qu'il avait fini)."
+  ]
+}

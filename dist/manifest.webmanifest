@@ -1,0 +1,19 @@
+{
+  "name": "Bitácora Français",
+  "short_name": "Français",
+  "description": "Verbos y tiempos del francés hasta el B1, con repetición espaciada",
+  "lang": "es-ES",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f7",
+  "theme_color": "#103f4f",
+  "icons": [
+    {
+      "src": "assets/notebook.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

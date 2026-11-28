@@ -1,0 +1,489 @@
+{
+  "id": "conditionnel",
+  "title": "Le conditionnel présent",
+  "unit": "Los tiempos verbales",
+  "level": "A2",
+  "tiempo": "conditionnel",
+  "minutes": 25,
+  "intro": {
+    "why": "El condicional es el tiempo de la cortesía (je voudrais), de los consejos (tu devrais) y de lo imaginario (si j'avais le temps…). Se forma casi igual que el condicional español, pero en las frases con «si» los dos idiomas se separan, y ahí es donde más se equivocan los hispanohablantes.",
+    "before": [
+      "Conocer la raíz del futuro simple (parler-, finir-, prendr-, ser-, aur-, ir-…).",
+      "Conocer las terminaciones del imparfait (-ais, -ais, -ait, -ions, -iez, -aient)."
+    ],
+    "goals": [
+      "Formar el condicional de cualquier verbo, incluidos los irregulares.",
+      "Pedir cosas con cortesía y dar consejos.",
+      "Expresar hipótesis y el futuro visto desde el pasado (il a dit qu'il viendrait).",
+      "Dominar la estructura si + imparfait → conditionnel y no poner nunca condicional después de si."
+    ]
+  },
+  "sections": [
+    {
+      "id": "formacion",
+      "title": "Formación: raíz del futuro + terminaciones del imparfait",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El condicional es una mezcla de dos tiempos que ya conoces: toma la **raíz del futuro** (normalmente el infinitivo) y le pone las **terminaciones del imparfait**."
+        },
+        {
+          "type": "table",
+          "title": "Conditionnel présent",
+          "head": [
+            "Persona",
+            "parler",
+            "finir",
+            "prendre"
+          ],
+          "rows": [
+            [
+              "je",
+              "parler**ais**",
+              "finir**ais**",
+              "prendr**ais**"
+            ],
+            [
+              "tu",
+              "parler**ais**",
+              "finir**ais**",
+              "prendr**ais**"
+            ],
+            [
+              "il / elle / on",
+              "parler**ait**",
+              "finir**ait**",
+              "prendr**ait**"
+            ],
+            [
+              "nous",
+              "parler**ions**",
+              "finir**ions**",
+              "prendr**ions**"
+            ],
+            [
+              "vous",
+              "parler**iez**",
+              "finir**iez**",
+              "prendr**iez**"
+            ],
+            [
+              "ils / elles",
+              "parler**aient**",
+              "finir**aient**",
+              "prendr**aient**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Los verbos en **-re** pierden la **-e** final del infinitivo: prendre → **prendr-**, boire → **boir-**, écrire → **écrir-**."
+        },
+        {
+          "type": "analogy",
+          "text": "Es exactamente la lógica del español: hablar → habl**aría**, el infinitivo más una terminación de imperfecto (-ía). Francés: parler → parler**ais**."
+        },
+        {
+          "type": "table",
+          "title": "Raíces irregulares (las mismas que en el futuro)",
+          "head": [
+            "Verbo",
+            "Raíz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "être",
+              "ser-",
+              "je **serais**"
+            ],
+            [
+              "avoir",
+              "aur-",
+              "j'**aurais**"
+            ],
+            [
+              "aller",
+              "ir-",
+              "j'**irais**"
+            ],
+            [
+              "faire",
+              "fer-",
+              "je **ferais**"
+            ],
+            [
+              "pouvoir",
+              "pourr-",
+              "je **pourrais**"
+            ],
+            [
+              "vouloir",
+              "voudr-",
+              "je **voudrais**"
+            ],
+            [
+              "devoir",
+              "devr-",
+              "je **devrais**"
+            ],
+            [
+              "savoir",
+              "saur-",
+              "je **saurais**"
+            ],
+            [
+              "voir",
+              "verr-",
+              "je **verrais**"
+            ],
+            [
+              "venir",
+              "viendr-",
+              "je **viendrais**"
+            ],
+            [
+              "envoyer",
+              "enverr-",
+              "j'**enverrais**"
+            ],
+            [
+              "falloir",
+              "faudr-",
+              "il **faudrait**"
+            ]
+          ]
+        },
+        {
+          "type": "exam",
+          "text": "No confundas el futuro y el condicional en la persona je: **je parlerai** (hablaré) frente a **je parlerais** (hablaría). Se distinguen por una sola letra, la -s final, y en la pronunciación cuidada por la vocal final: [e] cerrada en el futuro, [ɛ] abierta en el condicional."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Si j'avais le temps, je ___ plus souvent. (lire)",
+          "options": [
+            "lisais",
+            "lirais",
+            "lirai"
+          ],
+          "correct": 1,
+          "why": "Condicional = raíz del futuro (lir-) + terminación del imparfait (-ais): «lirais». «Lisais» es imparfait y «lirai» es futuro."
+        },
+        {
+          "text": "Nous ___ volontiers avec vous. (venir)",
+          "options": [
+            "venirions",
+            "viendrons",
+            "viendrions"
+          ],
+          "correct": 2,
+          "why": "Venir tiene la raíz irregular viendr-, y nous lleva -ions: «viendrions». «Viendrons» es el futuro."
+        },
+        {
+          "text": "¿Cuál es el condicional de «faire» con «vous»?",
+          "options": [
+            "vous feriez",
+            "vous fairiez",
+            "vous ferez"
+          ],
+          "correct": 0,
+          "why": "La raíz de faire en futuro y condicional es fer-: «vous feriez». «Vous ferez» es el futuro."
+        }
+      ]
+    },
+    {
+      "id": "cortesia",
+      "title": "Cortesía: je voudrais, pourriez-vous…",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El uso más frecuente del condicional en la vida diaria es **suavizar una petición**. Igual que en español decimos «querría» o «¿podría…?», en francés el condicional hace que la frase suene educada."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Directo",
+            "Cortés (condicional)",
+            "Español"
+          ],
+          "rows": [
+            [
+              "Je veux un café.",
+              "Je **voudrais** un café.",
+              "Quisiera / Querría un café."
+            ],
+            [
+              "Vous pouvez m'aider ?",
+              "**Pourriez**-vous m'aider ?",
+              "¿Podría ayudarme?"
+            ],
+            [
+              "J'aime partir tôt.",
+              "J'**aimerais** partir tôt.",
+              "Me gustaría salir temprano."
+            ],
+            [
+              "Ça vous dérange ?",
+              "Ça vous **dérangerait** de fermer la fenêtre ?",
+              "¿Le importaría cerrar la ventana?"
+            ]
+          ]
+        },
+        {
+          "type": "key",
+          "text": "En una tienda o un restaurante, **je voudrais** es la fórmula estrella. «Je veux» suena exigente, casi infantil, en esa situación."
+        },
+        {
+          "type": "example",
+          "text": "**Je voudrais** réserver une table pour deux. — Querría reservar una mesa para dos.\n**Auriez**-vous un peu de temps demain ? — ¿Tendría un poco de tiempo mañana?"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "En la panadería: «Bonjour, je ___ deux croissants, s'il vous plaît.»",
+          "options": [
+            "voudrai",
+            "voulais",
+            "voudrais"
+          ],
+          "correct": 2,
+          "why": "Para pedir con cortesía se usa el condicional «je voudrais». «Voudrai» es futuro y «voulais» es imparfait."
+        },
+        {
+          "text": "___-vous me dire où est la gare ?",
+          "options": [
+            "Pourriez",
+            "Pourrez",
+            "Pouviez"
+          ],
+          "correct": 0,
+          "why": "«Pourriez-vous…?» (¿podría…?) es la pregunta cortés estándar, con el condicional de pouvoir."
+        }
+      ]
+    },
+    {
+      "id": "consejos",
+      "title": "Dar consejos: tu devrais, à ta place…",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Para aconsejar, el francés usa el condicional de **devoir** y algunas expresiones fijas. Todas tienen un equivalente muy cercano en español."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Tu devrais** + infinitivo: Tu devrais te reposer. — Deberías descansar.",
+            "**Vous feriez mieux de** + infinitivo: Vous feriez mieux de partir maintenant. — Más vale que se vaya ya.",
+            "**Il vaudrait mieux** + infinitivo: Il vaudrait mieux réserver. — Sería mejor reservar.",
+            "**À ta place, je** + condicional: À ta place, je lui parlerais. — Yo en tu lugar hablaría con él / ella.",
+            "**Ce serait bien de** + infinitivo: Ce serait bien d'arriver un peu avant. — Estaría bien llegar un poco antes."
+          ]
+        },
+        {
+          "type": "exam",
+          "text": "«Tu dois te reposer» (presente) es una obligación: «tienes que descansar». Para un consejo amable, usa el condicional: **tu devrais**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Tu as l'air fatigué. Tu ___ te coucher plus tôt.",
+          "options": [
+            "devras",
+            "devrais",
+            "devais"
+          ],
+          "correct": 1,
+          "why": "Para aconsejar se usa el condicional de devoir: «tu devrais» (deberías). «Devras» es futuro y «devais» imparfait."
+        },
+        {
+          "text": "À ta place, je ___ ce travail. (accepter)",
+          "options": [
+            "accepterai",
+            "accepterais",
+            "acceptais"
+          ],
+          "correct": 1,
+          "why": "«À ta place» introduce una situación imaginaria, que pide condicional: «j'accepterais»."
+        },
+        {
+          "text": "Il ___ mieux prendre un taxi, il est tard. (valoir)",
+          "options": [
+            "vaudrait",
+            "valait",
+            "vaudra"
+          ],
+          "correct": 0,
+          "why": "«Il vaudrait mieux» (sería mejor) es la expresión de consejo con el condicional de valoir."
+        }
+      ]
+    },
+    {
+      "id": "hipotesis-y-futuro-pasado",
+      "title": "Lo imaginario, lo no confirmado y el futuro en el pasado",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Además de la cortesía y los consejos, el condicional tiene otros tres usos que comparte casi siempre con el español."
+        },
+        {
+          "type": "term",
+          "term": "Lo imaginario",
+          "text": "Situaciones que no son reales: Dans un monde idéal, personne ne **travaillerait** le lundi. — En un mundo ideal, nadie trabajaría los lunes."
+        },
+        {
+          "type": "term",
+          "term": "Información no confirmada",
+          "text": "Muy típico de la prensa: L'accident **aurait** fait trois blessés. — El accidente habría causado tres heridos (según parece, sin confirmar). En español a veces se usa igual, pero es más natural decir «al parecer» o «según fuentes»."
+        },
+        {
+          "type": "term",
+          "term": "El futuro visto desde el pasado",
+          "text": "En estilo indirecto, cuando el verbo principal está en pasado, el futuro se convierte en condicional. Igual que en español."
+        },
+        {
+          "type": "example",
+          "title": "Futuro → condicional en estilo indirecto",
+          "text": "Il dit : « Je **viendrai**. » → Il a dit qu'il **viendrait**.\nDice: «Vendré». → Dijo que vendría.\n\nElle pensait que le film **serait** plus long. — Pensaba que la película sería más larga."
+        },
+        {
+          "type": "exam",
+          "text": "Tras un verbo en pasado (il a dit que, je pensais que, elle savait que…), no mantengas el futuro: «Il a dit qu'il viendra» se oye en la lengua hablada, pero la forma correcta en un texto es **il a dit qu'il viendrait**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Elle m'a promis qu'elle m'___ ce soir. (appeler)",
+          "options": [
+            "appellera",
+            "appelait",
+            "appellerait"
+          ],
+          "correct": 2,
+          "why": "Futuro visto desde el pasado (me prometió que me llamaría): condicional «appellerait», con doble l como en el futuro."
+        },
+        {
+          "text": "Selon la radio, le ministre ___ démissionner. (vouloir) — información no confirmada",
+          "options": [
+            "voudrait",
+            "veut",
+            "voulait"
+          ],
+          "correct": 0,
+          "why": "El condicional de la prensa indica que la noticia no está confirmada: «el ministro querría dimitir, según la radio»."
+        }
+      ]
+    },
+    {
+      "id": "si-imparfait",
+      "title": "Si + imparfait → conditionnel",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Esta es **la** estructura que tienes que dominar. Para hablar de una condición irreal o poco probable en el presente o el futuro, el francés dice:"
+        },
+        {
+          "type": "key",
+          "text": "**Si + imparfait**, **conditionnel**.\nSi j'**avais** de l'argent, j'**achèterais** une maison.\nSi tuviera dinero, compraría una casa."
+        },
+        {
+          "type": "p",
+          "text": "Aquí el español y el francés se separan: donde nosotros usamos el **imperfecto de subjuntivo** (tuviera, fuera, pudiera), el francés usa el **imparfait de indicativo** (avais, étais, pouvais). El francés no tiene un subjuntivo para esto."
+        },
+        {
+          "type": "table",
+          "title": "Español → francés",
+          "head": [
+            "Español",
+            "Francés"
+          ],
+          "rows": [
+            [
+              "Si **fuera** rico, **viajaría**.",
+              "Si j'**étais** riche, je **voyagerais**."
+            ],
+            [
+              "Si **pudieras**, ¿**vendrías**?",
+              "Si tu **pouvais**, tu **viendrais** ?"
+            ],
+            [
+              "Si **viviéramos** en París, **iríamos** al Louvre.",
+              "Si nous **habitions** à Paris, nous **irions** au Louvre."
+            ],
+            [
+              "**Ayudaría** a Ana si **supiera** cómo.",
+              "J'**aiderais** Anne si je **savais** comment."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "El orden de las dos partes es libre: la frase con si puede ir al principio o al final. Lo que no cambia es **qué tiempo va en cada parte**."
+        },
+        {
+          "type": "exam",
+          "text": "**Nunca condicional después de si.** «Si j'aurais le temps» es incorrecto (aunque lo oigas a veces). Lo correcto es **si j'avais le temps, je viendrais**. Truco: el condicional va en la parte de la consecuencia, nunca pegado al si."
+        },
+        {
+          "type": "p",
+          "text": "Recuerda también el caso **real o probable**, que ya conoces: **si + présent → futur / présent / impératif**. Si tu viens, on ira au cinéma. — Si vienes, iremos al cine. Aquí tampoco va futuro después de si."
+        },
+        {
+          "type": "term",
+          "term": "Una excepción aparente",
+          "text": "Cuando si significa «si» en una pregunta indirecta (= whether), no es una condición y sí admite condicional o futuro: Je me demande s'il **viendra**. — Me pregunto si vendrá. La regla de «nunca condicional/futuro tras si» es para el si condicional."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Si j'___ plus de temps, je ferais du sport. (avoir)",
+          "options": [
+            "aurais",
+            "aie",
+            "avais"
+          ],
+          "correct": 2,
+          "why": "Tras el si condicional va el imparfait: «si j'avais». Nunca condicional («aurais») después de si."
+        },
+        {
+          "text": "Si nous habitions à la campagne, nous ___ un chien. (avoir)",
+          "options": [
+            "avions",
+            "aurions",
+            "aurons"
+          ],
+          "correct": 1,
+          "why": "La consecuencia de si + imparfait va en condicional: «nous aurions»."
+        },
+        {
+          "text": "¿Cómo se traduce «Si fuera tú, no lo haría»?",
+          "options": [
+            "Si je serais toi, je ne le ferais pas.",
+            "Si je sois toi, je ne le ferais pas.",
+            "Si j'étais toi, je ne le ferais pas."
+          ],
+          "correct": 2,
+          "why": "El imperfecto de subjuntivo español (fuera) corresponde al imparfait francés (étais). Ni condicional ni subjuntivo tras si."
+        },
+        {
+          "text": "Si tu ___ demain, on ira au cinéma. (venir)",
+          "options": [
+            "viendras",
+            "viens",
+            "viendrais"
+          ],
+          "correct": 1,
+          "why": "Condición real o probable: si + presente, y la consecuencia en futuro. Tras si no va ni futuro ni condicional."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Formación: raíz del futuro + terminaciones del imparfait (je parlerais, nous prendrions).",
+    "Las raíces irregulares son las del futuro: ser-, aur-, ir-, fer-, pourr-, voudr-, devr-, saur-, verr-, viendr-, enverr-, faudr-.",
+    "Je parlerai (futuro) ≠ je parlerais (condicional).",
+    "Usos: cortesía (je voudrais, pourriez-vous), consejo (tu devrais, à ta place), lo imaginario, la noticia no confirmada y el futuro visto desde el pasado (il a dit qu'il viendrait).",
+    "Si + imparfait → conditionnel: si j'avais le temps, je viendrais (donde el español dice «si tuviera»).",
+    "Nunca condicional después del si condicional."
+  ]
+}

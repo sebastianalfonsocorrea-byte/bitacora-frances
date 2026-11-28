@@ -1,0 +1,396 @@
+{
+  "id": "gerondif",
+  "title": "Le participe présent et le gérondif",
+  "unit": "Los tiempos verbales",
+  "level": "B1",
+  "tiempo": "gerondif",
+  "minutes": 20,
+  "intro": {
+    "why": "La forma en -ant (parlant, en parlant) se parece a nuestro gerundio, pero no se usa igual. Bien empleada, te permite decir de forma elegante cómo, cuándo o con qué condición pasa algo; mal empleada, produce el error más típico del hispanohablante: «je suis mangeant».",
+    "before": [
+      "Conocer el presente de nous de los verbos más frecuentes (nous faisons, nous buvons…)."
+    ],
+    "goals": [
+      "Formar el participe présent de cualquier verbo, incluidos ayant, étant y sachant.",
+      "Usar el gérondif (en + -ant) para expresar simultaneidad, manera y condición.",
+      "Respetar la regla del mismo sujeto.",
+      "Traducir bien el gerundio español: estoy comiendo → je suis en train de manger."
+    ]
+  },
+  "sections": [
+    {
+      "id": "participe-present",
+      "title": "Formación: la raíz de nous + -ant",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El **participe présent** se forma igual para casi todos los verbos: tomas el presente de **nous**, quitas **-ons** y añades **-ant**."
+        },
+        {
+          "type": "table",
+          "title": "De nous a -ant",
+          "head": [
+            "Verbo",
+            "Presente (nous)",
+            "Participe présent"
+          ],
+          "rows": [
+            [
+              "parler",
+              "nous parl**ons**",
+              "parl**ant**"
+            ],
+            [
+              "finir",
+              "nous finiss**ons**",
+              "finiss**ant**"
+            ],
+            [
+              "faire",
+              "nous fais**ons**",
+              "fais**ant**"
+            ],
+            [
+              "boire",
+              "nous buv**ons**",
+              "buv**ant**"
+            ],
+            [
+              "voir",
+              "nous voy**ons**",
+              "voy**ant**"
+            ],
+            [
+              "manger",
+              "nous mange**ons**",
+              "mange**ant**"
+            ],
+            [
+              "commencer",
+              "nous commenç**ons**",
+              "commenç**ant**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Fíjate en que **manger** conserva la **e** (mangeant) y **commencer** la **ç** (commençant), para mantener el sonido suave delante de la a."
+        },
+        {
+          "type": "table",
+          "title": "Solo tres irregulares",
+          "head": [
+            "Verbo",
+            "Participe présent"
+          ],
+          "rows": [
+            [
+              "être",
+              "**étant**"
+            ],
+            [
+              "avoir",
+              "**ayant**"
+            ],
+            [
+              "savoir",
+              "**sachant**"
+            ]
+          ]
+        },
+        {
+          "type": "key",
+          "text": "El participe présent es **invariable**: no cambia con el género ni con el número. Les étudiants **parlant** espagnol… / Les étudiantes **parlant** espagnol…"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "¿Cuál es el participe présent de «boire»?",
+          "options": [
+            "buvant",
+            "boivant",
+            "boirant"
+          ],
+          "correct": 0,
+          "why": "Se parte de nous buvons → buv- + -ant: «buvant»."
+        },
+        {
+          "text": "¿Cuál es el participe présent de «savoir»?",
+          "options": [
+            "savant",
+            "saivant",
+            "sachant"
+          ],
+          "correct": 2,
+          "why": "Savoir es uno de los tres irregulares: «sachant» (como ayant y étant). «Savant» existe, pero es un adjetivo/sustantivo: sabio."
+        },
+        {
+          "text": "¿Cuál es el participe présent de «manger»?",
+          "options": [
+            "mangant",
+            "mangeant",
+            "mangeont"
+          ],
+          "correct": 1,
+          "why": "Nous mangeons → mange- + -ant: «mangeant». La e se mantiene para que la g suene suave."
+        }
+      ]
+    },
+    {
+      "id": "gerondif",
+      "title": "El gérondif: en + participe présent",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El **gérondif** es simplemente **en** + participe présent: **en parlant, en finissant, en faisant**. Es la forma más útil en la conversación. Sirve para tres cosas:"
+        },
+        {
+          "type": "term",
+          "term": "Simultaneidad (al mismo tiempo que…)",
+          "text": "Elle chante **en se douchant**. — Canta mientras se ducha. / Je me suis coupé **en préparant** le dîner. — Me corté al preparar la cena."
+        },
+        {
+          "type": "term",
+          "term": "Manera o medio (¿cómo?)",
+          "text": "Il a appris le français **en regardant** des séries. — Aprendió francés viendo series. / Elle est sortie **en courant**. — Salió corriendo."
+        },
+        {
+          "type": "term",
+          "term": "Condición (si…)",
+          "text": "**En partant** maintenant, tu arriveras à l'heure. — Si sales ahora, llegarás a tiempo. / **En travaillant** un peu chaque jour, tu vas progresser. — Trabajando un poco cada día, vas a progresar."
+        },
+        {
+          "type": "p",
+          "text": "Con **tout en** se insiste en que las dos acciones son simultáneas, a veces con un matiz de contraste: Il mange **tout en** lisant le journal. — Come a la vez que lee el periódico. / **Tout en** étant riche, il vit simplement. — Aun siendo rico, vive con sencillez."
+        },
+        {
+          "type": "analogy",
+          "text": "En muchos de estos casos el francés usa en + -ant justo donde el español usa el gerundio para decir cómo se hace algo: «aprendió viendo series» → en regardant. Esa es la parte en la que sí se parecen."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Il s'est cassé le bras ___ du ski. (faire)",
+          "options": [
+            "faisant",
+            "en faisant",
+            "en faire"
+          ],
+          "correct": 1,
+          "why": "Simultaneidad (mientras esquiaba): gérondif «en faisant». Sin «en», la frase no es correcta en francés estándar."
+        },
+        {
+          "text": "___ tôt, tu éviteras les embouteillages. (partir)",
+          "options": [
+            "En partant",
+            "En partir",
+            "Partir"
+          ],
+          "correct": 0,
+          "why": "El gérondif expresa aquí una condición (si sales temprano): «En partant tôt»."
+        },
+        {
+          "text": "¿Qué expresa el gérondif en «Elle a perdu du poids en marchant tous les jours»?",
+          "options": [
+            "Una condición",
+            "Una causa anterior",
+            "La manera / el medio"
+          ],
+          "correct": 2,
+          "why": "Responde a «¿cómo perdió peso?»: caminando cada día. Es el uso de manera o medio."
+        }
+      ]
+    },
+    {
+      "id": "mismo-sujeto",
+      "title": "La regla de oro: el mismo sujeto",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El sujeto del gérondif es **siempre el mismo** que el del verbo principal. Si no lo es, la frase se vuelve absurda o ambigua."
+        },
+        {
+          "type": "example",
+          "text": "**En sortant** du cinéma, j'ai vu Paul. — Al salir del cine, vi a Paul. (Yo salgo, yo veo: correcto.)"
+        },
+        {
+          "type": "exam",
+          "text": "«En sortant du cinéma, la pluie a commencé» es incorrecto: ¡la lluvia no salía del cine! Hay que cambiar la estructura: **Quand nous sommes sortis du cinéma, il a commencé à pleuvoir.**"
+        },
+        {
+          "type": "p",
+          "text": "Si dudas, transforma el gérondif en una frase con el sujeto explícito (quand je…, pendant que je…, si je…) y comprueba que el sujeto coincide con el del verbo principal."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "¿Cuál de estas frases es correcta?",
+          "options": [
+            "En arrivant à la gare, le train était parti.",
+            "En arrivant à la gare, j'ai acheté un billet.",
+            "En arrivant à la gare, il pleuvait sur moi."
+          ],
+          "correct": 1,
+          "why": "Solo en «j'ai acheté un billet» el sujeto del gérondif (yo llego) es el mismo que el del verbo principal (yo compré). En las otras, el tren y la lluvia no son quienes llegan."
+        },
+        {
+          "text": "«En lisant ce livre, j'ai beaucoup appris.» ¿Quién lee?",
+          "options": [
+            "je (el sujeto del verbo principal)",
+            "otra persona",
+            "no se puede saber"
+          ],
+          "correct": 0,
+          "why": "El gérondif siempre comparte sujeto con el verbo principal: quien lee es «je»."
+        }
+      ]
+    },
+    {
+      "id": "falso-amigo",
+      "title": "El falso amigo: el gerundio español",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Aquí está la trampa. El gerundio español sirve para muchísimas cosas, sobre todo para la **acción en curso** (estoy comiendo). El francés **no** usa la forma en -ant para eso. **Je suis mangeant** no existe."
+        },
+        {
+          "type": "table",
+          "title": "Cómo traducir el gerundio español",
+          "head": [
+            "Español",
+            "Francés",
+            "Comentario"
+          ],
+          "rows": [
+            [
+              "**Estoy comiendo.**",
+              "**Je mange.** / **Je suis en train de manger.**",
+              "Presente simple o être en train de + infinitivo."
+            ],
+            [
+              "**Estaba durmiendo** cuando llamaste.",
+              "**Je dormais** quand tu as appelé.",
+              "Imparfait para la acción en curso en el pasado."
+            ],
+            [
+              "**Sigue lloviendo.**",
+              "**Il continue à pleuvoir.** / **Il pleut encore.**",
+              "Continuer à + infinitivo."
+            ],
+            [
+              "**Llevo dos horas esperando.**",
+              "**J'attends depuis deux heures.**",
+              "Presente + depuis."
+            ],
+            [
+              "**Paso el día leyendo.**",
+              "**Je passe la journée à lire.**",
+              "Passer son temps à + infinitivo."
+            ],
+            [
+              "**Aprendió viendo series.**",
+              "**Il a appris en regardant des séries.**",
+              "Aquí sí: manera → gérondif."
+            ]
+          ]
+        },
+        {
+          "type": "term",
+          "term": "Être en train de + infinitivo",
+          "text": "Equivale a «estar + gerundio» cuando quieres subrayar que la acción está ocurriendo justo ahora. No es obligatorio: «Qu'est-ce que tu fais ? — Je regarde un film.» es perfectamente natural."
+        },
+        {
+          "type": "exam",
+          "text": "Nunca traduzcas «estar + gerundio» por être + -ant. **Estoy trabajando** → **je travaille** o **je suis en train de travailler**, jamás «je suis travaillant»."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "¿Cómo se dice «Estoy cocinando, te llamo luego»?",
+          "options": [
+            "Je suis cuisinant, je te rappelle.",
+            "Je suis en cuisinant, je te rappelle.",
+            "Je suis en train de cuisiner, je te rappelle."
+          ],
+          "correct": 2,
+          "why": "La acción en curso se expresa con être en train de + infinitivo (o con el presente simple). «Je suis cuisinant» es un calco imposible."
+        },
+        {
+          "text": "«Seguimos trabajando a pesar del calor.» →",
+          "options": [
+            "Nous continuons à travailler malgré la chaleur.",
+            "Nous continuons travaillant malgré la chaleur.",
+            "Nous suivons travaillant malgré la chaleur."
+          ],
+          "correct": 0,
+          "why": "Seguir + gerundio se traduce por continuer à + infinitivo."
+        },
+        {
+          "text": "«Llevo una hora esperándote.» →",
+          "options": [
+            "Je suis t'attendant depuis une heure.",
+            "Je porte une heure en t'attendant.",
+            "Je t'attends depuis une heure."
+          ],
+          "correct": 2,
+          "why": "Llevar + tiempo + gerundio se traduce por el presente + depuis."
+        }
+      ]
+    },
+    {
+      "id": "participe-solo",
+      "title": "El participe présent sin «en»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sin **en**, el participe présent aparece sobre todo en la **lengua escrita** (prensa, anuncios, textos administrativos). Tiene dos usos frecuentes:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Equivale a **qui + verbo**: On cherche une personne **parlant** anglais. = …une personne **qui parle** anglais. — Se busca una persona que hable inglés.",
+            "Expresa una **causa**: **Étant** malade, il n'est pas venu. — Como estaba enfermo, no vino. / **Ayant** fini mon travail, je suis parti. — Habiendo terminado mi trabajo, me fui."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En la conversación diaria, lo normal es decirlo con una frase completa: **Comme il était malade**, il n'est pas venu."
+        },
+        {
+          "type": "key",
+          "text": "Resumen práctico: en + -ant (gérondif) para hablar; -ant solo para escribir en registro formal."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Offre d'emploi : « Nous recherchons un vendeur ___ l'allemand. » (parler)",
+          "options": [
+            "en parlant",
+            "parlant",
+            "parlé"
+          ],
+          "correct": 1,
+          "why": "Aquí el participe présent equivale a «qui parle»: un vendedor que hable alemán. «En parlant» significaría «mientras habla», que no tiene sentido aquí."
+        },
+        {
+          "text": "___ fatiguée, elle s'est couchée tôt. (être) — registro escrito",
+          "options": [
+            "Être",
+            "Été",
+            "Étant"
+          ],
+          "correct": 2,
+          "why": "El participe présent de être, «étant», expresa la causa: como estaba cansada."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Participe présent: raíz de nous + -ant (parlant, finissant, buvant). Irregulares: étant, ayant, sachant. Es invariable.",
+    "Gérondif = en + -ant: simultaneidad (en marchant), manera (en regardant des séries) y condición (en partant tôt).",
+    "El gérondif tiene siempre el mismo sujeto que el verbo principal.",
+    "Estar + gerundio NO es être + -ant: estoy comiendo → je mange / je suis en train de manger.",
+    "Seguir + gerundio → continuer à + infinitivo; llevar + tiempo + gerundio → presente + depuis.",
+    "El participe présent sin en es sobre todo escrito: une personne parlant anglais = qui parle anglais."
+  ]
+}

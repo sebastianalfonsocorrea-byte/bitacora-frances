@@ -1,0 +1,543 @@
+{
+  "id": "antes-de-empezar",
+  "title": "Avant de commencer",
+  "unit": "Primeros pasos",
+  "level": "A1",
+  "minutes": 20,
+  "intro": {
+    "why": "Antes de lanzarte con los tiempos verbales conviene tener claras cuatro piezas que aparecen en cada frase: los pronombres sujeto, los grupos de verbos, être y avoir, y la negación. Si estas piezas están firmes, todo lo demás encaja mucho más rápido.",
+    "before": [
+      "Algo de vocabulario básico en francés (ya lo tienes de sobra)",
+      "Qué es conjugar un verbo: cambiar su forma según quién hace la acción y cuándo"
+    ],
+    "goals": [
+      "Al terminar sabrás qué pronombre sujeto usar en cada caso, incluidos tu/vous y on",
+      "Sabrás reconocer a qué grupo pertenece un verbo y qué te dice eso",
+      "Conjugarás être y avoir en presente sin dudar",
+      "Aplicarás la elisión (j'ai, je m'appelle) y la negación ne…pas",
+      "Sabrás leer las tablas de conjugación de la app"
+    ]
+  },
+  "sections": [
+    {
+      "id": "pronombres-sujeto",
+      "title": "Los pronombres sujeto",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En español puedes decir «hablo» sin «yo», porque la terminación ya te dice quién habla. En francés no: muchas formas del verbo suenan igual (**parle**, **parles**, **parlent** se pronuncian idéntico), así que el pronombre sujeto es **obligatorio**. Es él quien te dice de quién hablas."
+        },
+        {
+          "type": "table",
+          "title": "Los pronombres sujeto",
+          "head": [
+            "Francés",
+            "Español",
+            "Comentario"
+          ],
+          "rows": [
+            [
+              "**je** (j' ante vocal)",
+              "yo",
+              "Se escribe con minúscula, salvo al empezar la frase."
+            ],
+            [
+              "**tu**",
+              "tú",
+              "Familia, amigos, niños, compañeros de tu edad."
+            ],
+            [
+              "**il**",
+              "él",
+              "También para cosas masculinas: le livre → il."
+            ],
+            [
+              "**elle**",
+              "ella",
+              "También para cosas femeninas: la table → elle."
+            ],
+            [
+              "**on**",
+              "nosotros (coloquial), uno, se, la gente",
+              "El verbo va siempre en 3.ª persona del singular."
+            ],
+            [
+              "**nous**",
+              "nosotros, nosotras",
+              "Más formal o escrito que on."
+            ],
+            [
+              "**vous**",
+              "vosotros, vosotras, usted, ustedes",
+              "Plural o cortesía."
+            ],
+            [
+              "**ils**",
+              "ellos",
+              "También para grupos mixtos."
+            ],
+            [
+              "**elles**",
+              "ellas",
+              "Solo si todo el grupo es femenino."
+            ]
+          ]
+        },
+        {
+          "type": "term",
+          "term": "tu / vous",
+          "text": "**Tu** es el tuteo. **Vous** sirve para dos cosas: hablar a varias personas (vosotros/ustedes) y hablar con cortesía a una sola (usted). En Francia se usa **vous** con desconocidos, en tiendas, con tu jefe al principio y con personas mayores. Ante la duda, empieza con **vous**: el otro te dirá «on peut se tutoyer» si prefiere el tú."
+        },
+        {
+          "type": "term",
+          "term": "on",
+          "text": "En la conversación diaria, **on** sustituye casi siempre a **nous**: **On va au cinéma ce soir ?** (¿Vamos al cine esta noche?). Fíjate en que el verbo va en 3.ª persona del singular, como con il/elle: **on va**, nunca «on allons». También significa «se» o «uno»: **Ici, on parle français** (Aquí se habla francés)."
+        },
+        {
+          "type": "exam",
+          "text": "Omitir el pronombre como en español: «Suis fatigué» ✗ o «Parle espagnol» ✗. En francés siempre: **Je suis fatigué** (Estoy cansado), **Je parle espagnol** (Hablo español)."
+        },
+        {
+          "type": "exam",
+          "text": "Usar **elles** para un grupo mixto. Basta con que haya un solo hombre en el grupo para que sea **ils**: Marie, Julie et Paul → **ils**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Primera reunión con tu nueva jefa. ¿Cómo le preguntas «¿Habla usted inglés?»?",
+          "options": [
+            "Tu parles anglais ?",
+            "Vous parlez anglais ?",
+            "Elle parle anglais ?"
+          ],
+          "correct": 1,
+          "why": "Para hablar con cortesía a una persona se usa vous (usted). Tu sería demasiado familiar en esta situación, y elle significa «ella», no «usted»."
+        },
+        {
+          "text": "Entre amigos, ¿cuál es la forma más habitual de decir «Vamos al cine»?",
+          "options": [
+            "On allons au cinéma.",
+            "Nous va au cinéma.",
+            "On va au cinéma."
+          ],
+          "correct": 2,
+          "why": "En la lengua hablada se usa on en lugar de nous, y on lleva el verbo en 3.ª persona del singular: on va. «On allons» mezcla on con la forma de nous, y «nous va» mezcla nous con la forma de il."
+        },
+        {
+          "text": "Hablas de un grupo de cuatro mujeres y un hombre. ¿Qué pronombre usas?",
+          "options": [
+            "ils",
+            "elles"
+          ],
+          "correct": 0,
+          "why": "Elles solo se usa cuando el grupo es enteramente femenino. Con que haya un hombre, el grupo es ils."
+        }
+      ]
+    },
+    {
+      "id": "tres-grupos",
+      "title": "Los tres grupos de verbos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Los verbos franceses se clasifican en tres grupos según cómo se conjugan. Saber a qué grupo pertenece un verbo te dice si puedes fiarte de una regla o si tienes que aprendértelo de memoria."
+        },
+        {
+          "type": "table",
+          "title": "Los tres grupos",
+          "head": [
+            "Grupo",
+            "Cómo reconocerlo",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "1.er grupo",
+              "Infinitivo en **-er** (todos menos aller). Es el grupo enorme y regular: cerca del 90 % de los verbos.",
+              "parler, aimer, manger, travailler"
+            ],
+            [
+              "2.º grupo",
+              "Infinitivo en **-ir** con nous en **-issons**. Regulares.",
+              "finir (nous fin**issons**), choisir, réussir, grandir"
+            ],
+            [
+              "3.er grupo",
+              "Todo lo demás: verbos en -re, en -oir, los -ir sin -issons, y aller. Irregulares, pero son los más frecuentes.",
+              "être, avoir, aller, faire, prendre, pouvoir, partir, venir"
+            ]
+          ]
+        },
+        {
+          "type": "key",
+          "text": "El truco para los verbos en **-ir**: piensa en la forma de **nous**. Si es **-issons** (nous fin**issons**, nous chois**issons**), es del 2.º grupo. Si no (nous **partons**, nous **venons**, nous **dormons**), es del 3.º."
+        },
+        {
+          "type": "analogy",
+          "text": "Piensa en el 1.er grupo como en los verbos españoles en -ar: la inmensa mayoría siguen el mismo patrón y los verbos nuevos entran ahí (en francés, **googler**, **liker**, **scroller**). El 3.er grupo es como ser, ir o tener: pocos, rebeldes y omnipresentes."
+        },
+        {
+          "type": "exam",
+          "text": "Pensar que **aller** es del 1.er grupo porque termina en -er. Es el verbo más irregular del francés: **je vais, nous allons, ils vont**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "¿A qué grupo pertenece «choisir» (nous choisissons)?",
+          "options": [
+            "1.er grupo",
+            "2.º grupo",
+            "3.er grupo"
+          ],
+          "correct": 1,
+          "why": "Termina en -ir y su forma de nous es -issons (nous choisissons), así que es del 2.º grupo, regular como finir."
+        },
+        {
+          "text": "¿Cuál de estos verbos en -er NO pertenece al 1.er grupo?",
+          "options": [
+            "parler",
+            "manger",
+            "aller",
+            "acheter"
+          ],
+          "correct": 2,
+          "why": "Aller es la única excepción: es del 3.er grupo y totalmente irregular. Manger y acheter tienen pequeños cambios de ortografía, pero siguen siendo del 1.er grupo."
+        },
+        {
+          "text": "«Partir» termina en -ir, pero se dice «nous partons». ¿De qué grupo es?",
+          "options": [
+            "2.º grupo",
+            "3.er grupo"
+          ],
+          "correct": 1,
+          "why": "Sin -issons no hay 2.º grupo. Partir, como sortir o dormir, pertenece al 3.er grupo."
+        }
+      ]
+    },
+    {
+      "id": "etre-avoir",
+      "title": "Être y avoir en presente",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Être** (ser/estar) y **avoir** (tener/haber) son los dos verbos más importantes del francés. No solo aparecen solos en miles de frases: además son los auxiliares del passé composé, así que los vas a usar constantemente."
+        },
+        {
+          "type": "table",
+          "title": "Être y avoir: présent",
+          "head": [
+            "Persona",
+            "être",
+            "avoir"
+          ],
+          "rows": [
+            [
+              "je / j'",
+              "je **suis**",
+              "j'**ai**"
+            ],
+            [
+              "tu",
+              "tu **es**",
+              "tu **as**"
+            ],
+            [
+              "il / elle / on",
+              "il **est**",
+              "il **a**"
+            ],
+            [
+              "nous",
+              "nous **sommes**",
+              "nous **avons**"
+            ],
+            [
+              "vous",
+              "vous **êtes**",
+              "vous **avez**"
+            ],
+            [
+              "ils / elles",
+              "ils **sont**",
+              "ils **ont**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Una buena noticia: **être** cubre a la vez el «ser» y el «estar» del español. **Je suis espagnol** (Soy español) y **Je suis fatigué** (Estoy cansado) usan el mismo verbo."
+        },
+        {
+          "type": "list",
+          "title": "Avoir donde el español también usa «tener»",
+          "items": [
+            "**J'ai trente ans.** (Tengo treinta años.)",
+            "**Tu as faim ?** (¿Tienes hambre?)",
+            "**Nous avons froid.** (Tenemos frío.)",
+            "**Elle a peur des chiens.** (Le dan miedo los perros / Tiene miedo de los perros.)",
+            "**Il y a un problème.** (Hay un problema.)"
+          ]
+        },
+        {
+          "type": "exam",
+          "text": "Usar être para la edad, como hace el inglés («I am thirty»): «Je suis trente ans» ✗. La edad va con **avoir**, igual que en español: **J'ai trente ans**."
+        },
+        {
+          "type": "exam",
+          "text": "Pronunciar **ils sont** (son, con s sonora inicial) igual que **ils ont** (con z de enlace: «il-zon»). Esa z es la que distingue «son/están» de «tienen»."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Nous ___ fatigués après le voyage. (Estamos cansados)",
+          "options": [
+            "avons",
+            "sommes",
+            "êtes"
+          ],
+          "correct": 1,
+          "why": "«Estar cansado» es être + adjetivo, y con nous la forma es sommes. Avons es avoir; êtes es la forma de vous."
+        },
+        {
+          "text": "Ils ___ faim. (Tienen hambre)",
+          "options": [
+            "ont",
+            "sont",
+            "as"
+          ],
+          "correct": 0,
+          "why": "El hambre se expresa con avoir, como en español: avoir faim. Con ils, la forma es ont. Sont es être, y as corresponde a tu."
+        },
+        {
+          "text": "¿Cómo se dice «Mi hermana tiene veinte años»?",
+          "options": [
+            "Ma sœur est vingt ans.",
+            "Ma sœur a vingt ans.",
+            "Ma sœur fait vingt ans."
+          ],
+          "correct": 1,
+          "why": "La edad va siempre con avoir: elle a vingt ans. Être o faire no sirven para la edad."
+        }
+      ]
+    },
+    {
+      "id": "elision-negacion",
+      "title": "La elisión y la negación ne…pas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Al francés no le gusta que choquen dos vocales. Por eso algunas palabras cortas pierden su vocal final ante otra palabra que empieza por vocal o por h muda, y en su lugar se escribe un apóstrofo. Se llama **elisión** y no es opcional."
+        },
+        {
+          "type": "table",
+          "title": "Elisiones que verás en cada conjugación",
+          "head": [
+            "Palabra",
+            "Ante vocal o h muda",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "je",
+              "**j'**",
+              "**j'ai**, **j'aime**, **j'habite** à Madrid"
+            ],
+            [
+              "me / te / se",
+              "**m' / t' / s'**",
+              "je **m'appelle**, tu **t'appelles**, il **s'appelle**"
+            ],
+            [
+              "ne",
+              "**n'**",
+              "je **n'ai** pas, il **n'est** pas là"
+            ],
+            [
+              "le / la",
+              "**l'**",
+              "**l'ami**, **l'école**"
+            ],
+            [
+              "de / que",
+              "**d' / qu'**",
+              "**d'accord**, **qu'il**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Para negar, el francés usa dos piezas que rodean al verbo conjugado como un sándwich: **ne** delante y **pas** detrás. El español solo pone «no» delante; el francés pone pan por los dos lados."
+        },
+        {
+          "type": "list",
+          "title": "Ne…pas alrededor del verbo",
+          "items": [
+            "**Je ne parle pas** allemand. (No hablo alemán.)",
+            "**Elle n'est pas** contente. (No está contenta.)",
+            "**Nous n'avons pas** le temps. (No tenemos tiempo.)",
+            "**Je ne m'appelle pas** Pierre. (No me llamo Pierre.)"
+          ]
+        },
+        {
+          "type": "key",
+          "text": "Tras la negación, **un, une, des** se convierten en **de** (o **d'**): **J'ai une voiture** → **Je n'ai pas de voiture** (No tengo coche). **Il a des enfants** → **Il n'a pas d'enfants**."
+        },
+        {
+          "type": "p",
+          "text": "En la calle oirás a menudo la negación sin **ne**: «J'sais pas», «C'est pas grave». Es francés hablado informal. Tú escribe siempre las dos piezas; así nunca te equivocarás."
+        },
+        {
+          "type": "exam",
+          "text": "Poner las dos piezas juntas delante del verbo, como el «no» español: «Je ne pas parle» ✗, «Je pas parle» ✗. Lo correcto es **je ne parle pas**: el verbo conjugado va en medio."
+        },
+        {
+          "type": "exam",
+          "text": "Olvidar la elisión: «Je ai» ✗, «Je me appelle» ✗, «Je ne ai pas» ✗. Siempre **j'ai**, **je m'appelle**, **je n'ai pas**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "¿Cuál está bien escrita?",
+          "options": [
+            "Je aime le café.",
+            "Je'aime le café.",
+            "J'aime le café."
+          ],
+          "correct": 2,
+          "why": "Je pierde la e ante vocal: j'aime. «Je aime» no hace la elisión y «Je'aime» mantiene la e y añade apóstrofo, cosa que nunca ocurre."
+        },
+        {
+          "text": "«No tengo coche» se dice:",
+          "options": [
+            "Je n'ai pas de voiture.",
+            "Je ne pas ai une voiture.",
+            "Je n'ai une voiture pas."
+          ],
+          "correct": 0,
+          "why": "Ne…pas rodea al verbo conjugado (n'ai pas), ne hace elisión ante ai, y tras la negación une se convierte en de."
+        },
+        {
+          "text": "Je ___ appelle Lucía.",
+          "options": [
+            "me",
+            "m'",
+            "moi"
+          ],
+          "correct": 1,
+          "why": "Me hace elisión ante una vocal: je m'appelle. «Me appelle» no elide, y moi es el pronombre tónico, que no va delante del verbo."
+        }
+      ]
+    },
+    {
+      "id": "leer-tablas",
+      "title": "Cómo leer una tabla de conjugación en la app",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En toda la app, las tablas de conjugación siguen siempre el mismo orden. Si te acostumbras a él, encontrarás cualquier forma de un vistazo."
+        },
+        {
+          "type": "steps",
+          "title": "Las seis filas, siempre en este orden",
+          "items": [
+            "**je** (o **j'** si el verbo empieza por vocal o h muda): yo",
+            "**tu**: tú",
+            "**il / elle / on**: comparten fila porque llevan exactamente la misma forma del verbo",
+            "**nous**: nosotros",
+            "**vous**: vosotros, usted, ustedes",
+            "**ils / elles**: ellos, ellas"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ejemplo: parler en présent",
+          "head": [
+            "Persona",
+            "Forma",
+            "Pronunciación"
+          ],
+          "rows": [
+            [
+              "je",
+              "je parl**e**",
+              "«parl»"
+            ],
+            [
+              "tu",
+              "tu parl**es**",
+              "«parl»"
+            ],
+            [
+              "il / elle / on",
+              "il parl**e**",
+              "«parl»"
+            ],
+            [
+              "nous",
+              "nous parl**ons**",
+              "«parlón»"
+            ],
+            [
+              "vous",
+              "vous parl**ez**",
+              "«parlé»"
+            ],
+            [
+              "ils / elles",
+              "ils parl**ent**",
+              "«parl»"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En las lecciones, la **terminación** aparece en negrita: es la parte que cambia y la que tienes que aprender. Lo que va antes es la **raíz**, que normalmente se queda igual."
+        },
+        {
+          "type": "list",
+          "title": "Otras cosas que verás en las tablas",
+          "items": [
+            "Algunas casillas admiten **dos formas correctas**, por ejemplo **je paie** y **je paye**. Cualquiera de las dos vale.",
+            "En los tiempos compuestos con être, el participio puede llevar **-e** o **-s** según quién sea el sujeto: **je suis allé** / **je suis allée**.",
+            "Algunos verbos no tienen todas las personas: **falloir** solo existe con il (**il faut**, hace falta), y **pleuvoir** casi siempre (**il pleut**, llueve).",
+            "Cada verbo indica su **modelo** (otro verbo que se conjuga igual) y su **auxiliar** (avoir o être) para el passé composé."
+          ]
+        },
+        {
+          "type": "key",
+          "text": "Lee siempre las tablas en voz alta. En el présent de los verbos en -er, cuatro de las seis formas suenan igual: lo difícil no es decirlas, sino escribirlas bien."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "En una tabla de conjugación, ¿dónde buscas la forma para «elle»?",
+          "options": [
+            "En la fila de je",
+            "En la fila de il / elle / on",
+            "Tiene una fila propia al final"
+          ],
+          "correct": 1,
+          "why": "Il, elle y on llevan siempre la misma forma del verbo, por eso comparten la tercera fila."
+        },
+        {
+          "text": "Mira la tabla de parler: je parle, tu parles, il parle, ils parlent. ¿Qué tienen en común esas cuatro formas?",
+          "options": [
+            "Se escriben igual",
+            "Se pronuncian igual",
+            "Llevan la misma terminación escrita"
+          ],
+          "correct": 1,
+          "why": "Las terminaciones -e, -es, -e y -ent no se pronuncian, así que las cuatro suenan «parl». Se escriben distinto, por eso el pronombre es imprescindible."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "El pronombre sujeto es obligatorio en francés: je, tu, il, elle, on, nous, vous, ils, elles.",
+    "Vous es plural y también cortesía (usted); on es el «nosotros» de la conversación y lleva el verbo en 3.ª persona del singular.",
+    "1.er grupo: -er (menos aller), regular. 2.º grupo: -ir con -issons. 3.er grupo: el resto, irregular.",
+    "Être = ser y estar; avoir = tener (también para la edad, el hambre o el frío).",
+    "Elisión obligatoria ante vocal: j'ai, je m'appelle, je n'ai pas.",
+    "La negación rodea al verbo conjugado: je ne parle pas; tras ella, un/une/des → de."
+  ]
+}

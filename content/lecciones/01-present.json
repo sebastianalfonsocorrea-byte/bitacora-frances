@@ -1,0 +1,343 @@
+{
+  "id": "present",
+  "title": "Le présent",
+  "unit": "Los tiempos verbales",
+  "level": "A1",
+  "tiempo": "present",
+  "minutes": 30,
+  "intro": {
+    "why": "El présent es el tiempo que más vas a usar: sirve para lo que pasa ahora, para tus costumbres, para planes cercanos y hasta para decir desde cuándo haces algo. Además, muchos otros tiempos (como el imparfait) se construyen a partir de él.",
+    "before": [
+      "Los pronombres sujeto y los tres grupos de verbos",
+      "Être y avoir en presente",
+      "La elisión (j'ai) y la negación ne…pas"
+    ],
+    "goals": [
+      "Al terminar sabrás conjugar cualquier verbo regular en -er, -ir (tipo finir) y -re",
+      "Sabrás aplicar los cambios de ortografía de manger, commencer, appeler, acheter, préférer y payer",
+      "Conjugarás de memoria los once irregulares más frecuentes",
+      "Usarás los verbos pronominales (je me lève) con el pronombre bien colocado",
+      "Sabrás cuándo usar être en train de y cómo decir «llevo dos años…» con depuis"
+    ]
+  },
+  "sections": [
+    {
+      "id": "regulares-er",
+      "title": "Los verbos en -er: el modelo que más usarás",
+      "blocks": [
+        { "type": "p", "text": "Nueve de cada diez verbos franceses terminan en **-er** y casi todos siguen el mismo patrón. Quita **-er** al infinitivo para obtener la raíz (parler → **parl-**) y añade estas terminaciones:" },
+        {
+          "type": "table",
+          "title": "Parler (hablar): présent",
+          "head": ["Persona", "Forma", "Traducción"],
+          "rows": [
+            ["je", "je parl**e**", "hablo"],
+            ["tu", "tu parl**es**", "hablas"],
+            ["il / elle / on", "il parl**e**", "habla"],
+            ["nous", "nous parl**ons**", "hablamos"],
+            ["vous", "vous parl**ez**", "habláis / habla usted"],
+            ["ils / elles", "ils parl**ent**", "hablan"]
+          ]
+        },
+        { "type": "key", "text": "Las terminaciones **-e, -es, -e, -ent** son mudas: **parle, parles, parlent** suenan exactamente igual. Solo **nous** (-ons, «on» nasal) y **vous** (-ez, como una «e» cerrada) se oyen distintas." },
+        { "type": "p", "text": "Si el verbo empieza por vocal o h muda, recuerda la elisión con je: **j'aime** (me gusta, amo), **j'écoute** (escucho), **j'habite** (vivo)." },
+        { "type": "list", "title": "Ejemplos", "items": [
+          "**Je travaille** dans une banque. (Trabajo en un banco.)",
+          "**Tu regardes** la télé ? (¿Ves la tele?)",
+          "**Nous habitons** à Valence. (Vivimos en Valencia.)",
+          "**Elles écoutent** de la musique. (Escuchan música.)"
+        ] },
+        { "type": "exam", "text": "Pronunciar la terminación **-ent** de ils: «ils parlent» ✗ dicho «parlén». La -ent verbal es muda: **ils parlent** suena «il parl». (Ojo: en adverbios como **lentement** sí suena; solo es muda en los verbos.)" }
+      ],
+      "quiz": [
+        {
+          "text": "Nous ___ un film ce soir. (regarder)",
+          "options": ["regardez", "regardons", "regardent"],
+          "correct": 1,
+          "why": "Con nous, la terminación es -ons: nous regardons. -ez es la de vous y -ent la de ils/elles."
+        },
+        {
+          "text": "Vous ___ à Madrid ? (habiter)",
+          "options": ["habitez", "habitons", "habites"],
+          "correct": 0,
+          "why": "Con vous, la terminación es -ez: vous habitez. -ons es para nous y -es para tu."
+        },
+        {
+          "text": "¿Cómo se pronuncia «elles chantent»?",
+          "options": ["Igual que «elle chante»: la -ent no suena", "Con una -ent nasal al final", "Pronunciando la t final"],
+          "correct": 0,
+          "why": "La terminación verbal -ent es muda. Por eso «elle chante» y «elles chantent» suenan igual y solo el contexto (o la escritura) las distingue."
+        }
+      ]
+    },
+    {
+      "id": "regulares-ir-re",
+      "title": "Los verbos tipo finir y los verbos en -re",
+      "blocks": [
+        { "type": "p", "text": "Los verbos del 2.º grupo (finir, choisir, réussir, grandir, obéir…) añaden **-iss-** en el plural. Los verbos regulares en **-re** (vendre, attendre, répondre, perdre, entendre, descendre) no añaden ninguna terminación en il: **il vend**." },
+        {
+          "type": "table",
+          "title": "Finir (terminar) y vendre (vender): présent",
+          "head": ["Persona", "finir", "vendre"],
+          "rows": [
+            ["je", "je fin**is**", "je vend**s**"],
+            ["tu", "tu fin**is**", "tu vend**s**"],
+            ["il / elle / on", "il fin**it**", "il vend (sin terminación)"],
+            ["nous", "nous fin**issons**", "nous vend**ons**"],
+            ["vous", "vous fin**issez**", "vous vend**ez**"],
+            ["ils / elles", "ils fin**issent**", "ils vend**ent**"]
+          ]
+        },
+        { "type": "p", "text": "En singular, **finis, finis, finit** suenan igual («fini»). En plural aparece el sonido «-is-»: **nous finissons**, **ils finissent** («finís»). En **vendre**, la d solo se oye en plural: **il vend** («van») frente a **ils vendent** («vand»)." },
+        { "type": "list", "title": "Ejemplos", "items": [
+          "**Je choisis** le menu du jour. (Elijo el menú del día.)",
+          "Les enfants **grandissent** vite. (Los niños crecen rápido.)",
+          "**J'attends** le bus. (Espero el autobús.)",
+          "**Il répond** au téléphone. (Contesta al teléfono.)"
+        ] },
+        { "type": "exam", "text": "Conjugar **prendre** como vendre en plural: «ils prendent» ✗. Prendre es irregular: **ils prennent**. Lo verás en el apartado de irregulares." }
+      ],
+      "quiz": [
+        {
+          "text": "Ils ___ à six heures. (finir)",
+          "options": ["finent", "finissent", "finissont"],
+          "correct": 1,
+          "why": "Finir lleva -iss- en el plural: ils finissent. «Finent» no tiene el -iss- y «finissont» mezcla una terminación inexistente."
+        },
+        {
+          "text": "Elle ___ le bus. (attendre)",
+          "options": ["attend", "attende", "attendt"],
+          "correct": 0,
+          "why": "Los verbos en -re no añaden terminación con il/elle: elle attend. «Attende» parece una forma en -er y «attendt» añade una t que no existe."
+        },
+        {
+          "text": "Nous ___ le menu du jour. (choisir)",
+          "options": ["choisons", "choisissez", "choisissons"],
+          "correct": 2,
+          "why": "Choisir es del 2.º grupo, así que con nous lleva -issons. «Choisons» olvida el -iss- y «choisissez» es la forma de vous."
+        }
+      ]
+    },
+    {
+      "id": "cambios-ortograficos",
+      "title": "Verbos en -er con cambios de ortografía",
+      "blocks": [
+        { "type": "p", "text": "Algunos verbos en -er son regulares en las terminaciones, pero cambian una letra de la raíz para mantener la pronunciación. Hay dos familias de cambios." },
+        { "type": "p", "text": "**Familia 1: solo cambia nous.** En **manger** y **commencer**, delante de la **-o** de -ons hay que proteger el sonido suave de la g y de la c: se añade una **e** (mang**e**ons) o se pone **ç** (commen**ç**ons)." },
+        { "type": "p", "text": "**Familia 2: cambian je, tu, il e ils.** Son las cuatro personas con terminación muda. Ahí la raíz se modifica; en nous y vous vuelve a la del infinitivo." },
+        {
+          "type": "table",
+          "title": "Los cambios más frecuentes",
+          "head": ["Verbo", "Cambio", "je / ils", "nous"],
+          "rows": [
+            ["manger (comer)", "g → **ge** ante o", "je mange / ils mangent", "nous man**ge**ons"],
+            ["commencer (empezar)", "c → **ç** ante o", "je commence / ils commencent", "nous commen**ç**ons"],
+            ["appeler (llamar)", "l → **ll** ante e muda", "j'appe**ll**e / ils appe**ll**ent", "nous appelons"],
+            ["jeter (tirar)", "t → **tt** ante e muda", "je je**tt**e / ils je**tt**ent", "nous jetons"],
+            ["acheter (comprar)", "e → **è** ante e muda", "j'ach**è**te / ils ach**è**tent", "nous achetons"],
+            ["se lever (levantarse)", "e → **è** ante e muda", "je me l**è**ve / ils se l**è**vent", "nous nous levons"],
+            ["préférer (preferir)", "é → **è** ante e muda", "je préf**è**re / ils préf**è**rent", "nous préférons"],
+            ["payer (pagar)", "y → **i** ante e muda (opcional)", "je pa**i**e o je paye / ils pa**i**ent o ils payent", "nous payons"]
+          ]
+        },
+        { "type": "analogy", "text": "Dibuja la tabla de seis personas y rodea je, tu, il y ils: te queda una forma de bota. Los cambios de la familia 2 ocurren dentro de la bota; nous y vous, fuera de ella, conservan la raíz del infinitivo." },
+        { "type": "p", "text": "Siguen el modelo de **manger**: changer, nager, voyager, partager. De **commencer**: placer, lancer, avancer. De **acheter**: mener, emmener, se promener. De **préférer**: espérer, répéter, s'inquiéter. De **payer**: essayer (j'essaie o j'essaye). Los verbos en **-oyer** y **-uyer** (envoyer, nettoyer, s'ennuyer) hacen el cambio siempre: **j'envoie**, **je nettoie**, **je m'ennuie**." },
+        { "type": "exam", "text": "Escribir «nous mangons» ✗ o «nous commencons» ✗. Sin la e o la ç, se leería «mangón» con g fuerte o «comancón». Siempre **nous mangeons**, **nous commençons**." }
+      ],
+      "quiz": [
+        {
+          "text": "Nous ___ au restaurant ce soir. (manger)",
+          "options": ["mangons", "mangeons", "mangeions"],
+          "correct": 1,
+          "why": "Ante la o de -ons se añade una e para que la g siga sonando suave: nous mangeons. «Mangons» sonaría con g dura y «mangeions» no existe."
+        },
+        {
+          "text": "J'___ du pain tous les matins. (acheter)",
+          "options": ["achète", "achete", "achéte"],
+          "correct": 0,
+          "why": "Con je la terminación es muda, así que la e de la raíz se convierte en è: j'achète. Sin acento o con acento agudo la forma es incorrecta."
+        },
+        {
+          "text": "Comment tu t'___ ? (appeler)",
+          "options": ["apelles", "appeles", "appelles"],
+          "correct": 2,
+          "why": "Appeler dobla la l ante terminación muda: tu t'appelles. Además, el verbo siempre se escribe con pp."
+        }
+      ]
+    },
+    {
+      "id": "irregulares",
+      "title": "Los irregulares imprescindibles",
+      "blocks": [
+        { "type": "p", "text": "Estos once verbos son irregulares, pero también son los más usados del idioma. Merece la pena aprenderlos de memoria. **Être** y **avoir** ya los viste en la lección 0; aquí tienes los otros nueve, agrupados de tres en tres." },
+        {
+          "type": "table",
+          "title": "Aller (ir), faire (hacer), dire (decir)",
+          "head": ["Persona", "aller", "faire", "dire"],
+          "rows": [
+            ["je", "je **vais**", "je **fais**", "je **dis**"],
+            ["tu", "tu **vas**", "tu **fais**", "tu **dis**"],
+            ["il / elle / on", "il **va**", "il **fait**", "il **dit**"],
+            ["nous", "nous **allons**", "nous **faisons**", "nous **disons**"],
+            ["vous", "vous **allez**", "vous **faites**", "vous **dites**"],
+            ["ils / elles", "ils **vont**", "ils **font**", "ils **disent**"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Pouvoir (poder), vouloir (querer), savoir (saber)",
+          "head": ["Persona", "pouvoir", "vouloir", "savoir"],
+          "rows": [
+            ["je", "je **peux**", "je **veux**", "je **sais**"],
+            ["tu", "tu **peux**", "tu **veux**", "tu **sais**"],
+            ["il / elle / on", "il **peut**", "il **veut**", "il **sait**"],
+            ["nous", "nous **pouvons**", "nous **voulons**", "nous **savons**"],
+            ["vous", "vous **pouvez**", "vous **voulez**", "vous **savez**"],
+            ["ils / elles", "ils **peuvent**", "ils **veulent**", "ils **savent**"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Venir (venir), prendre (tomar, coger), mettre (poner)",
+          "head": ["Persona", "venir", "prendre", "mettre"],
+          "rows": [
+            ["je", "je **viens**", "je **prends**", "je **mets**"],
+            ["tu", "tu **viens**", "tu **prends**", "tu **mets**"],
+            ["il / elle / on", "il **vient**", "il **prend**", "il **met**"],
+            ["nous", "nous **venons**", "nous **prenons**", "nous **mettons**"],
+            ["vous", "vous **venez**", "vous **prenez**", "vous **mettez**"],
+            ["ils / elles", "ils **viennent**", "ils **prennent**", "ils **mettent**"]
+          ]
+        },
+        { "type": "list", "title": "Patrones que te ayudan a recordarlos", "items": [
+          "**Singular en -s, -s, -t** en casi todos: je fais, tu fais, il fait. Pouvoir y vouloir usan **-x, -x, -t**: je peux, tu veux, il veut.",
+          "**La bota otra vez**: nous y vous se parecen al infinitivo (nous pouvons, nous venons, nous prenons), mientras que ils cambia de raíz (ils **peuvent**, ils **viennent**, ils **prennent**).",
+          "Solo tres verbos acaban en **-tes** con vous: vous **êtes**, vous **faites**, vous **dites**.",
+          "Solo cuatro acaban en **-ont** con ils: ils **sont**, ils **ont**, ils **vont**, ils **font**.",
+          "Como venir: revenir, devenir, tenir, se souvenir. Como prendre: apprendre, comprendre. Como mettre: promettre, permettre."
+        ] },
+        { "type": "exam", "text": "Regularizar vous: «vous faisez» ✗, «vous disez» ✗. Las formas correctas son **vous faites** y **vous dites**. (En cambio, con los derivados de dire sí se regulariza: **vous prédisez**, **vous interdisez**; solo **redire** mantiene «redites».)" },
+        { "type": "exam", "text": "Traducir «saber» y «poder» siempre igual que en español. **Savoir** es saber algo o saber hacer algo aprendido: **Je sais nager** (Sé nadar). **Pouvoir** es tener la posibilidad o el permiso: **Je peux nager aujourd'hui** (Puedo nadar hoy)." }
+      ],
+      "quiz": [
+        {
+          "text": "Vous ___ du sport le week-end ? (faire)",
+          "options": ["faisez", "faites", "fais"],
+          "correct": 1,
+          "why": "Faire es uno de los tres verbos con vous en -tes: vous faites. «Faisez» es un error de regularización y «fais» es la forma de je/tu."
+        },
+        {
+          "text": "Ils ___ au travail en métro. (aller)",
+          "options": ["vont", "allent", "vas"],
+          "correct": 0,
+          "why": "Aller es irregular: ils vont. «Allent» trata aller como un verbo regular en -er, y «vas» es la forma de tu."
+        },
+        {
+          "text": "Elles ___ un café en terrasse. (prendre)",
+          "options": ["prendent", "prenent", "prennent"],
+          "correct": 2,
+          "why": "Prendre dobla la n en ils/elles: elles prennent. No sigue el modelo de vendre (por eso «prendent» es incorrecto)."
+        },
+        {
+          "text": "«Sé conducir, pero hoy no puedo porque he bebido.» ¿Qué verbos van en cada hueco? Je ___ conduire, mais aujourd'hui je ne ___ pas.",
+          "options": ["peux / sais", "sais / peux", "sais / sais"],
+          "correct": 1,
+          "why": "Conducir es una habilidad aprendida, así que va con savoir (je sais conduire). Hoy no tienes la posibilidad de hacerlo: eso es pouvoir (je ne peux pas)."
+        }
+      ]
+    },
+    {
+      "id": "pronominales",
+      "title": "Los verbos pronominales",
+      "blocks": [
+        { "type": "p", "text": "Los verbos pronominales llevan un pronombre que se refiere al propio sujeto, igual que «me levanto» en español. El pronombre va **delante del verbo** y cambia con cada persona." },
+        {
+          "type": "table",
+          "title": "Se lever (levantarse) y s'habiller (vestirse): présent",
+          "head": ["Persona", "se lever", "s'habiller"],
+          "rows": [
+            ["je", "je **me** lève", "je **m'**habille"],
+            ["tu", "tu **te** lèves", "tu **t'**habilles"],
+            ["il / elle / on", "il **se** lève", "il **s'**habille"],
+            ["nous", "nous **nous** levons", "nous **nous** habillons"],
+            ["vous", "vous **vous** levez", "vous **vous** habillez"],
+            ["ils / elles", "ils **se** lèvent", "ils **s'**habillent"]
+          ]
+        },
+        { "type": "p", "text": "Ante vocal o h muda, **me, te, se** hacen elisión: **m', t', s'**. En la negación, **ne** va delante del pronombre y **pas** detrás del verbo: **Je ne me lève pas tôt** (No me levanto temprano)." },
+        { "type": "list", "title": "Pronominales frecuentes y sus trampas", "items": [
+          "**se réveiller** (despertarse), **se coucher** (acostarse), **se laver** (lavarse), **se dépêcher** (darse prisa): igual que en español.",
+          "**se promener** (pasear): en español no es pronominal. **On se promène au parc** (Paseamos por el parque).",
+          "**se souvenir de** (acordarse de): **Je me souviens de toi** (Me acuerdo de ti).",
+          "**s'appeler** (llamarse), **s'amuser** (divertirse), **s'ennuyer** (aburrirse), **s'occuper de** (ocuparse de).",
+          "Con partes del cuerpo, igual que en español, se usa el artículo: **Je me lave les mains** (Me lavo las manos)."
+        ] },
+        { "type": "exam", "text": "Olvidar que el pronombre cambia con la persona: «nous se levons» ✗. Con nous el pronombre es **nous**, así que sale repetido: **nous nous levons**. Con vous, lo mismo: **vous vous levez**." }
+      ],
+      "quiz": [
+        {
+          "text": "___ à sept heures tous les jours. (se lever, con nous)",
+          "options": ["Nous se levons", "Nous nous levons", "Nous levons"],
+          "correct": 1,
+          "why": "El pronombre reflexivo de nous es nous, así que se repite: nous nous levons. «Se» solo vale para il/elle/on/ils, y sin pronombre el verbo significa «levantamos (algo)»."
+        },
+        {
+          "text": "¿Cuál es la negación correcta de «Il se couche tôt»?",
+          "options": ["Il se ne couche pas tôt.", "Il ne couche se pas tôt.", "Il ne se couche pas tôt."],
+          "correct": 2,
+          "why": "Ne va delante del bloque pronombre + verbo, y pas detrás del verbo: il ne se couche pas. El pronombre nunca se separa del verbo."
+        }
+      ]
+    },
+    {
+      "id": "usos",
+      "title": "Para qué sirve el présent (y dos diferencias con el español)",
+      "blocks": [
+        { "type": "list", "title": "Los usos del présent", "items": [
+          "Lo que pasa ahora: **Il pleut.** (Llueve / Está lloviendo.)",
+          "Hábitos y rutinas: **Je bois un café chaque matin.** (Tomo un café cada mañana.)",
+          "Verdades generales: **L'eau bout à 100 degrés.** (El agua hierve a 100 grados.)",
+          "Un futuro cercano y ya decidido: **Je pars demain à huit heures.** (Salgo mañana a las ocho.)"
+        ] },
+        { "type": "term", "term": "être en train de + infinitivo", "text": "Para subrayar que una acción está **en pleno desarrollo**, el francés usa **être en train de** + infinitivo: **Je suis en train de cuisiner, je te rappelle** (Estoy cocinando, te llamo luego). Pero el francés no tiene gerundio como el español: casi siempre, el simple présent basta. **Qu'est-ce que tu fais ? — Je lis.** (¿Qué haces? — Estoy leyendo.)" },
+        { "type": "exam", "text": "Traducir «estoy comiendo» palabra por palabra: «je suis mangeant» ✗. Esa estructura no existe. Di **je mange** o, si quieres insistir en que estás en ello, **je suis en train de manger**." },
+        { "type": "term", "term": "depuis + présent", "text": "Para una acción que empezó en el pasado y **sigue hoy**, el francés usa **présent + depuis**. El español usa «llevar… -ando», «hace… que» o «desde hace»: **J'habite à Lyon depuis trois ans** (Llevo tres años viviendo en Lyon / Vivo en Lyon desde hace tres años)." },
+        { "type": "list", "title": "Otras formas de decirlo, todas en présent", "items": [
+          "**Ça fait** deux ans **que j'apprends** le français. (Hace dos años que aprendo francés.)",
+          "**Il y a** deux ans **que j'apprends** le français. (Igual, algo más formal.)",
+          "**Depuis quand** tu travailles ici ? — **Depuis** janvier. (¿Desde cuándo trabajas aquí? — Desde enero.)"
+        ] },
+        { "type": "exam", "text": "Poner depuis con passé composé cuando la acción continúa: «J'ai habité ici depuis trois ans» ✗. Si sigues viviendo allí, es **J'habite ici depuis trois ans**. Y no confundas **depuis** con **il y a** + pasado, que significa «hace» en el sentido de «tiempo atrás»: **Je suis arrivé il y a trois ans** (Llegué hace tres años)." }
+      ],
+      "quiz": [
+        {
+          "text": "«Llevo dos años estudiando francés» se dice:",
+          "options": ["J'ai étudié le français depuis deux ans.", "J'étudie le français depuis deux ans.", "Je suis étudiant le français depuis deux ans."],
+          "correct": 1,
+          "why": "La acción empezó hace dos años y continúa: présent + depuis. El passé composé daría la idea de algo terminado, y «je suis étudiant…» mezcla el sustantivo «étudiant» con una estructura de gerundio que no existe."
+        },
+        {
+          "text": "Te llaman y quieres dejar claro que estás justo en mitad de algo: «Estoy cocinando, te llamo luego».",
+          "options": ["Je suis en train de cuisiner, je te rappelle.", "Je suis cuisinant, je te rappelle.", "Je suis en cuisinant, je te rappelle."],
+          "correct": 0,
+          "why": "Être en train de + infinitivo expresa una acción en pleno desarrollo. El francés no forma tiempos con être + participio de presente, y «être en» + gerundio no existe."
+        },
+        {
+          "text": "¿Qué valor tiene el présent en «Je pars demain à huit heures»?",
+          "options": ["Un hábito", "Una acción que ocurre ahora mismo", "Un futuro cercano y ya decidido"],
+          "correct": 2,
+          "why": "«Demain» sitúa la acción en el futuro: el présent sirve para planes cercanos ya organizados, igual que en español «salgo mañana a las ocho»."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Verbos en -er: -e, -es, -e, -ons, -ez, -ent; cuatro formas suenan igual.",
+    "Tipo finir: -is, -is, -it, -issons, -issez, -issent. Tipo vendre: -s, -s, (nada), -ons, -ez, -ent.",
+    "manger → nous mangeons; commencer → nous commençons; appeler, jeter, acheter, préférer y payer cambian dentro de la «bota» (je, tu, il, ils).",
+    "Irregulares clave: vais, fais, dis, peux, veux, sais, viens, prends, mets. Solo être, faire y dire hacen vous en -tes.",
+    "Pronominales: el pronombre cambia con la persona y va delante del verbo (je me lève, nous nous levons).",
+    "No hay gerundio: «estoy comiendo» = je mange o je suis en train de manger.",
+    "«Llevo tres años aquí» = j'habite ici depuis trois ans (présent + depuis)."
+  ]
+}

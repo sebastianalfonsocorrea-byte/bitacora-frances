@@ -1,0 +1,13 @@
+{
+  "name": "bitacora-frances",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Francés hasta el B1: verbos con repetición espaciada, lecciones de los tiempos y ejercicios",
+  "scripts": {
+    "dev": "python -m http.server 4174 --bind 127.0.0.1 --directory dist",
+    "build": "node scripts/build-contenido.mjs",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check dist/app.js && node --check dist/core.js && node --check dist/verbos.js && node --check dist/conjugador.js && node --check dist/srs.js && node scripts/build-contenido.mjs && node --test tests/*.test.js"
+  }
+}

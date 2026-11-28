@@ -1,0 +1,308 @@
+{
+  "id": "passe-compose",
+  "title": "Le passé composé",
+  "unit": "Los tiempos verbales",
+  "level": "A1",
+  "tiempo": "passe_compose",
+  "minutes": 30,
+  "intro": {
+    "why": "El passé composé es el tiempo para contar lo que pasó: lo que hiciste ayer, el fin de semana o en tus vacaciones. En la lengua hablada cubre a la vez el «he comido» y el «comí» del español, así que es imprescindible desde el primer día.",
+    "before": [
+      "Être y avoir en presente, sin dudar",
+      "La negación ne…pas",
+      "Los verbos pronominales en presente (je me lève)"
+    ],
+    "goals": [
+      "Al terminar sabrás formar el passé composé de cualquier verbo",
+      "Conocerás los participios irregulares más frecuentes",
+      "Sabrás qué verbos van con être y harás bien la concordancia",
+      "Colocarás bien la negación y los adverbios",
+      "Entenderás los verbos que cambian de auxiliar según el sentido (sortir, monter, passer…)"
+    ]
+  },
+  "sections": [
+    {
+      "id": "formacion",
+      "title": "Cómo se forma y qué traduce",
+      "blocks": [
+        { "type": "p", "text": "El passé composé es un tiempo compuesto, como el pretérito perfecto español: un **auxiliar** (avoir o être) conjugado en présent + el **participio pasado** del verbo." },
+        {
+          "type": "table",
+          "title": "Parler con avoir y aller con être",
+          "head": ["Persona", "parler", "aller"],
+          "rows": [
+            ["je", "j'**ai** parlé", "je **suis** allé(e)"],
+            ["tu", "tu **as** parlé", "tu **es** allé(e)"],
+            ["il / elle / on", "il **a** parlé / elle **a** parlé", "il **est** allé / elle **est** allée"],
+            ["nous", "nous **avons** parlé", "nous **sommes** allé(e)s"],
+            ["vous", "vous **avez** parlé", "vous **êtes** allé(e)(s)"],
+            ["ils / elles", "ils **ont** parlé", "ils **sont** allés / elles **sont** allées"]
+          ]
+        },
+        { "type": "key", "text": "En el francés de hoy, el passé composé traduce **los dos** pasados perfectivos del español: el pretérito perfecto (**he comido**) y el indefinido (**comí**). No tienes que elegir: lo que en español va en cualquiera de los dos, en francés va en passé composé." },
+        {
+          "type": "table",
+          "title": "Un tiempo francés, dos españoles",
+          "head": ["Francés", "Español"],
+          "rows": [
+            ["Ce matin, **j'ai bu** un café.", "Esta mañana **he tomado** / **tomé** un café."],
+            ["Hier, **j'ai bu** un café.", "Ayer **tomé** un café."],
+            ["**Tu as déjà vu** ce film ?", "¿**Has visto** ya esta película?"],
+            ["En 2019, **nous sommes allés** au Japon.", "En 2019 **fuimos** a Japón."]
+          ]
+        },
+        { "type": "p", "text": "En libros y periódicos verás también el **passé simple** (il parla, elle fut, ils firent), que equivale al indefinido en la lengua escrita literaria. Basta con reconocerlo: nadie lo usa al hablar." },
+        { "type": "exam", "text": "Usar el présent para un hecho pasado porque en español «comí» es una sola palabra: «Hier je mange au restaurant» ✗. Si ya pasó, es passé composé: **Hier, j'ai mangé au restaurant** (Ayer comí en el restaurante)." }
+      ],
+      "quiz": [
+        {
+          "text": "«Ayer vi a Marie en el mercado» en francés es:",
+          "options": ["Hier, je vois Marie au marché.", "Hier, j'ai vu Marie au marché.", "Hier, je suis vu Marie au marché."],
+          "correct": 1,
+          "why": "Un hecho puntual terminado va en passé composé, y voir se conjuga con avoir: j'ai vu. El présent no sirve para el pasado y voir no lleva être."
+        },
+        {
+          "text": "¿Cómo se traduce «Ce matin, j'ai pris le bus»?",
+          "options": ["Solo «Esta mañana cogía el autobús»", "Solo «Esta mañana cogeré el autobús»", "«Esta mañana he cogido / cogí el autobús», según la región"],
+          "correct": 2,
+          "why": "El passé composé corresponde tanto al pretérito perfecto como al indefinido; la elección en español depende de tu variedad. «Cogía» sería imparfait y «cogeré», futuro."
+        }
+      ]
+    },
+    {
+      "id": "participios",
+      "title": "El participio pasado",
+      "blocks": [
+        { "type": "p", "text": "Los participios regulares salen solos a partir del infinitivo. Los irregulares hay que aprenderlos, pero son pocos y muy frecuentes." },
+        {
+          "type": "table",
+          "title": "Participios regulares",
+          "head": ["Infinitivo", "Participio", "Ejemplos"],
+          "rows": [
+            ["-er (todos, también aller)", "**-é**", "parler → parl**é**, manger → mang**é**, aller → all**é**"],
+            ["-ir tipo finir y muchos del 3.er grupo", "**-i**", "finir → fin**i**, choisir → chois**i**, partir → part**i**, dormir → dorm**i**"],
+            ["-re regulares", "**-u**", "vendre → vend**u**, attendre → attend**u**, répondre → répond**u**"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Participios irregulares que debes saber",
+          "head": ["Terminación", "Verbos"],
+          "rows": [
+            ["en **-u**", "avoir → **eu**, pouvoir → **pu**, vouloir → **voulu**, savoir → **su**, voir → **vu**, devoir → **dû**, boire → **bu**, lire → **lu**, croire → **cru**, connaître → **connu**, venir → **venu**, tenir → **tenu**, vivre → **vécu**, recevoir → **reçu**, courir → **couru**, falloir → **fallu**, pleuvoir → **plu**"],
+            ["en **-is**", "prendre → **pris** (apprendre → appris, comprendre → compris), mettre → **mis** (promettre → promis, permettre → permis), s'asseoir → **assis**"],
+            ["en **-it**", "faire → **fait**, dire → **dit**, écrire → **écrit**, conduire → **conduit**, construire → **construit**, traduire → **traduit**"],
+            ["en **-ert**", "ouvrir → **ouvert**, offrir → **offert**, découvrir → **découvert**, souffrir → **souffert**"],
+            ["sueltos", "être → **été**, naître → **né**, mourir → **mort**, rire → **ri**"]
+          ]
+        },
+        { "type": "p", "text": "Truco de pronunciación: **parlé**, **parler** y **parlez** suenan igual. Si dudas al escribir, sustituye por un verbo del 3.er grupo: si cabe **vendu** o **pris**, va el participio (-é); si cabe **vendre** o **prendre**, va el infinitivo (-er). **J'ai mangé** (j'ai pris) / **Je vais manger** (je vais prendre)." },
+        { "type": "exam", "text": "Regularizar los participios irregulares por analogía: «j'ai prendu» ✗, «j'ai metté» ✗, «j'ai faisé» ✗, «j'ai ouvri» ✗. Lo correcto: **j'ai pris**, **j'ai mis**, **j'ai fait**, **j'ai ouvert**." },
+        { "type": "exam", "text": "Confundir **été** (participio de être: sido/estado) con **l'été** (el verano). **J'ai été malade** = He estado / Estuve enfermo." }
+      ],
+      "quiz": [
+        {
+          "text": "Ce matin, j'ai ___ le train de sept heures. (prendre)",
+          "options": ["prendu", "pris", "prit"],
+          "correct": 1,
+          "why": "Prendre tiene participio irregular: pris. «Prendu» aplica la regla de -re por error, y «prit» es el passé simple, no un participio."
+        },
+        {
+          "text": "Tu as ___ la table ? (mettre)",
+          "options": ["mis", "metté", "mettu"],
+          "correct": 0,
+          "why": "El participio de mettre es mis (como promis, permis). Ni -é ni -u sirven para este verbo."
+        },
+        {
+          "text": "Nous avons ___ le bus pendant une heure. (attendre)",
+          "options": ["attendé", "attendi", "attendu"],
+          "correct": 2,
+          "why": "Attendre es un verbo regular en -re y su participio termina en -u: attendu."
+        }
+      ]
+    },
+    {
+      "id": "avoir-o-etre",
+      "title": "¿Avoir o être?",
+      "blocks": [
+        { "type": "p", "text": "La inmensa mayoría de los verbos forman el passé composé con **avoir**, incluidos être y avoir mismos (**j'ai été**, **j'ai eu**). Solo dos grupos usan **être**:" },
+        { "type": "steps", "items": [
+          "Un grupo cerrado de unos **quince verbos** que expresan movimiento de un lugar a otro o cambio de estado (nacer, morir, quedarse…), y sus derivados.",
+          "**Todos los verbos pronominales**: je **me suis** levé, elle **s'est** habillée, nous **nous sommes** promenés."
+        ] },
+        { "type": "analogy", "text": "Imagina una casa, la «maison d'être»: alguien **naît** (nace), **arrive** (llega), **entre** (entra), **monte** (sube) la escalera, **reste** (se queda) un rato, **descend** (baja), **sort** (sale), **tombe** (se cae) en el jardín, **part** (se va), **revient** (vuelve)… y un día **meurt** (muere). Todos los verbos de esa historia van con être." },
+        {
+          "type": "table",
+          "title": "Los verbos con être, por parejas",
+          "head": ["Verbo", "Contrario", "Ejemplo"],
+          "rows": [
+            ["aller (ir) → allé", "venir (venir) → venu", "**Je suis allé** à Paris. (Fui a París.)"],
+            ["arriver (llegar) → arrivé", "partir (irse) → parti", "**Elle est arrivée** à midi. (Llegó a mediodía.)"],
+            ["entrer (entrar) → entré", "sortir (salir) → sorti", "**Nous sommes sortis** hier soir. (Salimos anoche.)"],
+            ["monter (subir) → monté", "descendre (bajar) → descendu", "**Ils sont montés** au 5e. (Subieron al 5.º.)"],
+            ["naître (nacer) → né", "mourir (morir) → mort", "**Il est né** en 1990. (Nació en 1990.)"],
+            ["rester (quedarse) → resté", "passer (pasar por) → passé", "**Je suis resté** chez moi. (Me quedé en casa.)"],
+            ["tomber (caer) → tombé", "—", "**Elle est tombée**. (Se cayó.)"],
+            ["retourner (volver) → retourné", "rentrer (volver a casa) → rentré", "**Tu es rentré** tard. (Volviste tarde a casa.)"],
+            ["revenir (regresar) → revenu", "devenir (llegar a ser) → devenu", "**Elle est devenue** médecin. (Se hizo médica.)"]
+          ]
+        },
+        { "type": "term", "term": "DR MRS VANDERTRAMP", "text": "Una regla mnemotécnica clásica: cada letra es la inicial de un verbo con être. **D**evenir, **R**evenir, **M**onter, **R**ester, **S**ortir, **V**enir, **A**ller, **N**aître, **D**escendre, **E**ntrer, **R**entrer, **T**omber, **R**etourner, **A**rriver, **M**ourir, **P**artir. Falta **passer** (en el sentido de «pasar por un sitio»)." },
+        { "type": "exam", "text": "El español usa «haber» con todos los verbos, así que es fácil decir «j'ai allé» ✗ o «j'ai arrivé» ✗. Con estos verbos es **je suis allé**, **je suis arrivé**. Y ojo: aquí être no significa «ser»: **je suis allé** = fui / he ido." },
+        { "type": "exam", "text": "Pensar que cualquier verbo de movimiento va con être. **Marcher** (andar), **courir** (correr), **nager** (nadar), **voyager** (viajar) o **conduire** (conducir) van con avoir: **J'ai marché deux heures**, **Nous avons voyagé en train**." }
+      ],
+      "quiz": [
+        {
+          "text": "Elle ___ partie à huit heures.",
+          "options": ["a", "est"],
+          "correct": 1,
+          "why": "Partir es uno de los verbos de la «maison d'être», así que lleva être: elle est partie."
+        },
+        {
+          "text": "Nous ___ visité le Louvre.",
+          "options": ["avons", "sommes"],
+          "correct": 0,
+          "why": "Visiter no está en la lista de être ni es pronominal: va con avoir, como la gran mayoría de los verbos."
+        },
+        {
+          "text": "Ils ___ beaucoup marché pendant les vacances.",
+          "options": ["sont", "ont"],
+          "correct": 1,
+          "why": "Marcher expresa movimiento, pero no está en la lista cerrada de verbos con être: va con avoir (ils ont marché)."
+        }
+      ]
+    },
+    {
+      "id": "concordancia",
+      "title": "La concordancia del participio",
+      "blocks": [
+        { "type": "p", "text": "Cuando el auxiliar es **être**, el participio se comporta como un adjetivo y **concuerda con el sujeto** en género y número: se añade **-e** para el femenino y **-s** para el plural." },
+        {
+          "type": "table",
+          "title": "Arriver con être: todas las formas",
+          "head": ["Sujeto", "Masculino", "Femenino"],
+          "rows": [
+            ["je", "je suis arrivé", "je suis arrivé**e**"],
+            ["tu", "tu es arrivé", "tu es arrivé**e**"],
+            ["il / elle", "il est arrivé", "elle est arrivé**e**"],
+            ["nous", "nous sommes arrivé**s**", "nous sommes arrivé**es**"],
+            ["vous (usted)", "vous êtes arrivé", "vous êtes arrivé**e**"],
+            ["vous (plural)", "vous êtes arrivé**s**", "vous êtes arrivé**es**"],
+            ["ils / elles", "ils sont arrivé**s**", "elles sont arrivé**es**"]
+          ]
+        },
+        { "type": "p", "text": "Con **on** en el sentido de «nosotros», se admite la concordancia según el sentido: **On est arrivés** / **On est arrivées**. Un grupo mixto va siempre en masculino plural: **Paul et Marie sont partis**." },
+        { "type": "p", "text": "Los **pronominales** también concuerdan con el sujeto: **Elle s'est levée tôt** (Se levantó temprano), **Nous nous sommes promenés** (Paseamos). Hay una excepción que verás más adelante: si detrás del verbo viene un complemento directo, no hay concordancia (**Elle s'est lavé les mains**)." },
+        { "type": "key", "text": "Con **avoir**, el participio normalmente **no cambia**: **Elle a mangé**, **Ils ont parlé**. (Existe un caso especial cuando el complemento directo va delante del verbo; lo estudiarás en B1.)" },
+        { "type": "p", "text": "Casi siempre la concordancia no se oye (arrivé y arrivée suenan igual), pero en la escritura cuenta. Se oye cuando el participio acaba en consonante: **il est mort** («mor») / **elle est morte** («mort»), **il s'est assis** / **elle s'est assise**." }
+      ],
+      "quiz": [
+        {
+          "text": "Marie et Sophie sont ___ hier soir. (arriver)",
+          "options": ["arrivé", "arrivée", "arrivés", "arrivées"],
+          "correct": 3,
+          "why": "Con être, el participio concuerda con el sujeto: dos mujeres = femenino plural, arrivées."
+        },
+        {
+          "text": "Elle s'est ___ très tard. (réveiller)",
+          "options": ["réveillée", "réveillé", "réveillés"],
+          "correct": 0,
+          "why": "Los pronominales llevan être y concuerdan con el sujeto: elle (femenino singular) → réveillée. No hay complemento directo detrás que impida la concordancia."
+        },
+        {
+          "text": "Paul et Anne ___ au cinéma. (aller)",
+          "options": ["sont allées", "ont allé", "sont allés"],
+          "correct": 2,
+          "why": "Aller va con être, y un grupo mixto concuerda en masculino plural: sont allés. «Allées» sería solo para mujeres, y aller nunca lleva avoir."
+        }
+      ]
+    },
+    {
+      "id": "negacion-orden",
+      "title": "La negación y el orden de las palabras",
+      "blocks": [
+        { "type": "p", "text": "En un tiempo compuesto, el verbo conjugado es el **auxiliar**. Por eso **ne…pas** rodea al auxiliar, y el participio queda fuera, detrás de pas." },
+        { "type": "list", "title": "Ejemplos", "items": [
+          "**Je n'ai pas mangé.** (No he comido / No comí.)",
+          "**Elle n'est pas venue.** (No ha venido / No vino.)",
+          "**Nous ne sommes pas sortis.** (No salimos.)",
+          "Con pronominales, el pronombre va pegado al auxiliar: **Je ne me suis pas levé.** (No me levanté.)"
+        ] },
+        { "type": "p", "text": "Los adverbios cortos más frecuentes se colocan como pas, **entre el auxiliar y el participio**: **J'ai déjà mangé** (Ya he comido), **Tu as bien dormi ?** (¿Has dormido bien?), **Il a beaucoup travaillé** (Ha trabajado mucho), **Je n'ai jamais vu la mer** (Nunca he visto el mar), **Je n'ai rien fait** (No he hecho nada)." },
+        { "type": "p", "text": "Excepción: **personne** (nadie) va detrás del participio: **Je n'ai vu personne** (No he visto a nadie)." },
+        { "type": "exam", "text": "Poner pas detrás del participio, como si fuera el verbo principal: «Je n'ai mangé pas» ✗. O colocar los adverbios al final, como en español: «J'ai mangé déjà» ✗. Lo correcto: **Je n'ai pas mangé**, **J'ai déjà mangé**." }
+      ],
+      "quiz": [
+        {
+          "text": "¿Cuál es la negación correcta de «J'ai compris»?",
+          "options": ["Je n'ai compris pas.", "Je n'ai pas compris.", "Je ne pas ai compris."],
+          "correct": 1,
+          "why": "Ne…pas rodea al verbo conjugado, que en el passé composé es el auxiliar: je n'ai pas compris. El participio va detrás."
+        },
+        {
+          "text": "«Ella no se levantó» se dice:",
+          "options": ["Elle ne s'est pas levée.", "Elle s'est ne pas levée.", "Elle ne s'est levée pas."],
+          "correct": 0,
+          "why": "Ne va delante del bloque pronombre + auxiliar (ne s'est), pas detrás del auxiliar, y luego el participio concordado: levée."
+        },
+        {
+          "text": "«Ya hemos comido» se dice:",
+          "options": ["Nous avons mangé déjà.", "Déjà nous avons mangé.", "Nous avons déjà mangé."],
+          "correct": 2,
+          "why": "Déjà, como bien, beaucoup o jamais, va entre el auxiliar y el participio: nous avons déjà mangé."
+        }
+      ]
+    },
+    {
+      "id": "dos-auxiliares",
+      "title": "Verbos que cambian de auxiliar",
+      "blocks": [
+        { "type": "p", "text": "Seis verbos de la lista de être pueden llevar también un **complemento directo** (algo que se sube, se saca, se pasa…). Cuando lo llevan, cambian de auxiliar y van con **avoir**. El sentido cambia un poco, igual que en español «salir» frente a «sacar»." },
+        {
+          "type": "table",
+          "title": "Sin complemento directo → être; con complemento directo → avoir",
+          "head": ["Verbo", "Con être", "Con avoir"],
+          "rows": [
+            ["sortir", "**Je suis sorti** avec des amis. (Salí con unos amigos.)", "**J'ai sorti** la poubelle. (Saqué la basura.)"],
+            ["monter", "**Elle est montée** au grenier. (Subió al desván.)", "**Elle a monté** les valises. (Subió las maletas.)"],
+            ["descendre", "**Nous sommes descendus** du train. (Bajamos del tren.)", "**Nous avons descendu** l'escalier. (Bajamos la escalera.)"],
+            ["passer", "**Je suis passé** chez toi. (Pasé por tu casa.)", "**J'ai passé** une semaine à Rome. (Pasé una semana en Roma.)"],
+            ["rentrer", "**Ils sont rentrés** à minuit. (Volvieron a casa a medianoche.)", "**Ils ont rentré** la voiture au garage. (Metieron el coche en el garaje.)"],
+            ["retourner", "**Elle est retournée** en Italie. (Volvió a Italia.)", "**Elle a retourné** la crêpe. (Le dio la vuelta a la crepe.)"]
+          ]
+        },
+        { "type": "key", "text": "La pregunta que tienes que hacerte: ¿el verbo va seguido de un «qué» sin preposición (la poubelle, les valises, une semaine)? Si la respuesta es sí, **avoir**. Si solo hay un lugar o nada (au grenier, du train, chez toi), **être**." },
+        { "type": "exam", "text": "Usar être con «pasar tiempo»: «Je suis passé deux semaines en Grèce» ✗. Une semaine, deux heures, les vacances son complementos directos: **J'ai passé deux semaines en Grèce**. También: **J'ai passé un examen** (Hice un examen; ojo, no «aprobé»)." }
+      ],
+      "quiz": [
+        {
+          "text": "Hier soir, elle ___ sorti le chien.",
+          "options": ["est", "a"],
+          "correct": 1,
+          "why": "Le chien es complemento directo (sacó al perro), así que sortir va con avoir: elle a sorti le chien. Por eso, además, el participio no concuerda."
+        },
+        {
+          "text": "Nous ___ montés au sixième étage à pied.",
+          "options": ["avons", "sommes"],
+          "correct": 1,
+          "why": "Au sixième étage es un lugar, no un complemento directo: monter significa «subir» (ir arriba) y va con être. La -s de montés lo confirma."
+        },
+        {
+          "text": "J'___ passé trois semaines en Italie.",
+          "options": ["ai", "suis"],
+          "correct": 0,
+          "why": "Trois semaines es complemento directo de passer (pasar tiempo), así que el auxiliar es avoir."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Passé composé = avoir o être en présent + participio pasado.",
+    "Traduce tanto «he comido» como «comí».",
+    "Participios regulares: -er → -é, -ir → -i, -re → -u. Irregulares clave: eu, été, fait, dit, pris, mis, vu, pu, voulu, su, venu, ouvert.",
+    "Con être: los verbos de la «maison d'être» (DR MRS VANDERTRAMP + passer) y todos los pronominales.",
+    "Con être, el participio concuerda con el sujeto (elle est partie, ils sont arrivés); con avoir, normalmente no.",
+    "Ne…pas rodea al auxiliar: je n'ai pas mangé. Déjà, bien, jamais, rien van entre auxiliar y participio.",
+    "sortir, monter, descendre, passer, rentrer y retourner llevan avoir cuando tienen complemento directo."
+  ]
+}

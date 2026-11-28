@@ -1,0 +1,551 @@
+{
+  "id": "imperatif",
+  "title": "L'impératif",
+  "unit": "Los tiempos verbales",
+  "level": "A2",
+  "tiempo": "imperatif",
+  "minutes": 20,
+  "intro": {
+    "why": "El imperativo sirve para dar órdenes, consejos, instrucciones e invitaciones: «ven», «pasa», «no te preocupes». En francés es más sencillo que en español, porque casi siempre sale directamente del presente.",
+    "before": [
+      "Conjugar el presente de los verbos en -er, -ir y -re.",
+      "Saber qué son los pronombres de complemento (le, la, lui, me, te…)."
+    ],
+    "goals": [
+      "Formar el imperativo de tu, nous y vous sin dudar.",
+      "Recordar cuándo se pierde la -s (mange!) y cuándo vuelve (vas-y).",
+      "Usar los cuatro irregulares: sois, aie, sache, veuille.",
+      "Construir la forma negativa y la de los verbos pronominales.",
+      "Colocar bien los pronombres: donne-le-moi / ne me le donne pas.",
+      "Suavizar una orden cuando la situación pide cortesía."
+    ]
+  },
+  "sections": [
+    {
+      "id": "tres-personas",
+      "title": "Tres personas y ningún sujeto",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El imperativo francés solo tiene **tres personas**: **tu**, **nous** y **vous**. No hay forma para je, il ni ils. Y, como en español, **no se dice el sujeto**: no es «tu parle», sino simplemente «parle»."
+        },
+        {
+          "type": "p",
+          "text": "La buena noticia: en casi todos los verbos, el imperativo es **el presente de indicativo sin el pronombre**. Si sabes el presente, ya sabes el imperativo."
+        },
+        {
+          "type": "table",
+          "title": "Del presente al imperativo",
+          "head": [
+            "Persona",
+            "parler",
+            "finir",
+            "prendre"
+          ],
+          "rows": [
+            [
+              "(tu)",
+              "parl**e**",
+              "fin**is**",
+              "pren**ds**"
+            ],
+            [
+              "(nous)",
+              "parl**ons**",
+              "finiss**ons**",
+              "pren**ons**"
+            ],
+            [
+              "(vous)",
+              "parl**ez**",
+              "finiss**ez**",
+              "pren**ez**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La forma de **nous** equivale a nuestro «vamos a…» o a la primera persona del plural: **Partons !** = ¡Vámonos! / ¡Salgamos! La de **vous** sirve tanto para varias personas como para tratar de usted a una sola."
+        },
+        {
+          "type": "example",
+          "title": "Ejemplos",
+          "text": "**Finis** ton assiette. — Termínate el plato.\n**Prenons** un café. — Tomemos un café.\n**Parlez** plus lentement, s'il vous plaît. — Hable (hablen) más despacio, por favor."
+        },
+        {
+          "type": "key",
+          "text": "Cuidado con una diferencia clave: en español, el imperativo de «usted» y el negativo se hacen con el subjuntivo (siéntese, no comas). En francés **no**: se usa siempre la misma forma del imperativo, tanto en afirmativo como en negativo y tanto para tú como para usted."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "¿Cuál de estas personas NO existe en el imperativo francés?",
+          "options": [
+            "il",
+            "tu",
+            "nous",
+            "vous"
+          ],
+          "correct": 0,
+          "why": "El imperativo solo tiene tu, nous y vous. Para «que venga él» se usa otra estructura (que + subjuntivo)."
+        },
+        {
+          "text": "___ la fenêtre, s'il vous plaît. (ouvrir, vous)",
+          "options": [
+            "Vous ouvrez",
+            "Ouvre",
+            "Ouvrez"
+          ],
+          "correct": 2,
+          "why": "Imperativo de vous: el presente (vous ouvrez) sin el pronombre → «Ouvrez». «Ouvre» es la forma de tu, que no encaja con «s'il vous plaît»."
+        },
+        {
+          "text": "¿Cómo dirías «¡Vámonos!» (nosotros)?",
+          "options": [
+            "Nous partons !",
+            "Partons !",
+            "Partez !"
+          ],
+          "correct": 1,
+          "why": "La forma de nous sin sujeto, «Partons !», equivale a «¡Vámonos!». «Nous partons» es una afirmación (nos vamos) y «Partez» se dirige a vous."
+        }
+      ]
+    },
+    {
+      "id": "adios-a-la-s",
+      "title": "Los verbos en -er pierden la -s",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hay un detalle ortográfico que hay que memorizar. En la persona **tu**, los verbos en **-er** (y aller) **pierden la -s** del presente:"
+        },
+        {
+          "type": "table",
+          "title": "Presente → imperativo (tu)",
+          "head": [
+            "Verbo",
+            "Presente",
+            "Imperativo"
+          ],
+          "rows": [
+            [
+              "manger",
+              "tu manges",
+              "mang**e** !"
+            ],
+            [
+              "regarder",
+              "tu regardes",
+              "regard**e** !"
+            ],
+            [
+              "aller",
+              "tu vas",
+              "v**a** !"
+            ],
+            [
+              "ouvrir",
+              "tu ouvres",
+              "ouvr**e** !"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "También la pierden los verbos en -ir que se conjugan como los de -er en presente: **ouvrir, offrir, découvrir, souffrir** (ouvre, offre…). Los demás verbos conservan su -s: **finis, prends, fais, viens, dis**."
+        },
+        {
+          "type": "p",
+          "text": "**Excepción a la excepción:** la -s vuelve cuando detrás vienen los pronombres **y** o **en**, para que suene mejor (se pronuncia la unión con un sonido [z]):"
+        },
+        {
+          "type": "example",
+          "text": "**Vas-y !** — ¡Ve! / ¡Adelante!\n**Manges-en**, c'est bon. — Come un poco, está bueno.\n**Parles-en** à ton professeur. — Háblalo con tu profesor."
+        },
+        {
+          "type": "exam",
+          "text": "Escribir «manges !» o «vas !» en una orden es uno de los errores más frecuentes. Sin y/en detrás, la forma correcta es **mange !** y **va !**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "___ ta soupe ! (manger, tu)",
+          "options": [
+            "Mange",
+            "Manges",
+            "Mangez"
+          ],
+          "correct": 0,
+          "why": "Los verbos en -er pierden la -s en el imperativo de tu: «Mange». «Mangez» sería para vous."
+        },
+        {
+          "text": "Tu as peur de sauter ? Allez, ___ !",
+          "options": [
+            "va-y",
+            "va-s-y",
+            "vas-y"
+          ],
+          "correct": 2,
+          "why": "Delante de «y», la -s reaparece por eufonía y se une con guion: «vas-y»."
+        },
+        {
+          "text": "___ tes devoirs maintenant ! (finir, tu)",
+          "options": [
+            "Fini",
+            "Finis",
+            "Finit"
+          ],
+          "correct": 1,
+          "why": "Finir no es un verbo en -er, así que conserva la -s del presente (tu finis → finis). «Fini» es el participio y «finit» es la forma de il."
+        }
+      ]
+    },
+    {
+      "id": "irregulares",
+      "title": "Cuatro irregulares: sois, aie, sache, veuille",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Solo cuatro verbos de uso frecuente no siguen la regla del presente. Su imperativo se parece al **subjuntivo**, que verás en el nivel B1. Apréndelos como bloque:"
+        },
+        {
+          "type": "table",
+          "title": "Imperativos irregulares",
+          "head": [
+            "Verbo",
+            "tu",
+            "nous",
+            "vous"
+          ],
+          "rows": [
+            [
+              "être",
+              "**sois**",
+              "**soyons**",
+              "**soyez**"
+            ],
+            [
+              "avoir",
+              "**aie**",
+              "**ayons**",
+              "**ayez**"
+            ],
+            [
+              "savoir",
+              "**sache**",
+              "**sachons**",
+              "**sachez**"
+            ],
+            [
+              "vouloir",
+              "**veuille**",
+              "**veuillons**",
+              "**veuillez**"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "text": "**Sois** gentil avec ta sœur. — Sé amable con tu hermana.\n**N'ayez** pas peur. — No tengáis miedo / No tenga miedo.\n**Sachez** que la réunion est annulée. — Sepan que la reunión se ha cancelado.\n**Veuillez** fermer la porte. — Le ruego que cierre la puerta."
+        },
+        {
+          "type": "term",
+          "term": "Veuillez + infinitivo",
+          "text": "Es una fórmula muy formal (cartas, avisos, correos, megafonía) que equivale a «le rogamos que…» o «tenga la amabilidad de…». En la vida diaria casi solo verás veuillez; veuille y veuillons son raros."
+        },
+        {
+          "type": "exam",
+          "text": "No digas «es sage» ni «avez patience»: el imperativo de être y avoir no es el presente. Lo correcto es **sois sage** y **ayez patience**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "___ prudent sur la route ! (être, tu)",
+          "options": [
+            "Es",
+            "Soit",
+            "Sois"
+          ],
+          "correct": 2,
+          "why": "El imperativo de être en tu es «sois». «Es» es el presente y «soit» es el subjuntivo de il."
+        },
+        {
+          "text": "___ patienter quelques minutes, s'il vous plaît. (vouloir, vous)",
+          "options": [
+            "Veuillez",
+            "Voulez",
+            "Voulez-vous"
+          ],
+          "correct": 0,
+          "why": "«Veuillez + infinitivo» es la fórmula formal para pedir algo: «Le rogamos que espere unos minutos»."
+        },
+        {
+          "text": "N'___ pas peur, le chien est gentil. (avoir, vous)",
+          "options": [
+            "avez",
+            "ayez",
+            "aie"
+          ],
+          "correct": 1,
+          "why": "El imperativo de avoir en vous es «ayez». «Avez» es el presente y «aie» es la forma de tu."
+        }
+      ]
+    },
+    {
+      "id": "negativo-pronominales",
+      "title": "El negativo y los verbos pronominales",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Para el negativo basta con rodear el verbo con **ne… pas** (o ne… jamais, ne… plus, etc.). El verbo **no cambia**: aquí no hay subjuntivo como en español («no comas»)."
+        },
+        {
+          "type": "example",
+          "text": "Mange ! → **Ne mange pas !** — ¡Come! → ¡No comas!\nVenez ! → **Ne venez pas !** — ¡Venid! → ¡No vengáis!\nSois à l'heure ! → **Ne sois pas en retard !** — ¡Sé puntual! → ¡No llegues tarde!"
+        },
+        {
+          "type": "p",
+          "text": "Con los **verbos pronominales** (se lever, s'asseoir…) hay que fijarse en dos cosas: la posición del pronombre y su forma."
+        },
+        {
+          "type": "table",
+          "title": "se lever en imperativo",
+          "head": [
+            "Persona",
+            "Afirmativo",
+            "Negativo"
+          ],
+          "rows": [
+            [
+              "tu",
+              "lève-**toi**",
+              "ne **te** lève pas"
+            ],
+            [
+              "nous",
+              "levons-**nous**",
+              "ne **nous** levons pas"
+            ],
+            [
+              "vous",
+              "levez-**vous**",
+              "ne **vous** levez pas"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "title": "La regla",
+          "items": [
+            "**Afirmativo:** el pronombre va **detrás** del verbo, unido con guion, y **te** se convierte en **toi**: assieds-toi, dépêche-toi.",
+            "**Negativo:** el pronombre vuelve a su sitio normal, **delante** del verbo, y se queda como **te**: ne t'assieds pas, ne te dépêche pas."
+          ]
+        },
+        {
+          "type": "analogy",
+          "text": "Es igual que en español: «siéntate» (pronombre detrás) frente a «no te sientes» (pronombre delante). Lo único nuevo es que el «te» francés se vuelve «toi» cuando va detrás."
+        },
+        {
+          "type": "exam",
+          "text": "Errores típicos: «lève-te» (debe ser **lève-toi**) y «ne lève-toi pas» (debe ser **ne te lève pas**)."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Il est tard : ___ ! (se coucher, tu)",
+          "options": [
+            "couche-toi",
+            "couche-te",
+            "te couche"
+          ],
+          "correct": 0,
+          "why": "En afirmativo el pronombre va detrás con guion y «te» pasa a «toi»: «couche-toi»."
+        },
+        {
+          "text": "Ne ___ pas, on a le temps. (se dépêcher, tu)",
+          "options": [
+            "dépêche-toi",
+            "dépêches-toi",
+            "te dépêche"
+          ],
+          "correct": 2,
+          "why": "En negativo el pronombre va delante del verbo y se queda como «te»: «Ne te dépêche pas»."
+        },
+        {
+          "text": "¿Cómo se dice «no hables» (tú)?",
+          "options": [
+            "Ne parles pas",
+            "Ne parle pas",
+            "Ne parler pas"
+          ],
+          "correct": 1,
+          "why": "El negativo usa la misma forma que el afirmativo (parle, sin -s), rodeada por ne… pas. No se cambia a subjuntivo como en español."
+        }
+      ]
+    },
+    {
+      "id": "pronombres",
+      "title": "Dónde van los pronombres: donne-le-moi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Con pronombres de complemento (le, la, les, lui, leur, me, te, y, en) se aplica la misma idea que con los pronominales: **detrás en afirmativo, delante en negativo**."
+        },
+        {
+          "type": "example",
+          "title": "Un pronombre",
+          "text": "Regarde-**la**. — Mírala. / Ne **la** regarde pas. — No la mires.\nAppelle-**moi**. — Llámame. / Ne **m'**appelle pas. — No me llames.\nTéléphonez-**lui**. — Llámenlo. / Ne **lui** téléphonez pas. — No lo llamen."
+        },
+        {
+          "type": "p",
+          "text": "Cuando hay **dos pronombres** en afirmativo, el orden es: **verbo + complemento directo + complemento indirecto**, todo unido con guiones. Y **me / te** se convierten en **moi / toi**."
+        },
+        {
+          "type": "steps",
+          "title": "Construir «dámelo»",
+          "items": [
+            "Verbo en imperativo: **donne**.",
+            "Complemento directo (lo): **le**.",
+            "Complemento indirecto (me), en forma tónica: **moi**.",
+            "Resultado: **Donne-le-moi.** (Fíjate: el francés dice «da-lo-me», al revés que el español «da-me-lo»)."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Afirmativo frente a negativo",
+          "head": [
+            "Afirmativo",
+            "Negativo",
+            "Español"
+          ],
+          "rows": [
+            [
+              "Donne-**le-moi**.",
+              "Ne **me le** donne pas.",
+              "Dámelo. / No me lo des."
+            ],
+            [
+              "Dis-**le-lui**.",
+              "Ne **le lui** dis pas.",
+              "Díselo. / No se lo digas."
+            ],
+            [
+              "Envoyez-**les-nous**.",
+              "Ne **nous les** envoyez pas.",
+              "Envíennoslos. / No nos los envíen."
+            ],
+            [
+              "Vas-**y**.",
+              "N'**y** va pas.",
+              "Ve. / No vayas."
+            ],
+            [
+              "Prends-**en**.",
+              "N'**en** prends pas.",
+              "Coge (un poco). / No cojas."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En negativo, el orden es el de siempre en francés: **me / te / nous / vous** delante de **le / la / les**, y estos delante de **lui / leur**."
+        },
+        {
+          "type": "exam",
+          "text": "El calco del español «Donne-moi-le» es incorrecto. El directo va primero: **Donne-le-moi**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ce stylo ? ___, s'il te plaît.",
+          "options": [
+            "Donne-moi-le",
+            "Donne-le-moi",
+            "Me le donne"
+          ],
+          "correct": 1,
+          "why": "En afirmativo el orden es verbo + directo + indirecto: «Donne-le-moi». «Me le donne» solo sería válido en negativo (ne me le donne pas)."
+        },
+        {
+          "text": "Ces photos, ne ___ montre pas à ton frère !",
+          "options": [
+            "lui les",
+            "les-lui",
+            "les lui"
+          ],
+          "correct": 2,
+          "why": "En negativo los pronombres van delante del verbo, sin guiones, y les va antes de lui: «ne les lui montre pas»."
+        },
+        {
+          "text": "La vérité, ___ ! (dire à elle, vous)",
+          "options": [
+            "dites-la-lui",
+            "dites-lui-la",
+            "lui la dites"
+          ],
+          "correct": 0,
+          "why": "Directo (la) antes que indirecto (lui), detrás del verbo y con guiones: «dites-la-lui»."
+        }
+      ]
+    },
+    {
+      "id": "cortesia",
+      "title": "Suavizar la orden: alternativas corteses",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En español usamos el imperativo con mucha naturalidad («pásame la sal», «ponme un café»). En francés, un imperativo a secas puede sonar **brusco**, sobre todo con desconocidos, en tiendas o en el trabajo. Por eso los franceses suelen suavizarlo."
+        },
+        {
+          "type": "list",
+          "title": "Recursos para sonar amable",
+          "items": [
+            "Añadir **s'il te plaît / s'il vous plaît**: Passe-moi le sel, s'il te plaît.",
+            "Usar una pregunta con **pouvoir**: **Tu peux** me passer le sel ? / **Vous pouvez** fermer la porte ?",
+            "Más cortés todavía, con condicional: **Pourriez-vous** m'aider ? / **Tu pourrais** m'appeler ce soir ?",
+            "En textos formales: **Veuillez** + infinitivo: Veuillez trouver ci-joint mon CV. (Adjunto le envío mi CV.)",
+            "En recetas, instrucciones y carteles, el **infinitivo**: Mélanger la farine et le sucre. Ne pas fumer."
+          ]
+        },
+        {
+          "type": "example",
+          "text": "Camarero, ¡ponme un café! → **Un café, s'il vous plaît.** / **Je voudrais un café, s'il vous plaît.**\n¿Me ayudas? → **Tu peux m'aider ?**\n¿Podría repetirlo? → **Pourriez-vous répéter, s'il vous plaît ?**"
+        },
+        {
+          "type": "key",
+          "text": "El imperativo sigue siendo perfecto para consejos, invitaciones y situaciones de confianza: **Entrez !** (¡Pase!), **Asseyez-vous** (Siéntese), **Ne t'inquiète pas** (No te preocupes)."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "En una tienda, ¿cuál es la forma más natural y educada de pedir una baguette?",
+          "options": [
+            "Donne-moi une baguette.",
+            "Donnez une baguette !",
+            "Une baguette, s'il vous plaît."
+          ],
+          "correct": 2,
+          "why": "Con desconocidos lo normal es suavizar: el nombre de lo que quieres + «s'il vous plaît» (o «je voudrais…»). «Donne-moi» tutea y suena brusco; «Donnez une baguette !» es una orden seca."
+        },
+        {
+          "text": "¿Qué forma aparece típicamente en una receta de cocina francesa?",
+          "options": [
+            "Ajoutez-vous le sel.",
+            "Ajouter le sel.",
+            "Tu ajoutes le sel !"
+          ],
+          "correct": 1,
+          "why": "En recetas, carteles e instrucciones se usa mucho el infinitivo: «Ajouter le sel». También se ve el imperativo de vous (Ajoutez le sel), pero nunca con pronombre reflexivo."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Solo tres personas (tu, nous, vous) y sin sujeto: casi siempre es el presente sin pronombre.",
+    "En tu, los verbos en -er (y aller, ouvrir, offrir…) pierden la -s: mange, va. La recuperan delante de y / en: vas-y, manges-en.",
+    "Irregulares: sois, aie, sache, veuille (y sus formas soyons/soyez, ayons/ayez, sachons/sachez, veuillez).",
+    "El negativo no cambia el verbo: ne mange pas (no hay subjuntivo como en «no comas»).",
+    "Afirmativo: pronombres detrás con guion, te → toi, me → moi (lève-toi, donne-le-moi). Negativo: delante (ne te lève pas, ne me le donne pas).",
+    "Para sonar cortés: s'il vous plaît, tu peux…?, pourriez-vous…?, veuillez + infinitivo."
+  ]
+}

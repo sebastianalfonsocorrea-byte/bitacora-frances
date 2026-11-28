@@ -1,0 +1,615 @@
+{
+  "id": "subjonctif",
+  "title": "Le subjonctif présent",
+  "unit": "Los tiempos verbales",
+  "level": "B1",
+  "tiempo": "subjonctif",
+  "minutes": 30,
+  "intro": {
+    "why": "El subjuntivo no te asusta: el español lo usa todavía más que el francés. Tu reto es el contrario: aprender los casos en que tu instinto pide subjuntivo y el francés quiere indicativo (j'espère que tu vas bien, quand tu viendras…).",
+    "before": [
+      "Conjugar el presente, sobre todo las formas de ils y de nous (ils prennent, nous prenons).",
+      "Conocer el imparfait (nous prenions, vous preniez)."
+    ],
+    "goals": [
+      "Formar el subjuntivo regular con las dos raíces (ils y nous).",
+      "Memorizar los irregulares: être, avoir, aller, faire, pouvoir, savoir, vouloir, valoir, falloir.",
+      "Reconocer qué expresiones lo exigen: il faut que, vouloir que, emociones, duda, bien que, pour que…",
+      "Saber cuándo usar el infinitivo en vez del subjuntivo.",
+      "Evitar los calcos del español: espérer que, après que, quand, peut-être que."
+    ]
+  },
+  "sections": [
+    {
+      "id": "que-es",
+      "title": "Un modo, no un tiempo, y casi siempre tras «que»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El subjuntivo no sitúa la acción en el tiempo: expresa una **actitud** ante ella (deseo, necesidad, emoción, duda). Por eso hablamos de **modo**. En la práctica, en francés moderno casi solo vas a usar el **subjonctif présent**, también para hablar del futuro."
+        },
+        {
+          "type": "p",
+          "text": "Aparece prácticamente siempre en una frase subordinada introducida por **que**, después de un verbo o una expresión que lo «activa»:"
+        },
+        {
+          "type": "example",
+          "text": "Il faut **que** tu **viennes**. — Hace falta que vengas.\nJe veux **que** vous **soyez** heureux. — Quiero que seáis felices.\nBien **qu'**il **pleuve**, on sort. — Aunque llueva, salimos."
+        },
+        {
+          "type": "key",
+          "text": "Por eso las tablas de conjugación lo presentan con «que»: que je parle, que tu parles, qu'il parle… Te ayuda a recordar que nunca va solo."
+        },
+        {
+          "type": "analogy",
+          "text": "Funciona como en español: «quiero que vengas», no «quiero que vienes». La lógica de fondo es la misma; lo que cambia es la lista de expresiones que lo piden."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "¿Qué palabra introduce casi siempre el subjuntivo en francés?",
+          "options": [
+            "que",
+            "si",
+            "quand",
+            "parce que"
+          ],
+          "correct": 0,
+          "why": "El subjuntivo va en subordinadas con «que» (il faut que, je veux que, bien que…). Tras si, quand y parce que va el indicativo."
+        },
+        {
+          "text": "Para hablar de una acción futura que deseas («quiero que vengas mañana»), en francés usas…",
+          "options": [
+            "el futur simple",
+            "el subjonctif présent",
+            "el conditionnel"
+          ],
+          "correct": 1,
+          "why": "El subjonctif présent cubre también el futuro: Je veux que tu viennes demain. No existe un «subjuntivo futuro» en el francés actual."
+        }
+      ]
+    },
+    {
+      "id": "formacion",
+      "title": "Formación: la raíz de ils y la raíz de nous",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "La receta",
+          "items": [
+            "Para **je, tu, il, ils**: toma el presente de **ils**, quita **-ent** y añade **-e, -es, -e, -ent**. (ils parl-ent → que je parl**e**)",
+            "Para **nous, vous**: toma el presente de **nous**, quita **-ons** y añade **-ions, -iez**. Te sale igual que el imparfait. (nous pren-ons → que nous pren**ions**)"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Subjonctif présent regular",
+          "head": [
+            "Persona",
+            "parler",
+            "finir",
+            "prendre",
+            "venir"
+          ],
+          "rows": [
+            [
+              "que je",
+              "parl**e**",
+              "finiss**e**",
+              "prenn**e**",
+              "vienn**e**"
+            ],
+            [
+              "que tu",
+              "parl**es**",
+              "finiss**es**",
+              "prenn**es**",
+              "vienn**es**"
+            ],
+            [
+              "qu'il / elle",
+              "parl**e**",
+              "finiss**e**",
+              "prenn**e**",
+              "vienn**e**"
+            ],
+            [
+              "que nous",
+              "parl**ions**",
+              "finiss**ions**",
+              "pren**ions**",
+              "ven**ions**"
+            ],
+            [
+              "que vous",
+              "parl**iez**",
+              "finiss**iez**",
+              "pren**iez**",
+              "ven**iez**"
+            ],
+            [
+              "qu'ils / elles",
+              "parl**ent**",
+              "finiss**ent**",
+              "prenn**ent**",
+              "vienn**ent**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En los verbos en **-er**, el subjuntivo de je, tu, il e ils suena **igual que el presente** (que je parle = je parle). La diferencia se oye con los verbos de dos raíces, como **prendre** (je prends → que je prenne), **venir** (je viens → que je vienne), **boire** (que je boive, que nous buvions) o **devoir** (que je doive, que nous devions)."
+        },
+        {
+          "type": "exam",
+          "text": "No olvides la **-i-** de nous y vous: que nous parl**ions**, que vous parl**iez** (no «que nous parlons»). Con verbos como voir o croire quedan formas con «yi»: que nous voy**i**ons, que vous croy**i**ez."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Il faut que tu ___ ce médicament. (prendre)",
+          "options": [
+            "prends",
+            "prenes",
+            "prennes"
+          ],
+          "correct": 2,
+          "why": "Raíz de ils prennent → prenn- + -es: «que tu prennes». «Prends» es el presente de indicativo."
+        },
+        {
+          "text": "Il faut que nous ___ avant midi. (partir)",
+          "options": [
+            "partions",
+            "partons",
+            "partirions"
+          ],
+          "correct": 0,
+          "why": "Para nous: raíz de nous partons → part- + -ions: «que nous partions»."
+        },
+        {
+          "text": "Je veux que vous ___ ce livre. (lire)",
+          "options": [
+            "lisez",
+            "liriez",
+            "lisiez"
+          ],
+          "correct": 2,
+          "why": "Raíz de nous lisons → lis- + -iez: «que vous lisiez». «Lisez» es el presente y «liriez» el condicional."
+        }
+      ]
+    },
+    {
+      "id": "irregulares",
+      "title": "Los irregulares que hay que saber de memoria",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Unos pocos verbos muy frecuentes tienen raíces propias. Los dos primeros también cambian las terminaciones."
+        },
+        {
+          "type": "table",
+          "title": "être y avoir",
+          "head": [
+            "Persona",
+            "être",
+            "avoir"
+          ],
+          "rows": [
+            [
+              "que je / j'",
+              "**sois**",
+              "**aie**"
+            ],
+            [
+              "que tu",
+              "**sois**",
+              "**aies**"
+            ],
+            [
+              "qu'il / elle",
+              "**soit**",
+              "**ait**"
+            ],
+            [
+              "que nous",
+              "**soyons**",
+              "**ayons**"
+            ],
+            [
+              "que vous",
+              "**soyez**",
+              "**ayez**"
+            ],
+            [
+              "qu'ils / elles",
+              "**soient**",
+              "**aient**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Raíz propia (y a veces otra para nous / vous)",
+          "head": [
+            "Verbo",
+            "que je…",
+            "que nous…",
+            "qu'ils…"
+          ],
+          "rows": [
+            [
+              "aller",
+              "**aille**",
+              "allions",
+              "**aillent**"
+            ],
+            [
+              "faire",
+              "**fasse**",
+              "**fassions**",
+              "**fassent**"
+            ],
+            [
+              "pouvoir",
+              "**puisse**",
+              "**puissions**",
+              "**puissent**"
+            ],
+            [
+              "savoir",
+              "**sache**",
+              "**sachions**",
+              "**sachent**"
+            ],
+            [
+              "vouloir",
+              "**veuille**",
+              "voulions",
+              "**veuillent**"
+            ],
+            [
+              "valoir",
+              "**vaille**",
+              "valions",
+              "**vaillent**"
+            ],
+            [
+              "falloir",
+              "—",
+              "—",
+              "(solo) qu'il **faille**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Fíjate en que **faire, pouvoir y savoir** usan la misma raíz en todas las personas (que nous fassions, que vous puissiez, que nous sachions), mientras que **aller, vouloir y valoir** recuperan la raíz normal en nous y vous (que nous allions, que vous vouliez)."
+        },
+        {
+          "type": "example",
+          "text": "Il faut que je **fasse** les courses. — Tengo que hacer la compra.\nJe doute qu'il **sache** la réponse. — Dudo que sepa la respuesta.\nIl faut qu'on **aille** à la banque. — Tenemos que ir al banco."
+        },
+        {
+          "type": "exam",
+          "text": "Ojo con la ortografía: que j'**aie**, que tu **aies**, qu'il **ait** (no «qu'il aie»), y que je **sois**, qu'il **soit** (no «qu'il sois»)."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Il faut que tu ___ patient. (être)",
+          "options": [
+            "es",
+            "sois",
+            "soit"
+          ],
+          "correct": 1,
+          "why": "Subjuntivo de être en tu: «que tu sois». «Soit» es la forma de il."
+        },
+        {
+          "text": "Je ne crois pas qu'il ___ le temps. (avoir)",
+          "options": [
+            "ait",
+            "aie",
+            "a"
+          ],
+          "correct": 0,
+          "why": "Subjuntivo de avoir en il: «qu'il ait». «Aie» es la forma de je (o el imperativo de tu)."
+        },
+        {
+          "text": "Il faut que nous ___ attention. (faire)",
+          "options": [
+            "faisions",
+            "fassions",
+            "fassons"
+          ],
+          "correct": 1,
+          "why": "Faire conserva la raíz fass- en todas las personas: «que nous fassions». «Faisions» es el imparfait."
+        },
+        {
+          "text": "Je veux que vous ___ avec nous. (aller)",
+          "options": [
+            "ailliez",
+            "allez",
+            "alliez"
+          ],
+          "correct": 2,
+          "why": "Aller tiene aill- en je/tu/il/ils, pero recupera all- en nous y vous: «que vous alliez»."
+        }
+      ]
+    },
+    {
+      "id": "desencadenantes",
+      "title": "¿Qué expresiones piden subjuntivo?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "No hace falta memorizar listas infinitas: casi todo encaja en unas pocas familias. Y en casi todas coincide con el español."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Familia",
+            "Expresiones",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Necesidad, obligación",
+              "il faut que, il est nécessaire que, il est important que",
+              "Il faut que tu **dormes**. — Hace falta que duermas."
+            ],
+            [
+              "Voluntad, deseo",
+              "vouloir que, aimer que, préférer que, souhaiter que, demander que",
+              "Je préfère que tu **restes**. — Prefiero que te quedes."
+            ],
+            [
+              "Emoción",
+              "être content / triste / désolé que, avoir peur que, regretter que",
+              "Je suis contente que tu **sois** là. — Me alegro de que estés aquí."
+            ],
+            [
+              "Duda, posibilidad",
+              "douter que, il est possible que, il se peut que, il est peu probable que",
+              "Il est possible qu'il **pleuve**. — Es posible que llueva."
+            ],
+            [
+              "Conjunciones",
+              "bien que, pour que, avant que, à condition que, sans que, jusqu'à ce que",
+              "Je t'explique pour que tu **comprennes**. — Te lo explico para que lo entiendas."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Las conjunciones, una a una",
+          "text": "**Bien qu'**il **soit** tard, je continue. — Aunque es tarde, sigo.\n**Avant que** tu **partes**, donne-moi ton adresse. — Antes de que te vayas, dame tu dirección.\nJe viens, **à condition que** tu **viennes** aussi. — Voy, con la condición de que vengas tú también.\nIl est parti **sans que** je le **voie**. — Se fue sin que lo viera."
+        },
+        {
+          "type": "exam",
+          "text": "**Bien que** siempre pide subjuntivo, aunque hable de un hecho real. En español «aunque es tarde» va en indicativo, pero en francés es obligatorio: **bien qu'il soit tard** (nunca «bien qu'il est»)."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Bien qu'elle ___ fatiguée, elle est sortie. (être)",
+          "options": [
+            "est",
+            "était",
+            "soit"
+          ],
+          "correct": 2,
+          "why": "Bien que exige siempre subjuntivo, incluso para hechos reales: «bien qu'elle soit fatiguée»."
+        },
+        {
+          "text": "Je suis désolé que tu ne ___ pas venir. (pouvoir)",
+          "options": [
+            "peux",
+            "puisses",
+            "pourras"
+          ],
+          "correct": 1,
+          "why": "Las emociones (être désolé que) piden subjuntivo: «que tu ne puisses pas»."
+        },
+        {
+          "text": "Parle plus fort pour que tout le monde t'___. (entendre)",
+          "options": [
+            "entende",
+            "entend",
+            "entendra"
+          ],
+          "correct": 0,
+          "why": "Pour que (para que) pide subjuntivo: «pour que tout le monde t'entende»."
+        }
+      ]
+    },
+    {
+      "id": "infinitivo-o-subjuntivo",
+      "title": "Mismo sujeto: infinitivo, no subjuntivo",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El subjuntivo aparece cuando hay **dos sujetos distintos**: yo quiero / tú vienes. Si el sujeto es el mismo, se usa el **infinitivo**, igual que en español."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Dos sujetos → subjuntivo",
+            "Un solo sujeto → infinitivo"
+          ],
+          "rows": [
+            [
+              "Je veux **que tu partes**. — Quiero que te vayas.",
+              "Je veux **partir**. — Quiero irme."
+            ],
+            [
+              "Je suis content **que tu sois** là. — Me alegro de que estés aquí.",
+              "Je suis content **d'être** là. — Me alegro de estar aquí."
+            ],
+            [
+              "Je travaille **pour que mes enfants puissent** étudier.",
+              "Je travaille **pour pouvoir** voyager."
+            ],
+            [
+              "Appelle-moi **avant qu'il parte**.",
+              "Appelle-moi **avant de partir**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Fíjate en que algunas conjunciones tienen una versión con infinitivo: **pour que → pour**, **avant que → avant de**, **sans que → sans**, **à condition que → à condition de**."
+        },
+        {
+          "type": "exam",
+          "text": "«Je veux que je parte» es imposible, igual que «quiero que yo me vaya». Con el mismo sujeto: **je veux partir**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "J'aimerais ___ en France l'année prochaine.",
+          "options": [
+            "que j'habite",
+            "habiter",
+            "que j'habiterai"
+          ],
+          "correct": 1,
+          "why": "El sujeto de los dos verbos es el mismo (je), así que va infinitivo: «J'aimerais habiter»."
+        },
+        {
+          "text": "Lave-toi les mains ___ manger.",
+          "options": [
+            "avant que",
+            "avant",
+            "avant de"
+          ],
+          "correct": 2,
+          "why": "Mismo sujeto (tú te lavas, tú comes): «avant de + infinitivo». «Avant que» necesitaría un sujeto distinto y subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "diferencias-espanol",
+      "title": "Donde el español y el francés no coinciden",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Esta es la parte más importante para ti. En estos casos, tu oído hispano pedirá subjuntivo, pero el francés usa **indicativo**."
+        },
+        {
+          "type": "term",
+          "term": "1. espérer que + indicativo",
+          "text": "Esperar, en el sentido de tener esperanza, va con indicativo, normalmente presente o futuro. **J'espère que tu vas bien.** — Espero que estés bien. **J'espère qu'il viendra.** — Espero que venga. (En negativo o en pregunta a veces aparece el subjuntivo, pero es poco frecuente: no lo necesitas.)"
+        },
+        {
+          "type": "term",
+          "term": "2. après que + indicativo",
+          "text": "Su pareja avant que lleva subjuntivo, pero après que, en buen francés, lleva indicativo, porque habla de algo ya realizado o que se dará por realizado. **Je t'appellerai après que la réunion sera finie.** — Te llamaré después de que termine la reunión. Más sencillo todavía: usa **après + infinitivo pasado** (après avoir mangé, après être arrivé) o **une fois que**."
+        },
+        {
+          "type": "term",
+          "term": "3. quand / lorsque / dès que + futuro",
+          "text": "Para hablar del futuro, el español usa subjuntivo (cuando llegues) y el francés usa **futuro simple**. **Quand tu arriveras, appelle-moi.** — Cuando llegues, llámame. **Dès que j'aurai le temps, je t'écrirai.** — En cuanto tenga tiempo, te escribiré."
+        },
+        {
+          "type": "term",
+          "term": "4. penser / croire que",
+          "text": "En afirmativo van con **indicativo**: **Je pense qu'il a raison.** — Creo que tiene razón. En negativo o en pregunta con inversión suelen ir con subjuntivo: **Je ne pense pas qu'il ait raison.** — No creo que tenga razón. Aquí el francés funciona como el español."
+        },
+        {
+          "type": "term",
+          "term": "5. peut-être que / il est probable que + indicativo",
+          "text": "«Quizás venga» o «es probable que venga» llevan subjuntivo en español, pero en francés van con indicativo: **Peut-être qu'il viendra.** **Il est probable qu'il viendra.** (En cambio, il est **possible** que y il est **peu** probable que sí piden subjuntivo.)"
+        },
+        {
+          "type": "table",
+          "title": "Resumen de los calcos peligrosos",
+          "head": [
+            "Español (subjuntivo)",
+            "Francés (indicativo)"
+          ],
+          "rows": [
+            [
+              "Espero que **estés** bien.",
+              "J'espère que tu **vas** bien."
+            ],
+            [
+              "Cuando **llegues**, llámame.",
+              "Quand tu **arriveras**, appelle-moi."
+            ],
+            [
+              "Después de que **termine** la reunión…",
+              "Après que la réunion **sera** finie…"
+            ],
+            [
+              "Quizás **llueva** mañana.",
+              "Peut-être qu'il **pleuvra** demain."
+            ]
+          ]
+        },
+        {
+          "type": "exam",
+          "text": "«J'espère que tu ailles bien» y «Quand tu arrives à Paris, …» (con sentido futuro) son los dos errores más típicos de los hispanohablantes. Repite hasta que suene natural: **j'espère que tu vas bien** y **quand tu arriveras**."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "J'espère que vous ___ un bon week-end. (passer)",
+          "options": [
+            "passerez",
+            "passiez",
+            "passeriez"
+          ],
+          "correct": 0,
+          "why": "Espérer que va con indicativo (aquí futuro): «j'espère que vous passerez». El subjuntivo «passiez» es un calco del español «espero que paséis»."
+        },
+        {
+          "text": "Quand tu ___ grand, tu comprendras. (être)",
+          "options": [
+            "sois",
+            "seras",
+            "es"
+          ],
+          "correct": 1,
+          "why": "Quand con sentido futuro va con futuro simple: «quand tu seras grand». En español se dice «cuando seas mayor», pero en francés nunca subjuntivo tras quand."
+        },
+        {
+          "text": "Je pense qu'elle ___ raison. (avoir)",
+          "options": [
+            "a",
+            "ait"
+          ],
+          "correct": 0,
+          "why": "Penser que en afirmativo va con indicativo: «je pense qu'elle a raison»."
+        },
+        {
+          "text": "Je ne pense pas qu'elle ___ raison. (avoir)",
+          "options": [
+            "ait",
+            "a"
+          ],
+          "correct": 0,
+          "why": "En negativo, penser que pasa a subjuntivo (como «no creo que tenga»): «je ne pense pas qu'elle ait raison»."
+        },
+        {
+          "text": "Peut-être qu'il ___ demain. (venir)",
+          "options": [
+            "vienne",
+            "viendra"
+          ],
+          "correct": 1,
+          "why": "Peut-être que va con indicativo: «peut-être qu'il viendra». En español «quizás venga» lleva subjuntivo, pero en francés no."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Es un modo, va casi siempre tras que y el présent sirve también para el futuro.",
+    "Formación: raíz de ils + -e, -es, -e, -ent; raíz de nous + -ions, -iez (que je prenne, que nous prenions).",
+    "Irregulares: sois, aie, aille, fasse, puisse, sache, veuille, vaille, qu'il faille.",
+    "Lo piden: il faut que, vouloir que, las emociones, la duda, bien que, pour que, avant que, à condition que, sans que.",
+    "Mismo sujeto → infinitivo: je veux partir, avant de partir.",
+    "Indicativo donde el español pone subjuntivo: espérer que, après que, quand + futur, peut-être que, il est probable que.",
+    "Penser / croire que: indicativo en afirmativo, subjuntivo en negativo."
+  ]
+}

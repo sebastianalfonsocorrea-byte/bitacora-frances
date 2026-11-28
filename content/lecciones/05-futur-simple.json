@@ -1,0 +1,248 @@
+{
+  "id": "futur-simple",
+  "title": "Le futur simple",
+  "unit": "Los tiempos verbales",
+  "level": "A2",
+  "tiempo": "futur_simple",
+  "minutes": 25,
+  "intro": {
+    "why": "El futur simple sirve para predicciones, promesas, planes a más largo plazo y condiciones (si…, entonces…). Se forma casi igual que el futuro español, así que lo aprenderás rápido; la trampa está en las frases con «quand», donde el español usa subjuntivo y el francés, futuro.",
+    "before": [
+      "Avoir en présent (sus formas se parecen a las terminaciones del futuro)",
+      "El futur proche (je vais partir)",
+      "Las raíces con cambio de acheter, appeler y payer en présent"
+    ],
+    "goals": [
+      "Al terminar sabrás formar el futur simple de cualquier verbo regular",
+      "Conocerás las raíces irregulares más frecuentes (ser-, aur-, ir-, fer-, pourr-…)",
+      "Sabrás cuándo preferir el futur simple y cuándo el futur proche",
+      "Usarás quand + futur donde el español pone subjuntivo (cuando sea mayor…)"
+    ]
+  },
+  "sections": [
+    {
+      "id": "formacion",
+      "title": "Cómo se forma",
+      "blocks": [
+        { "type": "p", "text": "Igual que en español (hablar → hablar**é**), el futuro francés se construye sobre el **infinitivo** completo, al que se añaden unas terminaciones. Los verbos en **-re** pierden la **e** final antes de añadirlas: prendre → **prendr-**." },
+        {
+          "type": "table",
+          "title": "Parler, finir y prendre en futur simple",
+          "head": ["Persona", "parler", "finir", "prendre"],
+          "rows": [
+            ["je", "je parler**ai**", "je finir**ai**", "je prendr**ai**"],
+            ["tu", "tu parler**as**", "tu finir**as**", "tu prendr**as**"],
+            ["il / elle / on", "il parler**a**", "il finir**a**", "il prendr**a**"],
+            ["nous", "nous parler**ons**", "nous finir**ons**", "nous prendr**ons**"],
+            ["vous", "vous parler**ez**", "vous finir**ez**", "vous prendr**ez**"],
+            ["ils / elles", "ils parler**ont**", "ils finir**ont**", "ils prendr**ont**"]
+          ]
+        },
+        { "type": "key", "text": "Las terminaciones **-ai, -as, -a, -ons, -ez, -ont** son las formas de **avoir** en présent (j'ai, tu as, il a, ils ont), con nous y vous recortados. Y la raíz del futuro **siempre termina en -r**, también en los irregulares. Si no hay una r antes de la terminación, no es futuro." },
+        { "type": "p", "text": "Los verbos en -er que cambian de raíz en présent mantienen ese cambio en todo el futuro, porque la e que sigue es muda: **acheter** → j'**achèterai**; **se lever** → je me **lèverai**; **appeler** → j'**appellerai**; **jeter** → je **jetterai**; **payer** → je **paierai** (o je payerai); **envoyer** es irregular: j'**enverrai**." },
+        { "type": "p", "text": "En cambio, **préférer** y sus parecidos conservan la é del infinitivo: je **préférerai**, je **répéterai**, j'**espérerai**. (La ortografía reformada de 1990 admite también je préfèrerai; cualquiera de las dos es correcta.)" },
+        { "type": "exam", "text": "Confundir el futur simple con el imparfait o con el conditionnel por la terminación. **Je parlerai** (hablaré) frente a **je parlais** (hablaba): la r del futuro es la clave. Y **nous parlerons** (hablaremos) frente a **nous parlerions** (hablaríamos)." }
+      ],
+      "quiz": [
+        {
+          "text": "Nous ___ de ce problème demain. (parler)",
+          "options": ["parlerions", "parlerons", "parlions"],
+          "correct": 1,
+          "why": "Infinitivo parler + -ons = nous parlerons. «Parlerions» es el conditionnel (hablaríamos) y «parlions» el imparfait (hablábamos)."
+        },
+        {
+          "text": "Je ___ le train de huit heures. (prendre)",
+          "options": ["prendrai", "prenderai", "prendrerai"],
+          "correct": 0,
+          "why": "Los verbos en -re pierden la e final del infinitivo: prendr- + -ai = je prendrai. Las otras dos formas añaden una e que no existe."
+        },
+        {
+          "text": "Tu ___ le pain en rentrant ? (acheter)",
+          "options": ["acheteras", "achéteras", "achèteras"],
+          "correct": 2,
+          "why": "Acheter mantiene en todo el futuro la è de las formas con e muda detrás: tu achèteras. Sin acento o con acento agudo es incorrecto."
+        }
+      ]
+    },
+    {
+      "id": "irregulares",
+      "title": "Las raíces irregulares",
+      "blocks": [
+        { "type": "p", "text": "Unos cuantos verbos frecuentes tienen una raíz especial. Las terminaciones, en cambio, son siempre las mismas. Aprende la raíz y el resto sale solo." },
+        {
+          "type": "table",
+          "title": "Raíces irregulares del futuro",
+          "head": ["Infinitivo", "Raíz", "Ejemplo"],
+          "rows": [
+            ["être", "**ser-**", "Je **serai** là à huit heures. (Estaré allí a las ocho.)"],
+            ["avoir", "**aur-**", "Tu **auras** le temps ? (¿Tendrás tiempo?)"],
+            ["aller", "**ir-**", "Nous **irons** à Lisbonne. (Iremos a Lisboa.)"],
+            ["faire", "**fer-**", "Demain, il **fera** beau. (Mañana hará bueno.)"],
+            ["pouvoir", "**pourr-**", "Vous **pourrez** venir ? (¿Podréis venir?)"],
+            ["vouloir", "**voudr-**", "Ils ne **voudront** pas partir. (No querrán irse.)"],
+            ["devoir", "**devr-**", "Tu **devras** te lever tôt. (Tendrás que levantarte temprano.)"],
+            ["savoir", "**saur-**", "Je le **saurai** demain. (Lo sabré mañana.)"],
+            ["venir (y tenir, devenir, revenir)", "**viendr-** (tiendr-…)", "Elle **viendra** samedi. (Vendrá el sábado.)"],
+            ["voir", "**verr-**", "On **verra**. (Ya veremos.)"],
+            ["envoyer", "**enverr-**", "Je t'**enverrai** le lien. (Te enviaré el enlace.)"],
+            ["courir / mourir", "**courr- / mourr-**", "Il **courra** le marathon. (Correrá el maratón.)"],
+            ["recevoir", "**recevr-**", "Vous **recevrez** un e-mail. (Recibiréis / Recibirá un correo.)"],
+            ["falloir", "**faudr-**", "Il **faudra** réserver. (Habrá que reservar.)"],
+            ["pleuvoir", "**pleuvr-**", "Il **pleuvra** demain. (Lloverá mañana.)"]
+          ]
+        },
+        { "type": "p", "text": "Fíjate en los parecidos con el español: **pourrai** / podré, **saurai** / sabré, **viendrai** / vendré, **tiendrai** / tendré, **voudrai** / querré. En las dos lenguas estos verbos se apartan del infinitivo de forma parecida, e incluso meten una d: **viendrai** / ven**d**ré." },
+        { "type": "p", "text": "Con avoir sale una forma muy útil: **il y aura** = habrá. **Il y aura beaucoup de monde.** (Habrá mucha gente.)" },
+        { "type": "exam", "text": "Construir el futuro sobre el infinitivo en los irregulares: «j'allerai» ✗, «je faiserai» ✗, «je pouverai» ✗, «je voirai» ✗. Lo correcto: **j'irai**, **je ferai**, **je pourrai**, **je verrai**." },
+        { "type": "exam", "text": "Confundir **je serai** (seré/estaré, de être) con **je saurai** (sabré, de savoir). Suenan parecido, pero la vocal es distinta: «se» frente a «so»." }
+      ],
+      "quiz": [
+        {
+          "text": "Demain, il ___ beau sur toute la France. (faire)",
+          "options": ["faira", "fera", "fairera"],
+          "correct": 1,
+          "why": "Faire tiene la raíz irregular fer-: il fera. «Faira» y «fairera» no existen."
+        },
+        {
+          "text": "Nous ___ à ta fête, c'est promis ! (venir)",
+          "options": ["viendrons", "venirons", "venrons"],
+          "correct": 0,
+          "why": "Venir tiene la raíz viendr-, igual que «vendremos» en español se aparta de «venir»: nous viendrons."
+        },
+        {
+          "text": "Tu ___ m'aider à déménager samedi ? (pouvoir)",
+          "options": ["pouvras", "pouvoiras", "pourras"],
+          "correct": 2,
+          "why": "La raíz de pouvoir es pourr-, con doble r: tu pourras. Las otras formas intentan partir del infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "usos",
+      "title": "Para qué sirve el futur simple",
+      "blocks": [
+        { "type": "list", "title": "Los usos principales", "items": [
+          "**Predicciones**: **Un jour, les voitures voleront.** (Algún día los coches volarán.)",
+          "**Promesas**: **Je t'appellerai ce soir, promis.** (Te llamaré esta noche, prometido.)",
+          "**Planes lejanos o formales**: **L'année prochaine, nous déménagerons à Nantes.** (El año que viene nos mudaremos a Nantes.)",
+          "**El tiempo y las noticias**: **Il pleuvra sur le nord du pays.** (Lloverá en el norte del país.)",
+          "**Instrucciones suaves**: **Tu feras attention en traversant.** (Tendrás cuidado al cruzar.)"
+        ] },
+        { "type": "term", "term": "si + présent, futur", "text": "Para una condición posible en el futuro, el francés usa la misma estructura que el español: **si** + présent, y futur en la otra parte. **S'il pleut demain, je resterai à la maison.** (Si llueve mañana, me quedaré en casa.) Fíjate en que **si** se elide ante **il** (s'il), pero no ante elle (si elle)." },
+        { "type": "exam", "text": "Poner futuro detrás de **si**: «S'il pleuvra demain» ✗. Igual que en español no dices «si lloverá mañana», en francés detrás de si condicional va el présent: **S'il pleut demain…**" },
+        { "type": "p", "text": "En la negación, **ne…pas** rodea al verbo, que en el futur simple es una sola palabra: **Je ne viendrai pas** (No vendré). Y los pronombres van delante: **Je te le dirai** (Te lo diré), **Je me lèverai tôt** (Me levantaré temprano)." }
+      ],
+      "quiz": [
+        {
+          "text": "S'il ___ demain, nous resterons à la maison. (pleuvoir)",
+          "options": ["pleut", "pleuvra"],
+          "correct": 0,
+          "why": "Detrás de si condicional va el présent, nunca el futuro: s'il pleut. El futuro va en la otra parte (nous resterons), como en español «si llueve, nos quedaremos»."
+        },
+        {
+          "text": "Una promesa: «Te lo explicaré todo mañana».",
+          "options": ["Je t'expliquais tout demain.", "Je t'expliquerai tout demain.", "Je t'explique tout hier."],
+          "correct": 1,
+          "why": "Una promesa sobre el futuro va bien en futur simple: je t'expliquerai. «Expliquais» es imparfait y la tercera opción mezcla presente con «hier» (ayer)."
+        },
+        {
+          "text": "Si tu ___ le temps ce week-end, tu passeras me voir ? (avoir)",
+          "options": ["auras", "as"],
+          "correct": 1,
+          "why": "Detrás de si condicional va el présent (si tu as), y el futuro en la otra parte (tu passeras). «Si tu auras» es el error de poner futuro tras si."
+        }
+      ]
+    },
+    {
+      "id": "simple-o-proche",
+      "title": "Futur simple o futur proche",
+      "blocks": [
+        { "type": "p", "text": "Muchas veces los dos son posibles y la diferencia es de matiz, como entre «voy a viajar» y «viajaré» en español. Aun así, hay tendencias claras." },
+        {
+          "type": "table",
+          "title": "Tendencias de uso",
+          "head": ["Futur proche (je vais partir)", "Futur simple (je partirai)"],
+          "rows": [
+            ["Conectado con el presente: ya está decidido o hay indicios. **Regarde ces nuages, il va pleuvoir.**", "Más neutro o lejano. **Demain, il pleuvra sur la Bretagne.** (previsión del tiempo)"],
+            ["Algo inminente: **Attention, tu vas tomber !** (¡Cuidado, que te caes!)", "Promesas y predicciones: **Je ne t'oublierai jamais.** (Nunca te olvidaré.)"],
+            ["Muy frecuente en la conversación diaria.", "Frecuente en textos, noticias, discursos y registro cuidado; también al hablar."],
+            ["**Je vais partir.** (Voy a irme; ya me estoy preparando.)", "**Je partirai.** (Me iré; algún día, cuando toque.)"]
+          ]
+        },
+        { "type": "key", "text": "Si algo está a punto de ocurrir delante de tus ojos, usa el **futur proche**. Para promesas, predicciones y la parte principal de una frase con **si** o **quand**, el **futur simple** suena más natural." },
+        { "type": "exam", "text": "Mezclar las dos construcciones: «je vais partirai» ✗. O aller + infinitivo (**je vais partir**) o futur simple (**je partirai**), nunca los dos a la vez." }
+      ],
+      "quiz": [
+        {
+          "text": "Un niño se sube a una silla que se tambalea. ¿Qué le dices para avisar de que está a punto de caerse?",
+          "options": ["Attention, tu vas tomber !", "Attention, tu tomberas un jour !"],
+          "correct": 0,
+          "why": "Algo inminente que ya se ve venir se expresa con el futur proche. «Tu tomberas un jour» sería una predicción vaga, no un aviso inmediato."
+        },
+        {
+          "text": "«Je ne vais pas sortir ce soir» en futur simple es:",
+          "options": ["Je ne vais sortirai pas ce soir.", "Je sortirai ne pas ce soir.", "Je ne sortirai pas ce soir."],
+          "correct": 2,
+          "why": "En futur simple el verbo es una sola palabra (sortirai) y ne…pas lo rodea: je ne sortirai pas. La primera mezcla futur proche y futur simple."
+        },
+        {
+          "text": "¿Cuál es la afirmación correcta?",
+          "options": ["El futur proche liga el futuro al presente; el futur simple lo presenta más distante o neutro", "El futur simple nunca se usa al hablar, solo por escrito", "El futur proche solo sirve para el futuro lejano"],
+          "correct": 0,
+          "why": "Esa es la diferencia de matiz. El futur simple también se usa al hablar (promesas, condiciones, «on verra»), y el futur proche suele referirse a algo cercano o ya decidido, no lejano."
+        }
+      ]
+    },
+    {
+      "id": "quand-futur",
+      "title": "Quand + futur: donde el español usa subjuntivo",
+      "blocks": [
+        { "type": "p", "text": "Esta es la gran trampa para hispanohablantes. En español, detrás de «cuando» con sentido de futuro va el **subjuntivo**: «Cuando sea mayor…», «Cuando llegues…». El francés no usa subjuntivo aquí: usa **futur simple**, porque la acción todavía no ha pasado." },
+        { "type": "list", "title": "Ejemplos", "items": [
+          "**Quand je serai grand, je serai pilote.** (Cuando sea mayor, seré piloto.)",
+          "**Je t'appellerai quand j'arriverai.** (Te llamaré cuando llegue.)",
+          "**Quand tu auras le temps, lis ce livre.** (Cuando tengas tiempo, lee este libro.)",
+          "**Dès que je saurai quelque chose, je te le dirai.** (En cuanto sepa algo, te lo diré.)"
+        ] },
+        { "type": "p", "text": "Lo mismo pasa con **lorsque** (cuando), **dès que** y **aussitôt que** (en cuanto), **une fois que** (una vez que) y **tant que** (mientras): si la acción es futura, van con futur simple." },
+        { "type": "key", "text": "La regla en una línea: **si** + présent, pero **quand** + futur (cuando se habla del futuro). **S'il fait beau, on sortira.** / **Quand il fera beau, on sortira.**" },
+        { "type": "exam", "text": "Traducir el subjuntivo español: «Quand je sois grand» ✗. Detrás de quand no va nunca el subjuntivo. Y tampoco el présent cuando hablas del futuro: «Quand je suis grand, je serai pilote» ✗. Lo correcto: **Quand je serai grand**." },
+        { "type": "p", "text": "Ojo, si **quand** expresa una costumbre (cada vez que), van dos présents, igual que en español: **Quand il pleut, je prends le bus.** (Cuando llueve, cojo el autobús.)" }
+      ],
+      "quiz": [
+        {
+          "text": "Je t'enverrai un message quand j'___ à Paris. (arriver)",
+          "options": ["arrive", "arriverai", "sois arrivé"],
+          "correct": 1,
+          "why": "La llegada es futura, así que detrás de quand va futur simple: quand j'arriverai. El español dice «cuando llegue» (subjuntivo), pero el francés no usa subjuntivo ni présent aquí."
+        },
+        {
+          "text": "«Cuando sea mayor, seré médico» se dice:",
+          "options": ["Quand je sois grand, je serai médecin.", "Quand je suis grand, je serai médecin.", "Quand je serai grand, je serai médecin."],
+          "correct": 2,
+          "why": "Quand + acción futura = futur simple en las dos partes: quand je serai grand. El subjuntivo no va nunca detrás de quand, y el présent no sirve para un futuro."
+        },
+        {
+          "text": "«Cuando llueve, cojo el autobús» (es lo que haces siempre):",
+          "options": ["Quand il pleut, je prends le bus.", "Quand il pleuvra, je prends le bus."],
+          "correct": 0,
+          "why": "Aquí quand expresa una costumbre, no un futuro: présent en las dos partes, como en español."
+        },
+        {
+          "text": "Dès que tu ___ les résultats, envoie-les-moi. (avoir)",
+          "options": ["as", "auras"],
+          "correct": 1,
+          "why": "Dès que (en cuanto) funciona como quand: la acción es futura, así que va en futur simple (dès que tu auras), aunque en español digas «en cuanto tengas»."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Futur simple = infinitivo + -ai, -as, -a, -ons, -ez, -ont; los verbos en -re pierden la e (prendrai).",
+    "La raíz del futuro siempre acaba en -r: j'achèterai, j'appellerai, je paierai.",
+    "Raíces irregulares: ser-, aur-, ir-, fer-, pourr-, voudr-, devr-, saur-, viendr-, verr-, enverr-, faudr-.",
+    "Si + présent, futur: s'il pleut, je resterai à la maison.",
+    "Futur proche para lo inminente o conectado con el presente; futur simple para promesas, predicciones y planes más lejanos.",
+    "Quand + futur donde el español pone subjuntivo: quand je serai grand = cuando sea mayor."
+  ]
+}

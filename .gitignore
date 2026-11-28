@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+.tmp/
+
+# Libros en PDF y descargas en bruto (Lexique, Tatoeba…): solo en local, nunca en el repositorio.
+fuentes/
+
+# Generado por scripts/build-contenido.mjs (lo regenera la integración continua antes de publicar).
+dist/verbos.json
+dist/uso.json
+dist/lecciones/

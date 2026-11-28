@@ -1,0 +1,279 @@
+{
+  "id": "imparfait",
+  "title": "L'imparfait",
+  "unit": "Los tiempos verbales",
+  "level": "A2",
+  "tiempo": "imparfait",
+  "minutes": 30,
+  "intro": {
+    "why": "Con el passé composé cuentas lo que pasó; con el imparfait describes cómo eran las cosas, lo que solías hacer y lo que estaba pasando de fondo. Saber combinarlos es lo que hace que un relato en francés suene natural, y tienes ventaja: funciona casi igual que el pretérito imperfecto español.",
+    "before": [
+      "El présent, sobre todo la forma de nous (nous parlons, nous faisons)",
+      "El passé composé, con avoir y con être"
+    ],
+    "goals": [
+      "Al terminar sabrás formar el imparfait de cualquier verbo a partir de nous",
+      "Escribirás bien las formas con cambios (je mangeais, je commençais, nous étudiions)",
+      "Usarás el imparfait para describir, hablar de costumbres y crear el fondo de una historia",
+      "Sabrás elegir entre imparfait y passé composé en un relato"
+    ]
+  },
+  "sections": [
+    {
+      "id": "formacion",
+      "title": "Cómo se forma: todo sale de nous",
+      "blocks": [
+        { "type": "p", "text": "La formación del imparfait es la más regular del francés. Solo hay un juego de terminaciones para todos los verbos, y una sola excepción." },
+        { "type": "steps", "title": "La receta", "items": [
+          "Toma la forma de **nous** en présent: nous **parl**ons, nous **finiss**ons, nous **fais**ons.",
+          "Quita **-ons**: te queda la raíz del imparfait (parl-, finiss-, fais-).",
+          "Añade las terminaciones **-ais, -ais, -ait, -ions, -iez, -aient**."
+        ] },
+        {
+          "type": "table",
+          "title": "Parler, finir y faire en imparfait",
+          "head": ["Persona", "parler (nous parlons)", "finir (nous finissons)", "faire (nous faisons)"],
+          "rows": [
+            ["je", "je parl**ais**", "je finiss**ais**", "je fais**ais**"],
+            ["tu", "tu parl**ais**", "tu finiss**ais**", "tu fais**ais**"],
+            ["il / elle / on", "il parl**ait**", "il finiss**ait**", "il fais**ait**"],
+            ["nous", "nous parl**ions**", "nous finiss**ions**", "nous fais**ions**"],
+            ["vous", "vous parl**iez**", "vous finiss**iez**", "vous fais**iez**"],
+            ["ils / elles", "ils parl**aient**", "ils finiss**aient**", "ils fais**aient**"]
+          ]
+        },
+        { "type": "p", "text": "El truco de nous funciona incluso con los irregulares: nous **av**ons → j'**avais**; nous **all**ons → j'**allais**; nous **pren**ons → je **prenais**; nous **buv**ons → je **buvais**; nous **dis**ons → je **disais**; nous **pouv**ons → je **pouvais**. (En **faisais**, la sílaba **fai-** se pronuncia con la e átona de **je**, no como «fai».)" },
+        { "type": "key", "text": "La única excepción es **être**, porque su forma de nous (sommes) no termina en -ons. Su raíz es **ét-**: j'**étais**, tu **étais**, il **était**, nous **étions**, vous **étiez**, ils **étaient**." },
+        { "type": "p", "text": "Buena noticia para el oído: **-ais, -ait, -aient** suenan igual (una «e» abierta). Mala noticia para la escritura: tienes que saber quién es el sujeto para escribirlas bien." },
+        { "type": "exam", "text": "Buscar dos juegos de terminaciones como en español (-aba para -ar, -ía para -er/-ir). En francés todos los verbos usan las mismas: **je parlais** (hablaba), **je finissais** (terminaba), **je vendais** (vendía)." }
+      ],
+      "quiz": [
+        {
+          "text": "Quand j'___ petit, j'habitais à Séville. (être)",
+          "options": ["avais", "étais", "sommais"],
+          "correct": 1,
+          "why": "Être es la única excepción: su raíz de imparfait es ét-, así que j'étais. «Avais» es de avoir, y «sommais» intenta sacarlo de nous sommes, que no termina en -ons."
+        },
+        {
+          "text": "Mes grands-parents ___ une grande maison à la campagne. (avoir)",
+          "options": ["avait", "avions", "avaient"],
+          "correct": 2,
+          "why": "El sujeto es plural (ils), así que la terminación es -aient: ils avaient. «Avait» es singular y «avions» corresponde a nous."
+        },
+        {
+          "text": "Nous buvons → je ___ (boire, imparfait)",
+          "options": ["buvais", "boivais", "bois"],
+          "correct": 0,
+          "why": "La raíz sale de nous buvons: buv- + -ais = je buvais. «Boivais» parte de la forma de ils (boivent) y «bois» es présent."
+        }
+      ]
+    },
+    {
+      "id": "ortografia",
+      "title": "Detalles de ortografía",
+      "blocks": [
+        { "type": "p", "text": "Los verbos en **-ger** y **-cer** necesitan proteger el sonido suave delante de **a**, igual que en el nous del présent. Por eso llevan **e** o **ç** delante de -ais, -ait, -aient, pero no delante de -ions, -iez (que empiezan por i)." },
+        {
+          "type": "table",
+          "title": "Manger y commencer en imparfait",
+          "head": ["Persona", "manger", "commencer"],
+          "rows": [
+            ["je", "je man**ge**ais", "je commen**ç**ais"],
+            ["tu", "tu man**ge**ais", "tu commen**ç**ais"],
+            ["il / elle / on", "il man**ge**ait", "il commen**ç**ait"],
+            ["nous", "nous mangions", "nous commencions"],
+            ["vous", "vous mangiez", "vous commenciez"],
+            ["ils / elles", "ils man**ge**aient", "ils commen**ç**aient"]
+          ]
+        },
+        { "type": "p", "text": "Los verbos cuya raíz termina en **-i** (étudier, oublier, rire) tienen **doble i** en nous y vous: la i de la raíz + la i de la terminación. **Nous étudiions**, **vous étudiiez**, **nous riions**. Parece una errata, pero es la forma correcta, y te permite distinguir el imparfait (**nous étudiions**) del présent (**nous étudions**)." }
+      ],
+      "quiz": [
+        {
+          "text": "Enfant, je ___ beaucoup de chocolat. (manger)",
+          "options": ["mangais", "mangeais", "mangéais"],
+          "correct": 1,
+          "why": "Delante de la a de -ais hay que añadir una e para que la g suene suave: je mangeais. «Mangais» se leería con g dura, y la é acentuada no existe aquí."
+        },
+        {
+          "text": "À l'université, nous ___ toujours ensemble. (étudier, imparfait)",
+          "options": ["étudions", "étudiions", "étudiyons"],
+          "correct": 1,
+          "why": "Raíz étudi- + terminación -ions = étudiions, con doble i. «Étudions» es el présent y «étudiyons» no existe."
+        }
+      ]
+    },
+    {
+      "id": "usos",
+      "title": "Para qué sirve el imparfait",
+      "blocks": [
+        { "type": "p", "text": "Aquí tienes ventaja: los usos del imparfait coinciden casi siempre con los del pretérito imperfecto español. Si en español dirías «-aba» o «-ía», lo más probable es que en francés vaya imparfait." },
+        { "type": "list", "title": "Los tres usos principales", "items": [
+          "**Describir** personas, lugares, el tiempo, la edad o los sentimientos en el pasado: **Il faisait beau et la mer était calme.** (Hacía bueno y el mar estaba en calma.) **J'avais dix ans.** (Tenía diez años.)",
+          "**Costumbres y hábitos** del pasado: **Le dimanche, on allait chez ma grand-mère.** (Los domingos íbamos a casa de mi abuela.)",
+          "**Una acción en curso**, sin principio ni final a la vista: **Je lisais dans le salon.** (Leía / Estaba leyendo en el salón.)"
+        ] },
+        { "type": "list", "title": "Dos usos extra muy frecuentes", "items": [
+          "**Cortesía**, para suavizar una petición en el presente: **Je voulais vous demander un service.** (Quería pedirle un favor.) Igual que en español.",
+          "**Si + imparfait** para proponer algo: **Si on allait au cinéma ?** (¿Y si fuéramos al cine? / ¿Vamos al cine?)"
+        ] },
+        { "type": "p", "text": "Como el francés no tiene «estaba + gerundio», el imparfait cubre también esa idea: **Il dormait** = dormía / estaba durmiendo. Si quieres subrayarlo, existe **être en train de** en imparfait: **J'étais en train de cuisiner** (Estaba cocinando)." },
+        { "type": "exam", "text": "Usar el passé composé para una costumbre: «Quand j'étais petit, j'ai joué au foot tous les jours» ✗. Una acción repetida como hábito va en imparfait: **je jouais au foot tous les jours** (jugaba al fútbol todos los días)." }
+      ],
+      "quiz": [
+        {
+          "text": "Quand j'étais petit, j'___ à la plage tous les étés. (aller)",
+          "options": ["allais", "suis allé"],
+          "correct": 0,
+          "why": "Es una costumbre del pasado (todos los veranos): imparfait. En español también dirías «iba», no «fui»."
+        },
+        {
+          "text": "«Hacía frío y llovía; la calle estaba vacía» describe el escenario. ¿Cómo lo dices?",
+          "options": ["Il a fait froid et il a plu ; la rue a été vide.", "Il faisait froid et il pleuvait ; la rue était vide."],
+          "correct": 1,
+          "why": "Es una descripción del ambiente, sin principio ni fin: imparfait en los tres verbos, igual que el imperfecto español."
+        },
+        {
+          "text": "En una tienda dices: «Je voulais savoir si vous avez cette veste en bleu». ¿Qué expresa aquí el imparfait?",
+          "options": ["Un deseo antiguo que ya no tienes", "Cortesía: suaviza una petición actual", "Una acción terminada en el pasado"],
+          "correct": 1,
+          "why": "Es el imparfait de cortesía: la pregunta es actual, pero el pasado la hace más amable, igual que «quería saber» en español."
+        }
+      ]
+    },
+    {
+      "id": "imparfait-o-passe-compose",
+      "title": "Imparfait o passé composé",
+      "blocks": [
+        { "type": "p", "text": "Esta es la gran decisión del pasado en francés. La buena noticia: para un hispanohablante la regla básica es casi automática. **Imperfecto → imparfait**; **indefinido o perfecto → passé composé**." },
+        { "type": "analogy", "text": "Piensa en una obra de teatro. El **imparfait** es el **decorado**: la luz, el tiempo que hace, quién está en escena y qué está haciendo. El **passé composé** son **las acciones** que hacen avanzar la historia: alguien entra, suena un disparo, cae el telón." },
+        {
+          "type": "table",
+          "title": "Las dos caras del pasado",
+          "head": ["Imparfait", "Passé composé"],
+          "rows": [
+            ["Describe cómo era algo: **La maison était grande.** (La casa era grande.)", "Cuenta qué pasó: **Nous avons acheté la maison.** (Compramos la casa.)"],
+            ["Costumbre: **Je me levais à six heures.** (Me levantaba a las seis.)", "Hecho único: **Ce jour-là, je me suis levé à six heures.** (Ese día me levanté a las seis.)"],
+            ["Acción en curso, sin límites: **Il pleuvait.** (Llovía.)", "Acción terminada o con límites: **Il a plu toute la nuit.** (Llovió toda la noche.)"],
+            ["La acción interrumpida: **Je dormais…** (Dormía…)", "La acción que interrumpe: **…quand le téléphone a sonné.** (…cuando sonó el teléfono.)"]
+          ]
+        },
+        { "type": "term", "term": "La acción interrumpida", "text": "Es el esquema más típico: una acción de fondo en imparfait y otra puntual en passé composé que la corta. **Je prenais ma douche quand on a frappé à la porte.** (Me estaba duchando cuando llamaron a la puerta.) Con **pendant que** (mientras), las dos acciones de fondo van en imparfait: **Pendant que je cuisinais, il mettait la table.** (Mientras yo cocinaba, él ponía la mesa.)" },
+        { "type": "key", "text": "Una duración cerrada, aunque sea larga, va en passé composé: **J'ai habité à Lyon pendant cinq ans** (Viví en Lyon cinco años). Igual que en español usas «viví» y no «vivía» cuando el periodo está acotado." },
+        { "type": "exam", "text": "Elegir el imparfait porque la acción «duró mucho»: «Hier, j'attendais le bus pendant une heure» ✗ para contar lo que pasó. Una duración delimitada (pendant une heure) pide passé composé: **Hier, j'ai attendu le bus pendant une heure** (Ayer esperé el autobús una hora). Lo que decide no es la duración, sino si tiene límites." }
+      ],
+      "quiz": [
+        {
+          "text": "Je ___ tranquillement quand le téléphone a sonné. (dormir)",
+          "options": ["ai dormi", "dormais"],
+          "correct": 1,
+          "why": "Dormir es la acción de fondo que estaba en curso cuando otra la interrumpió (a sonné): imparfait. En español: «dormía / estaba durmiendo cuando sonó»."
+        },
+        {
+          "text": "Nous regardions un film quand Paul ___. (arriver)",
+          "options": ["est arrivé", "arrivait"],
+          "correct": 0,
+          "why": "La llegada de Paul es la acción puntual que interrumpe la escena de fondo (regardions): passé composé. «Llegó», no «llegaba»."
+        },
+        {
+          "text": "De 2010 à 2015, j'___ à Lyon. (habiter)",
+          "options": ["habitais", "ai habité"],
+          "correct": 1,
+          "why": "El periodo tiene principio y fin explícitos (de 2010 a 2015): es una acción cerrada, passé composé. En español también dirías «viví en Lyon»."
+        },
+        {
+          "text": "¿Por qué «Il était une fois une princesse qui vivait dans un château» va en imparfait?",
+          "options": ["Porque presenta el escenario y los personajes, no hechos puntuales", "Porque es una acción que interrumpe a otra", "Porque «une fois» siempre exige imparfait"],
+          "correct": 0,
+          "why": "La fórmula «Érase una vez» monta el decorado de la historia: quién había y cómo vivía. «Une fois» no exige imparfait (dirías j'ai essayé une fois, «lo probé una vez»)."
+        }
+      ]
+    },
+    {
+      "id": "palabras-senal",
+      "title": "Palabras que dan pistas",
+      "blocks": [
+        { "type": "p", "text": "Algunas expresiones de tiempo suelen ir con uno u otro tiempo. Son pistas, no leyes: lo que manda es si describes o haces avanzar la historia. Pero te ayudarán mucho a decidir rápido." },
+        {
+          "type": "table",
+          "title": "Pistas frecuentes",
+          "head": ["Suelen ir con imparfait", "Suelen ir con passé composé"],
+          "rows": [
+            ["**d'habitude** (normalmente), **en général**", "**hier** (ayer), **ce matin-là** (aquella mañana)"],
+            ["**tous les jours / tous les étés** (todos los días / veranos)", "**un jour** (un día), **une fois, deux fois** (una vez, dos veces)"],
+            ["**chaque semaine** (cada semana), **le lundi** (los lunes)", "**soudain**, **tout à coup** (de repente)"],
+            ["**autrefois**, **à l'époque** (antes, en aquella época)", "**l'année dernière** (el año pasado), **en 2015**"],
+            ["**quand j'étais petit** (cuando era pequeño)", "**pendant deux heures** (durante dos horas)"],
+            ["**pendant que** (mientras)", "**d'abord, ensuite, puis, enfin** (primero, luego, después, por fin)"]
+          ]
+        },
+        { "type": "p", "text": "**D'abord, ensuite, enfin** marcan una sucesión de acciones, una detrás de otra: eso es avanzar la historia, y por eso van con passé composé. **D'abord, j'ai pris un café, ensuite je suis parti.** (Primero tomé un café y luego me fui.)" },
+        { "type": "exam", "text": "Fiarse ciegamente de «hier»: también admite imparfait para describir. **Hier, il faisait beau** (Ayer hacía bueno) es correcto, porque describe el tiempo que hacía. Lo que se cuenta como hecho va en passé composé: **Hier, je suis allé à la plage**." }
+      ],
+      "quiz": [
+        {
+          "text": "D'habitude, je ___ le bus, mais hier j'ai pris un taxi. (prendre)",
+          "options": ["prenais", "ai pris"],
+          "correct": 0,
+          "why": "«D'habitude» marca una costumbre: imparfait (je prenais). Lo de ayer es un hecho puntual y por eso va en passé composé."
+        },
+        {
+          "text": "Tout à coup, quelqu'un ___ à la porte. (frapper)",
+          "options": ["frappait", "a frappé"],
+          "correct": 1,
+          "why": "«Tout à coup» introduce un hecho repentino que hace avanzar la historia: passé composé. En español, «llamó» (no «llamaba»)."
+        },
+        {
+          "text": "Elle ___ trois fois à Rome. (aller)",
+          "options": ["est allée", "allait"],
+          "correct": 0,
+          "why": "Un número concreto de veces convierte la acción en un hecho contado y cerrado: passé composé (ha ido / fue tres veces)."
+        }
+      ]
+    },
+    {
+      "id": "contar-historia",
+      "title": "Contar una historia",
+      "blocks": [
+        { "type": "p", "text": "En un relato los dos tiempos se alternan todo el rato. Fíjate en cómo el imparfait monta la escena y el passé composé hace que las cosas pasen." },
+        { "type": "example", "title": "Un relato corto (el narrador es un hombre)", "text": "**Il était** sept heures du soir. **Il pleuvait** et les rues **étaient** vides. **Je rentrais** du travail à pied quand, tout à coup, **j'ai entendu** un bruit derrière moi. **Je me suis retourné** : **c'était** un petit chien qui me **suivait**. **Il avait** l'air perdu. **Je l'ai pris** dans mes bras et **je l'ai ramené** à la maison." },
+        { "type": "p", "text": "Traducción: Eran las siete de la tarde. Llovía y las calles estaban vacías. Volvía del trabajo a pie cuando, de repente, oí un ruido detrás de mí. Me di la vuelta: era un perrito que me seguía. Parecía perdido. Lo cogí en brazos y me lo llevé a casa." },
+        { "type": "steps", "title": "Cómo se reparte", "items": [
+          "**Decorado** (imparfait): la hora, la lluvia, las calles, lo que estaba haciendo (je rentrais).",
+          "**Acciones** (passé composé): oí, me di la vuelta, lo cogí, lo llevé. Cada una empuja la historia hacia delante.",
+          "**Descripciones dentro de la acción** (imparfait): era un perrito, me seguía, parecía perdido."
+        ] },
+        { "type": "term", "term": "Verbos que cambian de matiz", "text": "Algunos verbos significan algo distinto según el tiempo, exactamente como en español: **je savais** (sabía) / **j'ai su** (me enteré, supe); **je connaissais** (conocía) / **j'ai connu** (conocí a alguien por primera vez); **il avait peur** (tenía miedo) / **il a eu peur** (se asustó, le entró miedo); **je voulais** (quería) / **j'ai voulu** (quise, intenté)." }
+      ],
+      "quiz": [
+        {
+          "text": "C'était un samedi d'été. Il ___ beau et les enfants jouaient dans le jardin. (faire)",
+          "options": ["a fait", "faisait"],
+          "correct": 1,
+          "why": "Es la descripción del ambiente al empezar la historia, junto a otro imparfait de decorado (jouaient): il faisait beau."
+        },
+        {
+          "text": "«Quand j'ai su la nouvelle, j'ai appelé ma mère.» Aquí «j'ai su» significa:",
+          "options": ["Sabía la noticia desde hacía tiempo", "Me enteré de la noticia"],
+          "correct": 1,
+          "why": "Savoir en passé composé expresa el momento de enterarse, igual que «supe» en español. «Sabía» sería je savais (imparfait)."
+        },
+        {
+          "text": "Elle ___ peur quand elle a entendu le bruit. (avoir, en el sentido de «se asustó»)",
+          "options": ["a eu", "avait"],
+          "correct": 0,
+          "why": "«Se asustó» es una reacción puntual en ese momento: passé composé (elle a eu peur). Elle avait peur describiría un estado de miedo que ya duraba."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Imparfait = raíz de nous en présent (sin -ons) + -ais, -ais, -ait, -ions, -iez, -aient. Única excepción: être → ét-.",
+    "je mangeais, je commençais (pero nous mangions, nous commencions); nous étudiions con doble i.",
+    "Usos: descripción, costumbres, acciones en curso, cortesía (je voulais…) y propuestas (si on allait…?).",
+    "Imperfecto español → imparfait; indefinido o perfecto → passé composé.",
+    "Acción interrumpida: je dormais (imparfait) quand le téléphone a sonné (passé composé).",
+    "Duración cerrada (pendant cinq ans, de 2010 à 2015) → passé composé.",
+    "Decorado en imparfait, acciones en passé composé."
+  ]
+}
