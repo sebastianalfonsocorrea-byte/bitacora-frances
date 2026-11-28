@@ -71,6 +71,8 @@ if (!onlyCheck) {
   const index = lecciones.map(l => ({ id: l.id, title: l.title, unit: l.unit, level: l.level, tiempo: l.tiempo, minutes: l.minutes, sections: l.sections.length, quiz: l.sections.reduce((n, s) => n + (s.quiz?.length || 0), 0) }));
   await writeFile(path.join(out, 'lecciones', 'index.json'), JSON.stringify({ lecciones: index }));
   await writeFile(path.join(out, 'uso.json'), JSON.stringify({ ejercicios: usoSrc.ejercicios }));
-  await writeFile(path.join(out, 'frases.json'), JSON.stringify({ frases: frasesSrc.frases }));
+  // fuera las frases sin contexto suficiente («Nous ___.»): menos de tres palabras además del hueco
+  const conContexto = frasesSrc.frases.filter(f => f.text.replace('___', '').trim().split(/\s+/).length >= 3);
+  await writeFile(path.join(out, 'frases.json'), JSON.stringify({ frases: conContexto }));
 }
 console.log(`${verbosOut.length} verbos · ${lecciones.length} lecciones · ${usoSrc.ejercicios.length} ejercicios de uso · ${frasesSrc.frases.length} frases`);
